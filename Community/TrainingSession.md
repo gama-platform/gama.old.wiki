@@ -1,6 +1,30 @@
 # Training Session
 
-## SEARCA Phillippines 2021 (Online)
+## Training session at LPI 2023
+
+**_April - Learning Planet Institute, Paris, France_**
+
+Trainers: Kevin Chapuis, Arnaud Grignard, Julius Millano Bañgate
+
+## GAMA classes at USTH 2022
+
+**_June-July - Hanoi, Vietnam_**
+
+Trainers: Alexis Drogoul, Patrick Taillandier, Arthur Brugière, Baptiste Lesquoy, Lucas Grosjean
+
+## Training session Philippines 2022
+
+**_November - Iloilo, Philippines_**
+
+Trainers: Alexis Drogoul, Patrick Taillandier
+
+## Training session Montpellier 2021
+
+**_17-19 November - Montpellier, France_**
+
+Trainers: Kevin Chapuis, Loïc Sadou
+
+## SEARCA Philippines 2021 (Online)
 
 **_22-26 March, 2021_**
 
@@ -27,7 +51,7 @@ Trainers: Benoit Gaudou, Arthur Brugiere, Damien, Nicolas Verestaevel
 
 ## Application to disaster management and evacuation
 
-**_17-21 February - Cebu, Phillippines_**
+**_17-21 February - Cebu, Philippines_**
 
 Trainers: Alexis Drogoul, Benoit Gaudou, Arthur Brugiere
 
@@ -57,7 +81,7 @@ Trainers: Benoit Gaudou, Ch. Le Page
 
 ## Application to disaster management and evacuation
 
-**_28 Jan - 1 Feb, Phillippines_**
+**_28 Jan - 1 Feb, Philippines_**
 
 Trainers: Alexis Drogoul, Benoit Gaudou, Kevin Chapuis
 
@@ -157,9 +181,9 @@ Trainers: Alexis Drogoul, Vo Duc An, Benoit Gaudou, Damien Philippon, Chi-Quang 
 
 **_July 2014_**
 
-## GAMA training session Phillippines
+## GAMA training session Philippines
 
-**_12-16 Jan 2015 - Quezon, Phillippines_**
+**_12-16 Jan 2015 - Quezon, Philippines_**
 
 ## A Glance at Sustainable Urban Development (JTD)
 
