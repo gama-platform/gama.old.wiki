@@ -82,6 +82,7 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ### 2023 
 
+* [Iskandar, R., Dugdale, J., Beck, E., & Cornou, C. (2023). Agent-based simulation of seismic crisis including human behavior: application to the city of Beirut, Lebanon. SIMULATION, 00375497231194608.](https://doi.org/10.1177/00375497231194608)
 * [Kaziyeva, D., Stutz, P., Wallentin, G., & Loidl, M. (2023). Large-scale agent-based simulation model of pedestrian traffic flows. Computers, Environment and Urban Systems, 105, 102021.](https://doi.org/10.1016/j.compenvurbsys.2023.102021)
 * [Dang, H. T., Gaudou, B., & Verstaevel, N. (2023, July). A Multi-level Density-Based Crowd Simulation Architecture. In International Conference on Practical Applications of Agents and Multi-Agent Systems (pp. 64-75). Cham: Springer Nature Switzerland.](https://doi.org/10.1007/978-3-031-37616-0_6)
 * [Carlos, G. C., Beatriz, M. L., Carles, C., Raquel, C. C., Emmanuel, S., Maria, L. M. J., ... & Ramón, L. O. J. (2023). Assessing the epidemiological risk at the human-wild boar interface through a one health approach using an agent-based model in Barcelona, Spain. One Health, 100598.](https://doi.org/10.1016/j.onehlt.2023.100598)
