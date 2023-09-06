@@ -1,5 +1,18 @@
 # Training Session
 
+
+## Training session at NSTDA 2023
+
+**_August - NSTDA, Bangkok, Thailand_**
+
+Trainers: Alexis Drogoul, Arthur Brugière, Huynh Quang Nghi
+
+## Training session at Thammasat university 2023
+
+**_August - Thammasat university, Bangkok, Thailand_**
+
+Trainers: Alexis Drogoul, Arthur Brugière, Baptiste Lesquoy
+
 ## Training session at LPI 2023
 
 **_April - Learning Planet Institute, Paris, France_**
