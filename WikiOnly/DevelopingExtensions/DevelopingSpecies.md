@@ -28,15 +28,15 @@ public class MulticriteriaAnalyzer extends GamlAgent {
 
 Defining new attributes needs:
 
-  * to add [@vars](DevelopingIndexAnnotations#@vars) (and one embedded [@var](DevelopingIndexAnnotations#@var) per additional attribute) annotation on top of the class,
+  * to add [@vars](DevelopingIndexAnnotations#@vars) (and one embedded [@variable](DevelopingIndexAnnotations#@var) per additional attribute) annotation on top of the class,
   * to define [@setter](DevelopingIndexAnnotations#@setter) and [@getter](DevelopingIndexAnnotations#@getter) annotations to the accessors methods.
 
 For example, regular species are defined with the following annotation:
 ```
-@vars({ @var(name = IKeyword.NAME, type = IType.STRING), @var(name = IKeyword.PEERS, type = IType.LIST),
-	@var(name = IKeyword.HOST, type = IType.AGENT),
-	@var(name = IKeyword.LOCATION, type = IType.POINT, depends_on = IKeyword.SHAPE),
-	@var(name = IKeyword.SHAPE, type = IType.GEOMETRY) })
+@vars({ @variable(name = IKeyword.NAME, type = IType.STRING), @var(name = IKeyword.PEERS, type = IType.LIST),
+	@variable(name = IKeyword.HOST, type = IType.AGENT),
+	@variable(name = IKeyword.LOCATION, type = IType.POINT, depends_on = IKeyword.SHAPE),
+	@variable(name = IKeyword.SHAPE, type = IType.GEOMETRY) })
 ```
 
 And accessors are defined using:
