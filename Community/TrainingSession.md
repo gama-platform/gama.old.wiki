@@ -16,7 +16,7 @@ Trainers: Alexis Drogoul, Patrick Taillandier, Arthur Brugière, Baptiste Lesquo
 
 **_November - Iloilo, Philippines_**
 
-Trainers: Alexis Drogoul, Patrick Taillandier
+Trainers: Alexis Drogoul, Patrick Taillandier, Julius Millano Bañgate
 
 ## Training session Montpellier 2021
 
