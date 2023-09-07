@@ -1,5 +1,10 @@
 # Training Session
 
+## MULTI-PLATFORM INTERNATIONAL SUMMER SCHOOL ON AGENT-BASED MODELLING & SIMULATION FOR RENEWABLE RESOURCES MANAGEMENT (MISS-ABMS) 2023
+
+**_September - Agropolis, Montpellier, France_**
+
+GAMA Trainers: Kevin Chapuis, Julius Millano Bañgate, Benoit Gaudou
 
 ## Training session at NSTDA 2023
 
@@ -19,6 +24,12 @@ Trainers: Alexis Drogoul, Arthur Brugière, Baptiste Lesquoy
 
 Trainers: Kevin Chapuis, Arnaud Grignard, Julius Millano Bañgate
 
+## MULTI-PLATFORM INTERNATIONAL SUMMER SCHOOL ON AGENT-BASED MODELLING & SIMULATION FOR RENEWABLE RESOURCES MANAGEMENT (MISS-ABMS) 2022
+
+**_September - Agropolis, Montpellier, France_**
+
+GAMA Trainers: Kevin Chapuis, Julius Millano Bañgate, Benoit Gaudou
+
 ## GAMA classes at USTH 2022
 
 **_June-July - Hanoi, Vietnam_**
@@ -36,6 +47,7 @@ Trainers: Alexis Drogoul, Patrick Taillandier, Julius Millano Bañgate
 **_17-19 November - Montpellier, France_**
 
 Trainers: Kevin Chapuis, Loïc Sadou
+
 
 ## SEARCA Philippines 2021 (Online)
 
