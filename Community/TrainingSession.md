@@ -1,6 +1,6 @@
 # Training Session
 
-## MULTI-PLATFORM INTERNATIONAL SUMMER SCHOOL ON AGENT-BASED MODELLING & SIMULATION FOR RENEWABLE RESOURCES MANAGEMENT (MISS-ABMS) 2023
+## Multi-platform International Summer School on Agent-Based Modelling & Simulation for Renewable Resources Management (MISS-ABMS) 2023
 
 **_September - Agropolis, Montpellier, France_**
 
@@ -24,7 +24,7 @@ Trainers: Alexis Drogoul, Arthur Brugière, Baptiste Lesquoy
 
 Trainers: Kevin Chapuis, Arnaud Grignard, Julius Millano Bañgate
 
-## MULTI-PLATFORM INTERNATIONAL SUMMER SCHOOL ON AGENT-BASED MODELLING & SIMULATION FOR RENEWABLE RESOURCES MANAGEMENT (MISS-ABMS) 2022
+## Multi-platform International Summer School on Agent-Based Modelling & Simulation for Renewable Resources Management (MISS-ABMS) 2023
 
 **_September - Agropolis, Montpellier, France_**
 
