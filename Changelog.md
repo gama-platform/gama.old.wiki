@@ -90,12 +90,12 @@ This release of GAMA contains new features and fixes, including:
 
 
 ## Preferences
-The description of all preferences can be found at this [page](https://gama-platform.org/wiki/next/Preferences). A number of new preferences have been added to cover existing or new aspects of the platform. They are summarised below.
+The description of all preferences can be found at this [page](https://gama-platform.org/wiki/Preferences). A number of new preferences have been added to cover existing or new aspects of the platform. 
 
 
 
 ## Bug fixes
-You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A%3E%3D2023-04-13+is%3Aclosed). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
+You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A2023-04-13..2023-09-07+is%3Aclosed). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
 
 
 
@@ -115,7 +115,7 @@ The library of models has undergone some changes. Besides making sure all the mo
 --- 
 ---
 
-# Major changes from 1.8.1 to 1.9.1
+# Previous major changes since 1.8.1 brought by 1.9.1
 
 **The GAMA development team is pleased to announce the release of GAMA 1.9.1**
 
