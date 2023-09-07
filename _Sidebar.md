@@ -1,6 +1,5 @@
 ## [Home](Home)
-1. [What's new (1.9.1)](Changelog)
-2. [What's new (1.9.2)](Changelog192)
+1. [What's new](Changelog)
 
 ## [Platform](PlatformDocumentation)
 1. [Installation and Launching](InstallationAndLaunching)
