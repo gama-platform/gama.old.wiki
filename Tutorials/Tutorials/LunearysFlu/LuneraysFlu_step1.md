@@ -113,7 +113,7 @@ species people skills:[moving]{
     }
 }
 ```
-The [ask](Statements#ask) allows an agent to ask other agents to do something (i.e. to execute a sequence of statements). The [at_distance](Operators#at_distance) operator allows to get the list of agents (here of people agents) that are located at a distance lower or equal to the given distance (here 10m). The [flip](Operators#flip) operator allows to test a probability.
+The [ask](Statements#ask) allows an agent to ask other agents to do something (i.e. to execute a sequence of statements). The [at_distance](OperatorsAA#at_distance) operator allows to get the list of agents (here of people agents) that are located at a distance lower or equal to the given distance (here 10m). The [flip](OperatorsDH#flip) operator allows to test a probability.
 
 #### Display
 An agent [aspects](RegularSpecies#the-aspect-statement) have to be defined. An aspect is a way to display the agents of a species: `aspect aspect_name {...}`
