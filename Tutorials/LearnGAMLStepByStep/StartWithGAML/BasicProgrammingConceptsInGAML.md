@@ -488,7 +488,7 @@ Here are some other operators which can be useful to manipulate lists: `sort`, `
 When you will implement your model, you will have to manipulate some random values quite often. 
 
 [//]: # (keyword|operator_rnd)
-To get a random value in a range of value, use the operator [`rnd`](Operators#rnd). You can use this operator in many ways:
+To get a random value in a range of value, use the operator [`rnd`](OperatorsAA#rnd). You can use this operator in many ways:
 
 ```
 int var0 <- rnd (2);    // var0 equals 0, 1 or 2
