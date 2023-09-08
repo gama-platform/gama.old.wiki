@@ -5,9 +5,7 @@
 # Detailed changes.
 
 <details>
- <summary>View detailed changelog</summary>
-
-This release of GAMA contains new features and fixes, including:
+ <summary>This release of GAMA contains new features and fixes, including:</summary>
 
 * 2D displays can now also be locked (only from the user interface currently)
 * A new event has been introduced: `mouse_drag`, an example is available in the model library: [msi.gama.models/models/Visualization and User Interaction/User Interaction/models/Mouse Drag.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/User%20Interaction/models/Mouse%20Drag.gaml)
@@ -66,7 +64,7 @@ This release of GAMA contains new features and fixes, including:
 ### 🔴 Errors 🔴: concepts that need to be written differently
 
 <details>
- <summary>View detailed changelog</summary>
+ <summary>View detailed changes</summary>
 
 * All skills belonging to the "driving" skill have been renamed for more intuitive names, the skill `advanced_driving` has been replaced by `driving`, the skill `skill_road` is replaced by `road_skill` and `skill_road_node` is replaced by `intersection_skill`
 
@@ -103,7 +101,7 @@ You can also check the complete list of the closed issues on the [github reposit
 The library of models has undergone some changes. Besides making sure all the models compile and run fine under the new version of GAMA, it also brings some new models, which are listed below:
 
 <details>
- <summary>View new models list</summary>
+ <summary>View all new models list</summary>
 
 * A model to showcase the use of SVG files: [ummisco.gaml.extensions.image/models/Images/models/SVG Manipulation.gaml](https://github.com/gama-platform/gama/blob/cfda0e49894472cd1475b055f886715d056222f4/ummisco.gaml.extensions.image/models/Images/models/SVG%20Manipulation.gaml)
 * An example model to test the new `mouse_drag` event: [msi.gama.models/models/Visualization and User Interaction/User Interaction/models/Mouse Drag.gaml](https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/Visualization%20and%20User%20Interaction/User%20Interaction/models/Mouse%20Drag.gaml)
