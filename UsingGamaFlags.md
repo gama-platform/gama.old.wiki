@@ -2,9 +2,9 @@
 
 ## What are flags
 
-## Gama flags
+GAMA and most main elements included in proposes various flags to modify the behavior of the application both in the editor or the simulation side. Those are mainly for advanced users and should not be much of a concern for most users.
 
-GAMA proposes some flags to modify the behavior of the IDE. Those are mainly for advanced users and should not be much of a concern for most users.
+## Gama flags
 
 Every GAMA flag have to be set in the `Gama.ini` file as a new line item (or as a VM argument) like this `-D<FLAGNAME>=true/false`. For example :
 ```
