@@ -15,9 +15,9 @@ The relevance of agent-based models depends largely on the quality of the data o
 
 ## GAML, a high-level, intuitive agent-based language
 
-GAMA, although dedicated to providing a scientific approach to model building and exploration, was also developed to be used by non-computer scientists: it is possible to create a simulated world, declare agent species, assign behaviors to them and display them and their interactions in [less than 10 minutes] (https://www.youtube.com/watch?v=YGHw1LSzd-E). 
+GAMA, although dedicated to providing a scientific approach to model building and exploration, was also developed to be used by non-computer scientists: it is possible to create a simulated world, declare agent species, assign behaviors to them and display them and their interactions in [less than 10 minutes](https://www.youtube.com/watch?v=YGHw1LSzd-E). 
 
-GAML also offers all the power needed by advanced modelers: being an agent-oriented language coded in Java, it offers the possibility to build integrated models with [several modeling paradigms] (MultiParadigmModeling), to [explore their parameter space and calibrate them] (ExploringModels) and to run virtual experiments with powerful visualization capabilities, all without leaving the platform.
+GAML also offers all the power needed by advanced modelers: being an agent-oriented language coded in Java, it offers the possibility to build integrated models with [several modeling paradigms](MultiParadigmModeling), to [explore their parameter space and calibrate them](ExploringModels) and to run virtual experiments with powerful visualization capabilities, all without leaving the platform.
 
 GAML can be learned easily by first following the [step-by-step tutorial](LearnGAMLStepByStep) and then exploring the other [tutorials](Tutorials) and educational resources available on this site. Since 2007, the GAMA developers have also provided ongoing support via the [active mailing list](https://groups.google.com/forum/#!forum/gama-platform). Finally, in addition to this online support, [training sessions](TrainingSession) for specialized audiences, on topics such as urban management, epidemiology, risk management, are also organized and delivered by GAMA developers and users. 
 
