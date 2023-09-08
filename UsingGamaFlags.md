@@ -37,5 +37,8 @@ You can, also, quickly just in options for
 
 ## Using JOGL flags
 
+[JOGL](https://jogamp.org/jogl/www/) in addition with [Glugen](https://jogamp.org/gluegen/www/) (both from [JOGAMP](https://jogamp.org/)) are the two libraries used in GAMA for 3D Graphics, Multimedia and Processing.
+
 ### Available flags
-### How to use them
+
+Most of them are documented on [the official documentation website](https://jogamp.org/jogl/doc/userguide/).
