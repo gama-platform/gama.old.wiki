@@ -31,7 +31,7 @@ More precisely, GAMA uses from it the **Eclipse Runtime** which provides the fou
 
 Both components can be tweaked thanks to the eclipse's [Rich Client Platform interface](https://wiki.eclipse.org/Rich_Client_Platform) using some flags and parameters documented in [the official documentation for Eclipse 2022-12](http://help.eclipse.org/2022-12/index.jsp). 
 
-You can, also, quickly just in options for
+You can, also, quickly jump in options for:
 - *Eclipse Runtime* : https://help.eclipse.org/2022-12/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fmisc%2Fruntime-options.html
 - *SWT* : https://www.eclipse.org/swt/faq.php
 
