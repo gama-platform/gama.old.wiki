@@ -4,7 +4,15 @@
 
 ## Gama flags
 
+GAMA proposes some flags to modify the behavior of the IDE. Those are mainly for advanced users and should not be much of a concern for most users.
+
+Every GAMA flag have to be set in the `Gama.ini` file as a new line item like this `-D<FLAGNAME>=true/false`. For example :
+```
+-Denable_logging=false
+```
+
 ### Available flags
+
  * **`enable_debug`**: Set to `true` by default, it `enable` logging the debug messages (DEBUG.OUT(...), DEBUG.ERR(...) which will follow the declaration of DEBUG.ON() on the classes). Set to false to suppress all debug logging (but regular logging using DEBUG.LOG(...) or DEBUG.TIMER(...) will still operate).
  * **`enable_logging`**: Set to `true` by default, it enables simple logging activities using DEBUG.LOG(...), DEBUG.TIMER(...). Set to `false` to prevent all logging activities (incl. debug ones) 
  * **`use_global_preference_store`**: set to `true` by default, it saves the preferences in the global (managed by the JRE) preference store. Set to `false` to save them in each GAMA instance preference store.
