@@ -2,11 +2,11 @@
 
 ## What are flags
 
-GAMA and most main elements included in proposes various flags to modify the behavior of the application both in the editor or the simulation side. Those are mainly for advanced users and should not be much of a concern for most users.
+GAMA and some of its components (software libraries) make it possible to change some of the software behaviors by setting up "flags". Those are mainly for advanced users and should not be much of a concern for most users.
 
 ## Gama flags
 
-Every GAMA flag have to be set in the `Gama.ini` file as a new line item (or as a VM argument) like this `-D<FLAGNAME>=true/false`. For example :
+GAMA flags are flags that are build directly by GAMA developers, they have to be set in the `Gama.ini` file as a new line item (or as a VM argument) like this `-D<FLAGNAME>=true/false`. For example :
 ```
 -Denable_logging=false
 ```
@@ -18,22 +18,23 @@ Every GAMA flag have to be set in the `Gama.ini` file as a new line item (or as 
  * **`use_global_preference_store`**: set to `true` by default, it saves the preferences in the global (managed by the JRE) preference store. Set to `false` to save them in each GAMA instance preference store.
  * **`read_only`**: set to `false` by default, set to `true` if you want the files in the gaml editor to be read-only (impossible to modify them)
 
-### How to use them
 
 
 ## Using Eclipse and SWT flags
 
 GAMA 1.9.2 uses Eclipse 2022-12 as the based component for the IDE. 
 
-More precisely, GAMA uses from it the **Eclipse Runtime** which provides the foundational support for plug-ins, extension points and extensions (among other facilities), it's the application structure and is built on top of the [OSGi framework](http://osgi.org/osgi_technology). GAMA also uses the [**Standard Widget Toolkit**](https://www.eclipse.org/swt/) (or SWT for short). SWT is designed to provide efficient, portable access to the user-interface facilities of the operating systems on which it is implemented.
+More precisely, GAMA uses the **Eclipse Runtime** which provides the foundational support for plug-ins, extension points and extensions (among other facilities), it's the application structure and is built on top of the [OSGi framework](http://osgi.org/osgi_technology). 
+
+GAMA also uses the [**Standard Widget Toolkit**](https://www.eclipse.org/swt/) (or SWT for short). SWT is designed to provide efficient, portable access to the user-interface facilities of the operating systems on which it is implemented.
 
 ### Available flags
 
 Both components can be tweaked thanks to the eclipse's [Rich Client Platform interface](https://wiki.eclipse.org/Rich_Client_Platform) using some flags and parameters documented in [the official documentation for Eclipse 2022-12](http://help.eclipse.org/2022-12/index.jsp). 
 
-You can, also, quickly jump in options for:
-- *Eclipse Runtime* : https://help.eclipse.org/2022-12/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fmisc%2Fruntime-options.html
-- *SWT* : https://www.eclipse.org/swt/faq.php
+Here are some links to more detailed explanations about both components and their respective flags:
+- [Eclipse Runtime](https://help.eclipse.org/2022-12/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fmisc%2Fruntime-options.html)
+- [SWT](https://www.eclipse.org/swt/faq.php)
 
 ## Using JOGL flags
 
