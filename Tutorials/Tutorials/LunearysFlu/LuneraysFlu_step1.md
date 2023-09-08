@@ -24,9 +24,9 @@ Note that the concepts of workspace and projects are explained [here](WorkspaceP
 ### model structure
 A GAMA model is composed of three types of sections:
 
-* **global **: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
+* **global**: this section, that is unique, defines the "world" agent, a special agent of a GAMA model. It represents all that is global to the model: dynamics, variables, actions. In addition, it allows to initialize the simulation (init block).
 * **species** and **grid**: these sections define the species of agents composing the model. Grid is defined in the following model step "vegetation dynamic";
-* **experiment **: these sections define a context of the execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
+* **experiment**: these sections define a context of the execution of the simulations. In particular, it defines the input (parameters) and output (displays, files...) of a model.
 
 More details about the different sections of a GAMA model can be found [here](ModelOrganization).
 
@@ -77,7 +77,7 @@ species people skills:[moving]{
     bool is_infected <- false;
 }
 ```
-Note we use the [rnd](Operators#rnd) operator to define a random value between 2 and 5 for the speed. In addition, we precise a unit for the speed value by using the # symbol. For more details about units, see [here](UnitsAndConstants).
+Note we use the [rnd](OperatorsNR#rnd) operator to define a random value between 2 and 5 for the speed. In addition, we precise a unit for the speed value by using the # symbol. For more details about units, see [here](UnitsAndConstants).
 
 #### Behavior
 GAMA proposes several ways to define the behavior of a species: dynamic variables (update facet), reflexes...
