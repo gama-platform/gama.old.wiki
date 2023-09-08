@@ -6,7 +6,7 @@
 
 GAMA proposes some flags to modify the behavior of the IDE. Those are mainly for advanced users and should not be much of a concern for most users.
 
-Every GAMA flag have to be set in the `Gama.ini` file as a new line item like this `-D<FLAGNAME>=true/false`. For example :
+Every GAMA flag have to be set in the `Gama.ini` file as a new line item (or as a VM argument) like this `-D<FLAGNAME>=true/false`. For example :
 ```
 -Denable_logging=false
 ```
