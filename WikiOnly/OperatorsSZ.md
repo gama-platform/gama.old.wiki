@@ -149,7 +149,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Files-related operators
-[copy_file](OperatorsBC#copy_file), [crs](OperatorsBC#crs), [csv_file](OperatorsBC#csv_file), [delete_file](OperatorsDH#delete_file), [dxf_file](OperatorsDH#dxf_file), [evaluate_sub_model](OperatorsDH#evaluate_sub_model), [file_exists](OperatorsDH#file_exists), [folder](OperatorsDH#folder), [folder_exists](OperatorsDH#folder_exists), [gaml_file](OperatorsDH#gaml_file), [geojson_file](OperatorsDH#geojson_file), [get](OperatorsDH#get), [gif_file](OperatorsDH#gif_file), [gml_file](OperatorsDH#gml_file), [graph6_file](OperatorsDH#graph6_file), [graphdimacs_file](OperatorsDH#graphdimacs_file), [graphdot_file](OperatorsDH#graphdot_file), [graphgexf_file](OperatorsDH#graphgexf_file), [graphgml_file](OperatorsDH#graphgml_file), [graphml_file](OperatorsDH#graphml_file), [graphtsplib_file](OperatorsDH#graphtsplib_file), [grid_file](OperatorsDH#grid_file), [image_file](OperatorsIM#image_file), [is_csv](OperatorsIM#is_csv), [is_dxf](OperatorsIM#is_dxf), [is_gaml](OperatorsIM#is_gaml), [is_geojson](OperatorsIM#is_geojson), [is_gif](OperatorsIM#is_gif), [is_gml](OperatorsIM#is_gml), [is_graph6](OperatorsIM#is_graph6), [is_graphdimacs](OperatorsIM#is_graphdimacs), [is_graphdot](OperatorsIM#is_graphdot), [is_graphgexf](OperatorsIM#is_graphgexf), [is_graphgml](OperatorsIM#is_graphgml), [is_graphml](OperatorsIM#is_graphml), [is_graphtsplib](OperatorsIM#is_graphtsplib), [is_grid](OperatorsIM#is_grid), [is_image](OperatorsIM#is_image), [is_json](OperatorsIM#is_json), [is_obj](OperatorsIM#is_obj), [is_osm](OperatorsIM#is_osm), [is_pgm](OperatorsIM#is_pgm), [is_property](OperatorsIM#is_property), [is_saved_simulation](OperatorsIM#is_saved_simulation), [is_shape](OperatorsIM#is_shape), [is_svg](OperatorsIM#is_svg), [is_text](OperatorsIM#is_text), [is_threeds](OperatorsIM#is_threeds), [is_xml](OperatorsIM#is_xml), [json_file](OperatorsIM#json_file), [new_folder](OperatorsNR#new_folder), [obj_file](OperatorsNR#obj_file), [osm_file](OperatorsNR#osm_file), [pgm_file](OperatorsNR#pgm_file), [property_file](OperatorsNR#property_file), [read](OperatorsNR#read), [rename_file](OperatorsNR#rename_file), [saved_simulation_file](OperatorsSZ#saved_simulation_file), [shape_file](OperatorsSZ#shape_file), [step_sub_model](OperatorsSZ#step_sub_model), [svg_file](OperatorsSZ#svg_file), [text_file](OperatorsSZ#text_file), [threeds_file](OperatorsSZ#threeds_file), [unzip](OperatorsSZ#unzip), [writable](OperatorsSZ#writable), [xml_file](OperatorsSZ#xml_file), [zip](OperatorsSZ#zip), 
+[agent_file](OperatorsAA#agent_file), [copy_file](OperatorsBC#copy_file), [crs](OperatorsBC#crs), [csv_file](OperatorsBC#csv_file), [delete_file](OperatorsDH#delete_file), [dxf_file](OperatorsDH#dxf_file), [evaluate_sub_model](OperatorsDH#evaluate_sub_model), [file_exists](OperatorsDH#file_exists), [folder](OperatorsDH#folder), [folder_exists](OperatorsDH#folder_exists), [gaml_file](OperatorsDH#gaml_file), [geojson_file](OperatorsDH#geojson_file), [get](OperatorsDH#get), [gif_file](OperatorsDH#gif_file), [gml_file](OperatorsDH#gml_file), [graph6_file](OperatorsDH#graph6_file), [graphdimacs_file](OperatorsDH#graphdimacs_file), [graphdot_file](OperatorsDH#graphdot_file), [graphgexf_file](OperatorsDH#graphgexf_file), [graphgml_file](OperatorsDH#graphgml_file), [graphml_file](OperatorsDH#graphml_file), [graphtsplib_file](OperatorsDH#graphtsplib_file), [grid_file](OperatorsDH#grid_file), [image_file](OperatorsIM#image_file), [is_agent](OperatorsIM#is_agent), [is_csv](OperatorsIM#is_csv), [is_dxf](OperatorsIM#is_dxf), [is_gaml](OperatorsIM#is_gaml), [is_geojson](OperatorsIM#is_geojson), [is_gif](OperatorsIM#is_gif), [is_gml](OperatorsIM#is_gml), [is_graph6](OperatorsIM#is_graph6), [is_graphdimacs](OperatorsIM#is_graphdimacs), [is_graphdot](OperatorsIM#is_graphdot), [is_graphgexf](OperatorsIM#is_graphgexf), [is_graphgml](OperatorsIM#is_graphgml), [is_graphml](OperatorsIM#is_graphml), [is_graphtsplib](OperatorsIM#is_graphtsplib), [is_grid](OperatorsIM#is_grid), [is_image](OperatorsIM#is_image), [is_json](OperatorsIM#is_json), [is_obj](OperatorsIM#is_obj), [is_osm](OperatorsIM#is_osm), [is_pgm](OperatorsIM#is_pgm), [is_property](OperatorsIM#is_property), [is_shape](OperatorsIM#is_shape), [is_simulation](OperatorsIM#is_simulation), [is_svg](OperatorsIM#is_svg), [is_text](OperatorsIM#is_text), [is_threeds](OperatorsIM#is_threeds), [is_xml](OperatorsIM#is_xml), [json_file](OperatorsIM#json_file), [new_folder](OperatorsNR#new_folder), [obj_file](OperatorsNR#obj_file), [osm_file](OperatorsNR#osm_file), [pgm_file](OperatorsNR#pgm_file), [property_file](OperatorsNR#property_file), [read](OperatorsNR#read), [rename_file](OperatorsNR#rename_file), [shape_file](OperatorsSZ#shape_file), [simulation_file](OperatorsSZ#simulation_file), [step_sub_model](OperatorsSZ#step_sub_model), [svg_file](OperatorsSZ#svg_file), [text_file](OperatorsSZ#text_file), [threeds_file](OperatorsSZ#threeds_file), [unzip](OperatorsSZ#unzip), [writable](OperatorsSZ#writable), [xml_file](OperatorsSZ#xml_file), [zip](OperatorsSZ#zip), 
 
 ----
 
@@ -158,8 +158,8 @@ Note that due to the fact that actions are written by modelers, the general func
 
 ----
 
-### Gen*
-[add_attribute](OperatorsAA#add_attribute), [add_census_file](OperatorsAA#add_census_file), [add_mapper](OperatorsAA#add_mapper), [add_marginals](OperatorsAA#add_marginals), [add_range_attribute](OperatorsAA#add_range_attribute), [with_generation_algo](OperatorsSZ#with_generation_algo), 
+### GamaSVGFile
+[image](OperatorsIM#image), 
 
 ----
 
@@ -204,7 +204,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Matrix-related operators
-[-](OperatorsAA#-), [/](OperatorsAA#/), [.](OperatorsAA#.), [*](OperatorsAA#*), [+](OperatorsAA#+), [append_horizontally](OperatorsAA#append_horizontally), [append_vertically](OperatorsAA#append_vertically), [column_at](OperatorsBC#column_at), [columns_list](OperatorsBC#columns_list), [determinant](OperatorsDH#determinant), [eigenvalues](OperatorsDH#eigenvalues), [index_of](OperatorsIM#index_of), [inverse](OperatorsIM#inverse), [last_index_of](OperatorsIM#last_index_of), [row_at](OperatorsNR#row_at), [rows_list](OperatorsNR#rows_list), [shuffle](OperatorsSZ#shuffle), [trace](OperatorsSZ#trace), [transpose](OperatorsSZ#transpose), 
+[-](OperatorsAA#-), [/](OperatorsAA#/), [.](OperatorsAA#.), [*](OperatorsAA#*), [+](OperatorsAA#+), [append_horizontally](OperatorsAA#append_horizontally), [append_vertically](OperatorsAA#append_vertically), [column_at](OperatorsBC#column_at), [columns_list](OperatorsBC#columns_list), [determinant](OperatorsDH#determinant), [eigenvalues](OperatorsDH#eigenvalues), [flatten](OperatorsDH#flatten), [index_of](OperatorsIM#index_of), [inverse](OperatorsIM#inverse), [last_index_of](OperatorsIM#last_index_of), [row_at](OperatorsNR#row_at), [rows_list](OperatorsNR#rows_list), [shuffle](OperatorsSZ#shuffle), [trace](OperatorsSZ#trace), [transpose](OperatorsSZ#transpose), 
 
 ----
 
@@ -229,12 +229,12 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Random operators
-[binomial](OperatorsBC#binomial), [flip](OperatorsDH#flip), [gamma_density](OperatorsDH#gamma_density), [gamma_rnd](OperatorsDH#gamma_rnd), [gamma_trunc_rnd](OperatorsDH#gamma_trunc_rnd), [gauss](OperatorsDH#gauss), [generate_terrain](OperatorsDH#generate_terrain), [lognormal_density](OperatorsIM#lognormal_density), [lognormal_rnd](OperatorsIM#lognormal_rnd), [lognormal_trunc_rnd](OperatorsIM#lognormal_trunc_rnd), [poisson](OperatorsNR#poisson), [rnd](OperatorsNR#rnd), [rnd_choice](OperatorsNR#rnd_choice), [sample](OperatorsSZ#sample), [shuffle](OperatorsSZ#shuffle), [skew_gauss](OperatorsSZ#skew_gauss), [truncated_gauss](OperatorsSZ#truncated_gauss), [weibull_density](OperatorsSZ#weibull_density), [weibull_rnd](OperatorsSZ#weibull_rnd), [weibull_trunc_rnd](OperatorsSZ#weibull_trunc_rnd), 
+[binomial](OperatorsBC#binomial), [exp_density](OperatorsDH#exp_density), [exp_rnd](OperatorsDH#exp_rnd), [flip](OperatorsDH#flip), [gamma_density](OperatorsDH#gamma_density), [gamma_rnd](OperatorsDH#gamma_rnd), [gamma_trunc_rnd](OperatorsDH#gamma_trunc_rnd), [gauss](OperatorsDH#gauss), [generate_terrain](OperatorsDH#generate_terrain), [lognormal_density](OperatorsIM#lognormal_density), [lognormal_rnd](OperatorsIM#lognormal_rnd), [lognormal_trunc_rnd](OperatorsIM#lognormal_trunc_rnd), [poisson](OperatorsNR#poisson), [rnd](OperatorsNR#rnd), [rnd_choice](OperatorsNR#rnd_choice), [sample](OperatorsSZ#sample), [shuffle](OperatorsSZ#shuffle), [skew_gauss](OperatorsSZ#skew_gauss), [truncated_gauss](OperatorsSZ#truncated_gauss), [weibull_density](OperatorsSZ#weibull_density), [weibull_rnd](OperatorsSZ#weibull_rnd), [weibull_trunc_rnd](OperatorsSZ#weibull_trunc_rnd), 
 
 ----
 
 ### ReverseOperators
-[restore_simulation](OperatorsNR#restore_simulation), [restore_simulation_from_file](OperatorsNR#restore_simulation_from_file), [save_simulation](OperatorsSZ#save_simulation), [serialize](OperatorsSZ#serialize), [serialize_agent](OperatorsSZ#serialize_agent), 
+[serialize](OperatorsSZ#serialize), 
 
 ----
 
@@ -304,7 +304,7 @@ Note that due to the fact that actions are written by modelers, the general func
 ----
 
 ### Types-related operators
-[action](OperatorsAA#action), [agent](OperatorsAA#agent), [attributes](OperatorsAA#attributes), [BDIPlan](OperatorsBC#bdiplan), [bool](OperatorsBC#bool), [container](OperatorsBC#container), [conversation](OperatorsBC#conversation), [directory](OperatorsDH#directory), [emotion](OperatorsDH#emotion), [file](OperatorsDH#file), [float](OperatorsDH#float), [gaml_type](OperatorsDH#gaml_type), [gen_population_generator](OperatorsDH#gen_population_generator), [gen_range](OperatorsDH#gen_range), [geometry](OperatorsDH#geometry), [graph](OperatorsDH#graph), [int](OperatorsIM#int), [kml](OperatorsIM#kml), [list](OperatorsIM#list), [map](OperatorsIM#map), [matrix](OperatorsIM#matrix), [mental_state](OperatorsIM#mental_state), [message](OperatorsIM#message), [Norm](OperatorsNR#norm), [pair](OperatorsNR#pair), [path](OperatorsNR#path), [point](OperatorsNR#point), [predicate](OperatorsNR#predicate), [regression](OperatorsNR#regression), [rgb](OperatorsNR#rgb), [Sanction](OperatorsSZ#sanction), [skill](OperatorsSZ#skill), [social_link](OperatorsSZ#social_link), [species](OperatorsSZ#species), [topology](OperatorsSZ#topology), [unknown](OperatorsSZ#unknown), 
+[action](OperatorsAA#action), [agent](OperatorsAA#agent), [attributes](OperatorsAA#attributes), [BDIPlan](OperatorsBC#bdiplan), [bool](OperatorsBC#bool), [container](OperatorsBC#container), [conversation](OperatorsBC#conversation), [directory](OperatorsDH#directory), [emotion](OperatorsDH#emotion), [file](OperatorsDH#file), [float](OperatorsDH#float), [gaml_type](OperatorsDH#gaml_type), [geometry](OperatorsDH#geometry), [graph](OperatorsDH#graph), [int](OperatorsIM#int), [kml](OperatorsIM#kml), [list](OperatorsIM#list), [map](OperatorsIM#map), [matrix](OperatorsIM#matrix), [mental_state](OperatorsIM#mental_state), [message](OperatorsIM#message), [Norm](OperatorsNR#norm), [pair](OperatorsNR#pair), [path](OperatorsNR#path), [point](OperatorsNR#point), [predicate](OperatorsNR#predicate), [regression](OperatorsNR#regression), [rgb](OperatorsNR#rgb), [Sanction](OperatorsSZ#sanction), [skill](OperatorsSZ#skill), [social_link](OperatorsSZ#social_link), [species](OperatorsSZ#species), [topology](OperatorsSZ#topology), [unknown](OperatorsSZ#unknown), 
 
 ----
 
@@ -355,49 +355,6 @@ list var1 <- sample([2,10,1],2,false,[0.1,0.7,0.2]); // var1 equals [10,2]
 
 #### Result: 
 casts the operand in a Sanction object.
-    	
-----
-
-
-
-
-
-### `save_simulation`
-
-#### Possible uses: 
-  * **`save_simulation`** (`string`) --->  `int` 
-
-#### Result: 
-saves the current simulation in a  given file  
-
-#### Comment: 
-About to be deprecated, the save statement should be used instead.
-    	
-----
-
-
-
-
-
-### `saved_simulation_file`
-
-#### Possible uses: 
-  * **`saved_simulation_file`** (`string`) --->  `file`
-  * `string` **`saved_simulation_file`** `list<agent>` --->  `file`
-  * **`saved_simulation_file`** (`string` , `list<agent>`) --->  `file`
-  * `string` **`saved_simulation_file`** `bool` --->  `file`
-  * **`saved_simulation_file`** (`string` , `bool`) --->  `file` 
-
-#### Result: 
-Constructs a file of type saved_simulation. Allowed extensions are limited to gsim, gasim
-
-#### Special cases:     
-  * saved_simulation_file(string): Constructor for saved simulation files: read the metadata and content.    
-  * saved_simulation_file(string,list<agent>): Constructor for saved simulation files from a list of agents: it is used with aim of saving a simulation agent.    
-  * saved_simulation_file(string,bool): Constructor for saved simulation files: read the metadata. If and only if the boolean operand is true, the content of the file is read.    
-
-
-**See also:** [is_saved_simulation](OperatorsIM#is_saved_simulation), 
     	
 ----
 
@@ -466,33 +423,20 @@ geometry var0 <- shape scaled_to {10,10}; // var0 equals a geometry correspondin
 ### `serialize`
 
 #### Possible uses: 
-  * **`serialize`** (`unknown`) --->  `string` 
+  * **`serialize`** (`agent`) --->  `string`
+  * **`serialize`** (`unknown`) --->  `string`
+  * `agent` **`serialize`** `string` --->  `string`
+  * **`serialize`** (`agent` , `string`) --->  `string`
+  * **`serialize`** (`agent`, `string`, `bool`) --->  `string` 
 
 #### Result: 
-It serializes any object, i.e.transforms it into a string.    
+Serializes any agent/simulation into a string, using the format passed in parameter (either 'binary', 'xml' or 'json'). The result is not compressed.The result of this operator can be then used in the `from:` facet of `restore` or `create` statements
+Serializes any agent/simulation into a string, using the default 'binary' format. The result is not compressed.The result of this operator can be then used in the `from:` facet of `restore` or `create` statements
+Serializes any item into a string, using the default 'xml' format. Agents and simulations are serialized using the default 'binary' format when not specified
+Serializes any agent/simulation into a string, using the format passed in parameter (either 'binary', 'xml' or 'json'). The result is compressed if the last parameter is true.The result of this operator can be then used in the `from:` facet of `restore` or `create` statements    
 
 
-**See also:** [serialize_agent](OperatorsSZ#serialize_agent), 
-    	
-----
-
-
-
-
-
-### `serialize_agent`
-
-#### Possible uses: 
-  * **`serialize_agent`** (`agent`) --->  `string` 
-
-#### Result: 
-searializes an agent (i.e. transforms into a string value).  
-
-#### Comment: 
-As a simulation is a particular agent, it can be used to serialize a simulation and save it.    
-
-
-**See also:** [serialize](OperatorsSZ#serialize), 
+**See also:** [](OperatorsSZ#), [deserialize](OperatorsSZ#deserialize), 
     	
 ----
 
@@ -545,19 +489,19 @@ social_link set_agent agentA
 ### `set_agent_cause`
 
 #### Possible uses: 
-  * `emotion` **`set_agent_cause`** `agent` --->  `emotion`
-  * **`set_agent_cause`** (`emotion` , `agent`) --->  `emotion`
   * `predicate` **`set_agent_cause`** `agent` --->  `predicate`
-  * **`set_agent_cause`** (`predicate` , `agent`) --->  `predicate` 
+  * **`set_agent_cause`** (`predicate` , `agent`) --->  `predicate`
+  * `emotion` **`set_agent_cause`** `agent` --->  `emotion`
+  * **`set_agent_cause`** (`emotion` , `agent`) --->  `emotion` 
 
 #### Result: 
-change the agentCause value of the given emotion
 change the agentCause value of the given predicate
+change the agentCause value of the given emotion
 
 #### Examples: 
 ``` 
-new_emotion set_agent_cause agentA 
-predicate set_agent_cause agentA
+predicate set_agent_cause agentA 
+new_emotion set_agent_cause agentA
 ```
   
     	
@@ -831,8 +775,8 @@ Sets the z ordinate of the n-th point of a geometry to the value provided by the
 
 #### Examples: 
 ``` 
-set_z (triangle(3), 1, 3.0) 
-triangle(3) set_z [5,10,14]
+triangle(3) set_z [5,10,14] 
+set_z (triangle(3), 1, 3.0)
 ```
   
     	
@@ -928,9 +872,9 @@ Application of a sharpening filter to the image passed in parameter. This operat
 ### `shuffle`
 
 #### Possible uses: 
-  * **`shuffle`** (`string`) --->  `string`
   * **`shuffle`** (`matrix`) --->  `matrix`
-  * **`shuffle`** (`container`) --->  `list` 
+  * **`shuffle`** (`container`) --->  `list`
+  * **`shuffle`** (`string`) --->  `string` 
 
 #### Result: 
 The elements of the operand in random order.
@@ -940,9 +884,9 @@ The elements of the operand in random order.
 
 #### Examples: 
 ``` 
-string var0 <- shuffle ('abc'); // var0 equals 'bac' (for example) 
-matrix var1 <- shuffle (matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var1 equals matrix([["c12","c21","c11"],["c13","c22","c23"]]) (for example) 
-list var2 <- shuffle ([12, 13, 14]); // var2 equals [14,12,13] (for example)
+matrix var0 <- shuffle (matrix([["c11","c12","c13"],["c21","c22","c23"]])); // var0 equals matrix([["c12","c21","c11"],["c13","c22","c23"]]) (for example) 
+list var1 <- shuffle ([12, 13, 14]); // var1 equals [14,12,13] (for example) 
+string var2 <- shuffle ('abc'); // var2 equals 'bac' (for example)
 ```
       
 
@@ -958,8 +902,8 @@ list var2 <- shuffle ([12, 13, 14]); // var2 equals [14,12,13] (for example)
 ### `signum`
 
 #### Possible uses: 
-  * **`signum`** (`float`) --->  `int`
-  * **`signum`** (`int`) --->  `int` 
+  * **`signum`** (`int`) --->  `int`
+  * **`signum`** (`float`) --->  `int` 
 
 #### Result: 
 Returns -1 if the argument is negative, +1 if it is positive, 0 if it is equal to zero or not a number
@@ -967,12 +911,12 @@ Returns -1 if the argument is negative, +1 if it is positive, 0 if it is equal t
 
 #### Examples: 
 ``` 
-int var0 <- signum(-12.8); // var0 equals -1 
-int var1 <- signum(14.5); // var1 equals 1 
-int var2 <- signum(0.0); // var2 equals 0 
-int var3 <- signum(-12); // var3 equals -1 
-int var4 <- signum(14); // var4 equals 1 
-int var5 <- signum(0); // var5 equals 0
+int var0 <- signum(-12); // var0 equals -1 
+int var1 <- signum(14); // var1 equals 1 
+int var2 <- signum(0); // var2 equals 0 
+int var3 <- signum(-12.8); // var3 equals -1 
+int var4 <- signum(14.5); // var4 equals 1 
+int var5 <- signum(0.0); // var5 equals 0
 ```
   
     	
@@ -1032,6 +976,26 @@ The algorithm used for the simplification is Douglas-Peucker
 geometry var0 <- self simplification 0.1; // var0 equals the geometry resulting from the application of the Douglas-Peuker algorithm on the geometry of the agent applying the operator with a tolerance distance of 0.1.
 ```
   
+    	
+----
+
+
+
+
+
+### `simulation_file`
+
+#### Possible uses: 
+  * **`simulation_file`** (`string`) --->  `file` 
+
+#### Result: 
+Constructs a file of type simulation. Allowed extensions are limited to gsim, simulation
+
+#### Special cases:     
+  * simulation_file(string): File containing 	a saved simulation. Three internal formats are supported: json, xml and java binary serialisation protocol    
+
+
+**See also:** [is_simulation](OperatorsIM#is_simulation), 
     	
 ----
 
@@ -1127,9 +1091,9 @@ every(2#days) since (starting_date + 1#day) // the computation will return true 
 A list of geometries (polylines) corresponding to the skeleton of the operand geometry (geometry, agent)
 
 #### Special cases:     
+  * It can be used with 2 additional float operands: the tolerances for the clipping and for the triangulation    
   * It can be used with 3 additional float operands: the tolerance for the clipping, the  tolerance for the triangulation, and the approximation for the clipping.    
-  * It can be used with 1 additional float operand: the tolerance for the clipping.    
-  * It can be used with 2 additional float operands: the tolerances for the clipping and for the triangulation
+  * It can be used with 1 additional float operand: the tolerance for the clipping.
 
 #### Examples: 
 ``` 
@@ -1242,9 +1206,9 @@ geometry var0 <- smooth(square(10), 0.0); // var0 equals a 'rounded' square
   * **`snapshot`** (`agent`, `string`, `point`) --->  `image` 
 
 #### Result: 
-Takes a snapshot of the display whose name is passed in parameter and returns the image. The search for the display begins in the agent passed in parameter and, if not found, its experiment. A custom size (a point representing width x height) can be given Returns nil if no display can be found or the snapshot cannot be taken.
-Takes a snapshot of the display whose name is passed in parameter and returns the image. The search for the display begins in the current agent's simulation and, if not found, its experiment. Returns nil if no display can be found or the snapshot cannot be taken.
 Takes a snapshot of the display whose name is passed in parameter and returns the image. The search for the display begins in the agent passed in parameter and, if not found, its experiment. The size of the snapshot will be that of the viewReturns nil if no display can be found or the snapshot cannot be taken.
+Takes a snapshot of the display whose name is passed in parameter and returns the image. The search for the display begins in the current agent's simulation and, if not found, its experiment. Returns nil if no display can be found or the snapshot cannot be taken.
+Takes a snapshot of the display whose name is passed in parameter and returns the image. The search for the display begins in the agent passed in parameter and, if not found, its experiment. A custom size (a point representing width x height) can be given Returns nil if no display can be found or the snapshot cannot be taken.
     	
 ----
 
@@ -1515,10 +1479,10 @@ list<geometry> var0 <- polyline([{1,2},{4,6}]) split_at {7,6}; // var0 equals [p
 ### `split_geometry`
 
 #### Possible uses: 
-  * `geometry` **`split_geometry`** `point` --->  `list<geometry>`
-  * **`split_geometry`** (`geometry` , `point`) --->  `list<geometry>`
   * `geometry` **`split_geometry`** `float` --->  `list<geometry>`
   * **`split_geometry`** (`geometry` , `float`) --->  `list<geometry>`
+  * `geometry` **`split_geometry`** `point` --->  `list<geometry>`
+  * **`split_geometry`** (`geometry` , `point`) --->  `list<geometry>`
   * **`split_geometry`** (`geometry`, `int`, `int`) --->  `list<geometry>` 
 
 #### Result: 
@@ -1526,9 +1490,9 @@ A list of geometries that result from the decomposition of the geometry by squar
 
 #### Examples: 
 ``` 
-list<geometry> var0 <- to_rectangles(self, 10,20); // var0 equals the list of the geometries corresponding to the decomposition of the geometry of the agent applying the operator 
-list<geometry> var1 <- to_rectangles(self, {10.0, 15.0}); // var1 equals the list of the geometries corresponding to the decomposition of the geometry by rectangles of size 10.0, 15.0 
-list<geometry> var2 <- to_squares(self, 10.0); // var2 equals the list of the geometries corresponding to the decomposition of the geometry by squares of side size 10.0
+list<geometry> var0 <- to_squares(self, 10.0); // var0 equals the list of the geometries corresponding to the decomposition of the geometry by squares of side size 10.0 
+list<geometry> var1 <- to_rectangles(self, 10,20); // var1 equals the list of the geometries corresponding to the decomposition of the geometry of the agent applying the operator 
+list<geometry> var2 <- to_rectangles(self, {10.0, 15.0}); // var2 equals the list of the geometries corresponding to the decomposition of the geometry by rectangles of size 10.0, 15.0
 ```
   
     	
@@ -1546,15 +1510,15 @@ list<geometry> var2 <- to_squares(self, 10.0); // var2 equals the list of the ge
   * **`split_in`** (`list<unknown>`, `int`, `bool`) --->  `list<list<unknown>>` 
 
 #### Result: 
-Splits a list of numbers into n bins defined by n-1 bounds between the minimum and maximum values found in the first argument. The boolean argument controls whether or not the splitting is  strict (if true, elements are in the ith bin if they are strictly smaller than the ith bound)
 Splits a list of numbers into n bins defined by n-1 bounds between the minimum and maximum values found in the first argument. The splitting is strict (i.e. elements are in the ith bin if they are strictly smaller than the ith bound)
+Splits a list of numbers into n bins defined by n-1 bounds between the minimum and maximum values found in the first argument. The boolean argument controls whether or not the splitting is  strict (if true, elements are in the ith bin if they are strictly smaller than the ith bound)
 
 #### Examples: 
 ``` 
-list<float> l <- [1.0,3.1,5.2,6.0,9.2,11.1,12.0,13.0,19.9,35.9,40.0]; 
-list<list<unknown>> var1 <- split_in(l,3, true); // var1 equals [[1.0,3.1,5.2,6.0,9.2,11.1,12.0,13.0],[19.9],[35.9,40.0]] 
 list<float> li <- [1.0,3.1,5.2,6.0,9.2,11.1,12.0,13.0,19.9,35.9,40.0]; 
-list<list<unknown>> var3 <- split_in(li,3); // var3 equals [[1.0,3.1,5.2,6.0,9.2,11.1,12.0,13.0],[19.9],[35.9,40.0]]
+list<list<unknown>> var1 <- split_in(li,3); // var1 equals [[1.0,3.1,5.2,6.0,9.2,11.1,12.0,13.0],[19.9],[35.9,40.0]] 
+list<float> l <- [1.0,3.1,5.2,6.0,9.2,11.1,12.0,13.0,19.9,35.9,40.0]; 
+list<list<unknown>> var3 <- split_in(l,3, true); // var3 equals [[1.0,3.1,5.2,6.0,9.2,11.1,12.0,13.0],[19.9],[35.9,40.0]]
 ```
       
 
@@ -1575,8 +1539,8 @@ list<list<unknown>> var3 <- split_in(li,3); // var3 equals [[1.0,3.1,5.2,6.0,9.2
   * **`split_lines`** (`container<unknown,geometry>` , `bool`) --->  `list<geometry>` 
 
 #### Result: 
-A list of geometries resulting after cutting the lines at their intersections.
 A list of geometries resulting after cutting the lines at their intersections. if the last boolean operand is set to true, the split lines will import the attributes of the initial lines
+A list of geometries resulting after cutting the lines at their intersections.
 
 #### Examples: 
 ``` 
@@ -1652,8 +1616,8 @@ list var2 <- 'to be or not to be,that is the question' split_with ' ,'; // var2 
 ### `sqrt`
 
 #### Possible uses: 
-  * **`sqrt`** (`float`) --->  `float`
-  * **`sqrt`** (`int`) --->  `float` 
+  * **`sqrt`** (`int`) --->  `float`
+  * **`sqrt`** (`float`) --->  `float` 
 
 #### Result: 
 Returns the square root of the operand.
@@ -1972,8 +1936,8 @@ list var2 <- graphEpidemio successors_of node({34,56}); // var2 equals []
 ### `sum`
 
 #### Possible uses: 
-  * **`sum`** (`graph`) --->  `float`
-  * **`sum`** (`container`) --->  `unknown` 
+  * **`sum`** (`container`) --->  `unknown`
+  * **`sum`** (`graph`) --->  `float` 
 
 #### Result: 
 the sum of all the elements of the operand  
@@ -2052,9 +2016,7 @@ unknown var0 <- [1,2] sum_of (each * 100 ); // var0 equals 300
 ### `svg_file`
 
 #### Possible uses: 
-  * **`svg_file`** (`string`) --->  `file`
-  * `string` **`svg_file`** `point` --->  `file`
-  * **`svg_file`** (`string` , `point`) --->  `file` 
+  * **`svg_file`** (`string`) --->  `file` 
 
 #### Result: 
 Constructs a file of type svg. Allowed extensions are limited to svg
@@ -2064,13 +2026,6 @@ Constructs a file of type svg. Allowed extensions are limited to svg
   
 ``` 
 file f <-svg_file("file.svg");
-``` 
-
-    
-  * svg_file(string,point): This file constructor allows to read a svg file, specifying the size of the bounding box 
-  
-``` 
-file f <-svg_file("file.svg", {10,10});
 ``` 
 
     
@@ -2108,8 +2063,8 @@ float var0 <- t_test([10.0,5.0,1.0, 3.0],[1.0,10.0,5.0,1.0]); // var0 equals 0.0
 ### `tan`
 
 #### Possible uses: 
-  * **`tan`** (`int`) --->  `float`
-  * **`tan`** (`float`) --->  `float` 
+  * **`tan`** (`float`) --->  `float`
+  * **`tan`** (`int`) --->  `float` 
 
 #### Result: 
 Returns the value (in [-1,1]) of the trigonometric tangent of the operand (in decimal degrees).
@@ -2316,8 +2271,8 @@ threeds_file f <- threeds_file("file");
   * **`tinted_with`** (`image`, `rgb`, `float`) --->  `image` 
 
 #### Result: 
-Returns the image tinted using the color passed in parameter and a factor between 0 and 1, determining the transparency of the dyeing to apply. The original image is left untouched
 Returns the image tinted using the color passed in parameter. This effectively multiplies the colors of the image by it. The original image is left untouched
+Returns the image tinted using the color passed in parameter and a factor between 0 and 1, determining the transparency of the dyeing to apply. The original image is left untouched
     	
 ----
 
@@ -2326,6 +2281,7 @@ Returns the image tinted using the color passed in parameter. This effectively m
 
 
 ### `to`
+   Same signification as [until](OperatorsSZ#until)
 
 #### Possible uses: 
   * `date` **`to`** `date` --->  `list<date>`
@@ -2361,17 +2317,17 @@ date('2000-01-01') to date('2010-01-01') // builds an interval between these two
   * **`to_GAMA_CRS`** (`geometry` , `string`) --->  `geometry`
 
 #### Special cases:     
-  * returns the geometry corresponding to the transformation of the given geometry to the GAMA CRS (Coordinate Reference System) assuming the given geometry is referenced by the current CRS, the one corresponding to the world's agent one 
-  
-``` 
-geometry var0 <- to_GAMA_CRS({121,14}); // var0 equals a geometry corresponding to the agent geometry transformed into the GAMA CRS
-``` 
-
-    
   * returns the geometry corresponding to the transformation of the given geometry to the GAMA CRS (Coordinate Reference System) assuming the given geometry is referenced by given CRS 
   
 ``` 
-geometry var1 <- to_GAMA_CRS({121,14}, "EPSG:4326"); // var1 equals a geometry corresponding to the agent geometry transformed into the GAMA CRS
+geometry var0 <- to_GAMA_CRS({121,14}, "EPSG:4326"); // var0 equals a geometry corresponding to the agent geometry transformed into the GAMA CRS
+``` 
+
+    
+  * returns the geometry corresponding to the transformation of the given geometry to the GAMA CRS (Coordinate Reference System) assuming the given geometry is referenced by the current CRS, the one corresponding to the world's agent one 
+  
+``` 
+geometry var1 <- to_GAMA_CRS({121,14}); // var1 equals a geometry corresponding to the agent geometry transformed into the GAMA CRS
 ``` 
 
 
@@ -2509,6 +2465,7 @@ list<geometry> var0 <- to_segments(line([{10,10},{80,10},{80,80}])); // var0 equ
 
 
 ### `to_squares`
+   Same signification as [split_geometry](OperatorsSZ#split_geometry)
 
 #### Possible uses: 
   * **`to_squares`** (`geometry`, `float`, `bool`) --->  `list<geometry>`
@@ -2516,15 +2473,15 @@ list<geometry> var0 <- to_segments(line([{10,10},{80,10},{80,80}])); // var0 equ
   * **`to_squares`** (`geometry`, `int`, `bool`, `float`) --->  `list<geometry>` 
 
 #### Result: 
+A list of a given number of squares from the decomposition of the geometry into squares (geometry, nb_square, overlaps, precision_coefficient), if overlaps = true, add the squares that overlap the border of the geometry, coefficient_precision should be close to 1.0
 A list of squares of the size corresponding to the given size that result from the decomposition of the geometry into squares (geometry, size, overlaps), if overlaps = true, add the squares that overlap the border of the geometry
 A list of a given number of squares from the decomposition of the geometry into squares (geometry, nb_square, overlaps), if overlaps = true, add the squares that overlap the border of the geometry
-A list of a given number of squares from the decomposition of the geometry into squares (geometry, nb_square, overlaps, precision_coefficient), if overlaps = true, add the squares that overlap the border of the geometry, coefficient_precision should be close to 1.0
 
 #### Examples: 
 ``` 
-list<geometry> var0 <- to_squares(self, 10.0, true); // var0 equals the list of squares of side size 10.0 corresponding to the discretization into squares of the geometry of the agent applying the operator. The squares overlapping the border of the geometry are kept 
-list<geometry> var1 <- to_squares(self, 10, true); // var1 equals the list of 10 squares corresponding to the discretization into squares of the geometry of the agent applying the operator. The squares overlapping the border of the geometry are kept 
-list<geometry> var2 <- to_squares(self, 10, true, 0.99); // var2 equals the list of 10 squares corresponding to the discretization into squares of the geometry of the agent applying the operator. The squares overlapping the border of the geometry are kept
+list<geometry> var0 <- to_squares(self, 10, true, 0.99); // var0 equals the list of 10 squares corresponding to the discretization into squares of the geometry of the agent applying the operator. The squares overlapping the border of the geometry are kept 
+list<geometry> var1 <- to_squares(self, 10.0, true); // var1 equals the list of squares of side size 10.0 corresponding to the discretization into squares of the geometry of the agent applying the operator. The squares overlapping the border of the geometry are kept 
+list<geometry> var2 <- to_squares(self, 10, true); // var2 equals the list of 10 squares corresponding to the discretization into squares of the geometry of the agent applying the operator. The squares overlapping the border of the geometry are kept
 ```
   
     	
@@ -2546,8 +2503,8 @@ A list of geometries resulting after spliting the geometry into sub-geometries.
 
 #### Examples: 
 ``` 
-list<geometry> var0 <- to_sub_geometries(rectangle(10, 50), [0.1, 0.5, 0.4], 1.0); // var0 equals a list of three geometries corresponding to 3 sub-geometries using cubes of 1m size 
-list<geometry> var1 <- to_sub_geometries(rectangle(10, 50), [0.1, 0.5, 0.4]); // var1 equals a list of three geometries corresponding to 3 sub-geometries
+list<geometry> var0 <- to_sub_geometries(rectangle(10, 50), [0.1, 0.5, 0.4]); // var0 equals a list of three geometries corresponding to 3 sub-geometries 
+list<geometry> var1 <- to_sub_geometries(rectangle(10, 50), [0.1, 0.5, 0.4], 1.0); // var1 equals a list of three geometries corresponding to 3 sub-geometries using cubes of 1m size
 ```
   
     	
@@ -2825,8 +2782,8 @@ geometry var1 <- triangle(5, 10); // var1 equals a geometry as a triangle with a
 ### `triangulate`
 
 #### Possible uses: 
-  * **`triangulate`** (`list<geometry>`) --->  `list<geometry>`
   * **`triangulate`** (`geometry`) --->  `list<geometry>`
+  * **`triangulate`** (`list<geometry>`) --->  `list<geometry>`
   * `geometry` **`triangulate`** `float` --->  `list<geometry>`
   * **`triangulate`** (`geometry` , `float`) --->  `list<geometry>`
   * **`triangulate`** (`geometry`, `float`, `float`) --->  `list<geometry>`
@@ -2834,18 +2791,18 @@ geometry var1 <- triangle(5, 10); // var1 equals a geometry as a triangle with a
 
 #### Result: 
 A list of geometries (triangles) corresponding to the Delaunay triangulation of the operand geometry (geometry, agent, point, use_approx_clipping) with the given tolerance for the clipping and for the triangulation with using an approximate clipping is the last operand is true
-A list of geometries (triangles) corresponding to the Delaunay triangulation of the operand geometry (geometry, agent, point) with the given tolerance for the clipping
-A list of geometries (triangles) corresponding to the Delaunay triangulation of the operand geometry (geometry, agent, point) with the given tolerance for the clipping and for the triangulation
-A list of geometries (triangles) corresponding to the Delaunay triangulation computed from the list of polylines
 A list of geometries (triangles) corresponding to the Delaunay triangulation of the operand geometry (geometry, agent, point)
+A list of geometries (triangles) corresponding to the Delaunay triangulation of the operand geometry (geometry, agent, point) with the given tolerance for the clipping and for the triangulation
+A list of geometries (triangles) corresponding to the Delaunay triangulation of the operand geometry (geometry, agent, point) with the given tolerance for the clipping
+A list of geometries (triangles) corresponding to the Delaunay triangulation computed from the list of polylines
 
 #### Examples: 
 ``` 
 list<geometry> var0 <- triangulate(self,0.1, 1.0, true); // var0 equals the list of geometries (triangles) corresponding to the Delaunay triangulation of the geometry of the agent applying the operator. 
-list<geometry> var1 <- triangulate(self, 0.1); // var1 equals the list of geometries (triangles) corresponding to the Delaunay triangulation of the geometry of the agent applying the operator. 
+list<geometry> var1 <- triangulate(self); // var1 equals the list of geometries (triangles) corresponding to the Delaunay triangulation of the geometry of the agent applying the operator. 
 list<geometry> var2 <- triangulate(self,0.1, 1.0); // var2 equals the list of geometries (triangles) corresponding to the Delaunay triangulation of the geometry of the agent applying the operator. 
-list<geometry> var3 <- triangulate([line([{0,50},{100,50}]), line([{50,0},{50,100}])); // var3 equals the list of geometries (triangles) corresponding to the Delaunay triangulation of the geometry of the agent applying the operator. 
-list<geometry> var4 <- triangulate(self); // var4 equals the list of geometries (triangles) corresponding to the Delaunay triangulation of the geometry of the agent applying the operator.
+list<geometry> var3 <- triangulate(self, 0.1); // var3 equals the list of geometries (triangles) corresponding to the Delaunay triangulation of the geometry of the agent applying the operator. 
+list<geometry> var4 <- triangulate([line([{0,50},{100,50}]), line([{50,0},{50,100}])); // var4 equals the list of geometries (triangles) corresponding to the Delaunay triangulation of the geometry of the agent applying the operator.
 ```
   
     	
@@ -2929,6 +2886,7 @@ WARNING / side effect: this operator modifies the operand and does not create a 
 
 
 ### `union`
+   Same signification as [+](OperatorsAA#+)
 
 #### Possible uses: 
   * **`union`** (`container<unknown,geometry>`) --->  `geometry`
@@ -3093,22 +3051,22 @@ bool confirm <- user_confirm("Confirm","Please confirm");
   * **`user_input_dialog`** (`string`, `list`, `font`, `rgb`, `bool`) --->  `map<string,unknown>` 
 
 #### Result: 
-Asks the user for some values and returns a map containing these values. Takes a string and a list of calls to the `enter()` or `choose()` operators as arguments. The string is used to specify the message of the dialog box. The list is to specify the parameters the user can enter
-Asks the user for some values and returns a map containing these values. Takes a string and a list of calls to the `enter()` or `choose()` operators as arguments. The string is used to specify the message of the dialog box. The list is used to specify the parameters the user can enter. Finally, the font of the title can be specified, as well as the background color and whether the title and close button of the dialog should be displayed or not
 Asks the user for some values and returns a map containing these values. Takes a string and a list of calls to the `enter()` or `choose()` operators as arguments. The string is used to specify the message of the dialog box. The list is used to specify the parameters the user can enter. Finally, the font of the title can be specified as well as the background color
 Asks the user for some values and returns a map containing these values. Takes a string and a list of calls to the `enter()` or `choose()` operators as arguments. The string is used to specify the message of the dialog box. The list is used to specify the parameters the user can enter. Finally, the font of the title can be specified
+Asks the user for some values and returns a map containing these values. Takes a string and a list of calls to the `enter()` or `choose()` operators as arguments. The string is used to specify the message of the dialog box. The list is used to specify the parameters the user can enter. Finally, the font of the title can be specified, as well as the background color and whether the title and close button of the dialog should be displayed or not
+Asks the user for some values and returns a map containing these values. Takes a string and a list of calls to the `enter()` or `choose()` operators as arguments. The string is used to specify the message of the dialog box. The list is to specify the parameters the user can enter
 
 #### Examples: 
 ``` 
-map<string,unknown> values2 <- user_input_dialog('Enter number of agents and locations',[enter('Number',100), enter('Location',point, {10, 10})]); 
+map<string,unknown> values_no_title <- user_input_dialog([enter('Number',100), enter('Location',point, {10, 10})]); 
+create bug number: int(values2 at "Number") with: [location:: (point(values2 at "Location"))]; 
+map<string,unknown> values2 <- user_input_dialog('Enter number of agents and locations',[enter('Number',100), enter('Location',point, {10, 10})], font('Helvetica', 18)); 
+create bug number: int(values2 at "Number") with: [location:: (point(values2 at "Location"))]; 
+map<string,unknown> values2 <- user_input_dialog('Enter number of agents and locations',[enter('Number',100), enter('Location',point, {10, 10})], font('Helvetica', 18)); 
 create bug number: int(values2 at "Number") with: [location:: (point(values2 at "Location"))]; 
 map<string,unknown> values2 <- user_input_dialog('Enter number of agents and locations',[enter('Number',100), enter('Location',point, {10, 10})], font('Helvetica', 18), #blue, true); 
 create bug number: int(values2 at "Number") with: [location:: (point(values2 at "Location"))]; 
-map<string,unknown> values2 <- user_input_dialog('Enter number of agents and locations',[enter('Number',100), enter('Location',point, {10, 10})], font('Helvetica', 18)); 
-create bug number: int(values2 at "Number") with: [location:: (point(values2 at "Location"))]; 
-map<string,unknown> values2 <- user_input_dialog('Enter number of agents and locations',[enter('Number',100), enter('Location',point, {10, 10})], font('Helvetica', 18)); 
-create bug number: int(values2 at "Number") with: [location:: (point(values2 at "Location"))]; 
-map<string,unknown> values_no_title <- user_input_dialog([enter('Number',100), enter('Location',point, {10, 10})]); 
+map<string,unknown> values2 <- user_input_dialog('Enter number of agents and locations',[enter('Number',100), enter('Location',point, {10, 10})]); 
 create bug number: int(values2 at "Number") with: [location:: (point(values2 at "Location"))];
 ```
   
@@ -3164,8 +3122,8 @@ unknown var0 <- (agents closest_to self) using topology(world); // var0 equals t
 
 #### Result: 
 the variance of the elements of the operand. See <a href="http://en.wikipedia.org/wiki/Variance">Variance</a> for more details.
-Returns the variance of a data sequence. That is (sumOfSquares - mean*sum) / size with mean = sum/size.
-Returns the variance from a standard deviation.  
+Returns the variance from a standard deviation.
+Returns the variance of a data sequence. That is (sumOfSquares - mean*sum) / size with mean = sum/size.  
 
 #### Comment: 
 The operator casts all the numerical element of the list into float. The elements that are not numerical are discarded. In the example we consider variance of [1,3,5,7]. The size is 4, the sum is 1+3+5+7=16 and the sum of squares is 84.The variance is (84- 16^2/4)/4. CQFD.
@@ -3173,8 +3131,8 @@ The operator casts all the numerical element of the list into float. The element
 #### Examples: 
 ``` 
 float var0 <- variance ([4.5, 3.5, 5.5, 7.0]); // var0 equals 1.671875 
-int var1 <- int(variance(4,16,84)); // var1 equals 5 
-int var2 <- int(variance([1,3,5,6,9,11,12,13])); // var2 equals 17
+int var1 <- int(variance([1,3,5,6,9,11,12,13])); // var1 equals 17 
+int var2 <- int(variance(4,16,84)); // var2 equals 5
 ```
       
 
@@ -3254,8 +3212,8 @@ A list of geometries corresponding to the Voronoi diagram built from the list of
 
 #### Examples: 
 ``` 
-list<geometry> var0 <- voronoi([{10,10},{50,50},{90,90},{10,90},{90,10}]); // var0 equals the list of geometries corresponding to the Voronoi Diagram built from the list of points. 
-list<geometry> var1 <- voronoi([{10,10},{50,50},{90,90},{10,90},{90,10}], square(300)); // var1 equals the list of geometries corresponding to the Voronoi Diagram built from the list of points with a square of 300m side size as clip.
+list<geometry> var0 <- voronoi([{10,10},{50,50},{90,90},{10,90},{90,10}], square(300)); // var0 equals the list of geometries corresponding to the Voronoi Diagram built from the list of points with a square of 300m side size as clip. 
+list<geometry> var1 <- voronoi([{10,10},{50,50},{90,90},{10,90},{90,10}]); // var1 equals the list of geometries corresponding to the Voronoi Diagram built from the list of points.
 ```
   
     	
@@ -3315,24 +3273,24 @@ float var0 <- weibull_rnd(2,3) ; // var0 equals 0.731
 ### `weibull_trunc_rnd`
 
 #### Possible uses: 
-  * **`weibull_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float`
-  * **`weibull_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float` 
+  * **`weibull_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float`
+  * **`weibull_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float` 
 
 #### Result: 
 returns a random value from a truncated Weibull distribution (in a range or given only one boundary) with specified values of the shape (alpha) and scale (beta) parameters. See https://mathworld.wolfram.com/WeibullDistribution.html for more details (equations 1 and 2).
 
 #### Special cases:     
-  * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
-  
-``` 
-weibull_trunc_rnd(2,3,5,true)
-``` 
-
-    
   * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
   
 ``` 
 weibull_trunc_rnd(2,3,0.0,5.0)
+``` 
+
+    
+  * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
+  
+``` 
+weibull_trunc_rnd(2,3,5,true)
 ``` 
 
     
@@ -3406,12 +3364,12 @@ int var0 <- weighted_means_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], [["name"::"util
 ### `where`
 
 #### Possible uses: 
+  * `species` **`where`** `any expression` --->  `list`
+  * **`where`** (`species` , `any expression`) --->  `list`
   * `list` **`where`** `any expression` --->  `list`
   * **`where`** (`list` , `any expression`) --->  `list`
   * `container` **`where`** `any expression` --->  `list`
-  * **`where`** (`container` , `any expression`) --->  `list`
-  * `species` **`where`** `any expression` --->  `list`
-  * **`where`** (`species` , `any expression`) --->  `list` 
+  * **`where`** (`container` , `any expression`) --->  `list` 
 
 #### Result: 
 a list containing all the elements of the left-hand operand that make the right-hand operand evaluate to true.  
@@ -3439,27 +3397,6 @@ list var3 <- (list(node) where (round(node(each).location.x) > 32); // var3 equa
 
 
 **See also:** [first_with](OperatorsDH#first_with), [last_with](OperatorsIM#last_with), 
-    	
-----
-
-
-
-
-
-### `with_generation_algo`
-
-#### Possible uses: 
-  * `gen_population_generator` **`with_generation_algo`** `string` --->  `gen_population_generator`
-  * **`with_generation_algo`** (`gen_population_generator` , `string`) --->  `gen_population_generator` 
-
-#### Result: 
-define the algorithm used for the population generation among: IS (independant hypothesis Algorothm) and simple_draw (simple draw of entities in a sample)
-
-#### Examples: 
-``` 
-my_pop_generator with_generation_algo "simple_draw"
-```
-  
     	
 ----
 
@@ -3575,24 +3512,24 @@ unknown var4 <- [1::2, 3::4, 5::6] with_min_of (each); // var4 equals 2
 ### `with_precision`
 
 #### Possible uses: 
+  * `float` **`with_precision`** `int` --->  `float`
+  * **`with_precision`** (`float` , `int`) --->  `float`
   * `geometry` **`with_precision`** `int` --->  `geometry`
   * **`with_precision`** (`geometry` , `int`) --->  `geometry`
   * `point` **`with_precision`** `int` --->  `point`
-  * **`with_precision`** (`point` , `int`) --->  `point`
-  * `float` **`with_precision`** `int` --->  `float`
-  * **`with_precision`** (`float` , `int`) --->  `float` 
+  * **`with_precision`** (`point` , `int`) --->  `point` 
 
 #### Result: 
+Rounds off the value of left-hand operand to the precision given by the value of right-hand operand
 A geometry corresponding to the rounding of points of the operand considering a given precison.
 Rounds off the ordinates of the left-hand point to the precision given by the value of right-hand operand
-Rounds off the value of left-hand operand to the precision given by the value of right-hand operand
 
 #### Examples: 
 ``` 
-geometry var0 <- self with_precision 2; // var0 equals the geometry resulting from the rounding of points of the geometry with a precision of 0.1. 
-point var1 <- {12345.78943, 12345.78943, 12345.78943} with_precision 2 ; // var1 equals {12345.79, 12345.79, 12345.79} 
-float var2 <- 12345.78943 with_precision 2; // var2 equals 12345.79 
-float var3 <- 123 with_precision 2; // var3 equals 123.00
+float var0 <- 12345.78943 with_precision 2; // var0 equals 12345.79 
+float var1 <- 123 with_precision 2; // var1 equals 123.00 
+geometry var2 <- self with_precision 2; // var2 equals the geometry resulting from the rounding of points of the geometry with a precision of 0.1. 
+point var3 <- {12345.78943, 12345.78943, 12345.78943} with_precision 2 ; // var3 equals {12345.79, 12345.79, 12345.79}
 ```
       
 
@@ -3709,10 +3646,10 @@ predicate with_values ["time"::10]
 ### `with_weights`
 
 #### Possible uses: 
-  * `graph` **`with_weights`** `list` --->  `graph`
-  * **`with_weights`** (`graph` , `list`) --->  `graph`
   * `graph` **`with_weights`** `map` --->  `graph`
-  * **`with_weights`** (`graph` , `map`) --->  `graph` 
+  * **`with_weights`** (`graph` , `map`) --->  `graph`
+  * `graph` **`with_weights`** `list` --->  `graph`
+  * **`with_weights`** (`graph` , `list`) --->  `graph` 
 
 #### Result: 
 returns the graph (left-hand operand) with weight given in the map (right-hand operand).  
@@ -3803,13 +3740,13 @@ map results <-  wizard("My wizard",[wizard_page("page1","enter info" ,[enter("va
   * **`wizard_page`** (`string`, `string`, `list`, `font`) --->  `map<string,unknown>` 
 
 #### Result: 
-Build a wizard page. Takes two strings, a list of calls to the `enter()` or `choose()` operators and a font as arguments. The first string is used to specify the title, the second the description of the dialog box. The list is to specify the parameters the user can enter. The font is used to specify the font
 Build a wizard page. Takes two strings and a list of calls to the `enter()` or `choose()` operators. The first string is used to specify the title, the second the description of the dialog box. The list is to specify the parameters the user can enter
+Build a wizard page. Takes two strings, a list of calls to the `enter()` or `choose()` operators and a font as arguments. The first string is used to specify the title, the second the description of the dialog box. The list is to specify the parameters the user can enter. The font is used to specify the font
 
 #### Examples: 
 ``` 
-map results <-  wizard("My wizard",[wizard_page("page1","enter info" ,[enter("var1",string)], font("Arial", 10))]); 
-map results <-  wizard("My wizard",[wizard_page("page1","enter info" ,[enter("var1",string)])]);
+map results <-  wizard("My wizard",[wizard_page("page1","enter info" ,[enter("var1",string)])]); 
+map results <-  wizard("My wizard",[wizard_page("page1","enter info" ,[enter("var1",string)], font("Arial", 10))]);
 ```
   
     	

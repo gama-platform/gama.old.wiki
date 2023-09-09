@@ -219,7 +219,8 @@ An experiment is a declaration of the way to conduct simulations on a model. Any
 ### Variables
 
 	   
-* **`minimum_cycle_duration`** (`float`): The minimum duration (in seconds) a simulation cycle should last. Default is 0. Units can be used to pass values smaller than a second (for instance '10 °msec')   
+* **`maximum_cycle_duration`** (`float`): The maximum duration (in seconds) a simulation cycle should last. Default is 1. Units can be used to pass values greater than a second (for instance '10 #sec')   
+* **`minimum_cycle_duration`** (`float`): The minimum duration (in seconds) a simulation cycle should last. Default is 0. Units can be used to pass values smaller than a second (for instance '10 #msec')   
 * **`model_path`** (`string`): Contains the absolute path to the folder in which the current model is located   
 * **`parameters`** (`map`): A parameters set of this experiment agent   
 * **`project_path`** (`string`): Contains the absolute path to the project in which the current model is located   

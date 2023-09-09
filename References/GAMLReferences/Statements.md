@@ -7,7 +7,7 @@
 ----
 
 ## Table of Contents
-[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [category](#category), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exit](#exit), [experiment](#experiment), [exploration](#exploration), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image_layer](#image_layer), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [species_layer](#species_layer), [start_simulation](#start_simulation), [state](#state), [status](#status), [stochanalyse](#stochanalyse), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
+[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [category](#category), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exit](#exit), [experiment](#experiment), [exploration](#exploration), [focus](#focus), [focus_on](#focus_on), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image_layer](#image_layer), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [restore](#restore), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [species_layer](#species_layer), [start_simulation](#start_simulation), [state](#state), [status](#status), [stochanalyse](#stochanalyse), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
 
 
 ## Statements by kinds
@@ -25,9 +25,9 @@
 * **Parameter**
   * [parameter](#parameter), 
 * **Sequence of statements or action**
-  * [action](#action), [ask](#ask), [benchmark](#benchmark), [capture](#capture), [catch](#catch), [create](#create), [default](#default), [else](#else), [enter](#enter), [equation](#equation), [exit](#exit), [generate](#generate), [if](#if), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [migrate](#migrate), [perceive](#perceive), [release](#release), [run](#run), [setup](#setup), [start_simulation](#start_simulation), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [user_command](#user_command), [using](#using), 
+  * [action](#action), [ask](#ask), [benchmark](#benchmark), [capture](#capture), [catch](#catch), [create](#create), [default](#default), [else](#else), [enter](#enter), [equation](#equation), [exit](#exit), [if](#if), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [migrate](#migrate), [perceive](#perceive), [release](#release), [run](#run), [setup](#setup), [start_simulation](#start_simulation), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [user_command](#user_command), [using](#using), 
 * **Single statement**
-  * [=](#=), [add](#add), [assert](#assert), [break](#break), [category](#category), [conscious_contagion](#conscious_contagion), [continue](#continue), [data](#data), [datalist](#datalist), [diffuse](#diffuse), [diffusion](#diffuse), [do](#do), [draw](#draw), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [invoke](#do), [law](#law), [let](#let), [put](#put), [remove](#remove), [return](#return), [rule](#rule), [save](#save), [set](#set), [socialize](#socialize), [solve](#solve), [status](#status), [text](#text), [unconscious_contagion](#unconscious_contagion), [user_input](#user_input), [warn](#warn), [write](#write), 
+  * [=](#=), [add](#add), [assert](#assert), [break](#break), [category](#category), [conscious_contagion](#conscious_contagion), [continue](#continue), [data](#data), [datalist](#datalist), [diffuse](#diffuse), [diffusion](#diffuse), [do](#do), [draw](#draw), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [invoke](#do), [law](#law), [let](#let), [put](#put), [remove](#remove), [restore](#restore), [return](#return), [rule](#rule), [save](#save), [set](#set), [socialize](#socialize), [solve](#solve), [status](#status), [text](#text), [unconscious_contagion](#unconscious_contagion), [user_input](#user_input), [warn](#warn), [write](#write), 
 * **Species**
   * [global](#species), [grid](#species), [species](#species), 
 * **Variable (container)**
@@ -41,19 +41,19 @@
 ## Statements by embedment
 
 * **Behavior**
-  * [add](#add), [ask](#ask), [assert](#assert), [benchmark](#benchmark), [capture](#capture), [conscious_contagion](#conscious_contagion), [create](#create), [diffuse](#diffuse), [do](#do), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [highlight](#highlight), [if](#if), [inspect](#inspect), [let](#let), [loop](#loop), [migrate](#migrate), [put](#put), [release](#release), [remove](#remove), [return](#return), [run](#run), [save](#save), [set](#set), [socialize](#socialize), [solve](#solve), [start_simulation](#start_simulation), [status](#status), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [using](#using), [warn](#warn), [write](#write), 
+  * [add](#add), [ask](#ask), [assert](#assert), [benchmark](#benchmark), [capture](#capture), [conscious_contagion](#conscious_contagion), [create](#create), [diffuse](#diffuse), [do](#do), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [inspect](#inspect), [let](#let), [loop](#loop), [migrate](#migrate), [put](#put), [release](#release), [remove](#remove), [restore](#restore), [return](#return), [run](#run), [save](#save), [set](#set), [socialize](#socialize), [solve](#solve), [start_simulation](#start_simulation), [status](#status), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [using](#using), [warn](#warn), [write](#write), 
 * **Environment**
   * [species](#species), 
 * **Experiment**
   * [action](#action), [annealing](#annealing), [betad](#betad), [category](#category), [exploration](#exploration), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [output](#output), [parameter](#parameter), [permanent](#permanent), [pso](#pso), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [rule](#rule), [setup](#setup), [sobol](#sobol), [state](#state), [stochanalyse](#stochanalyse), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
 * **Layer**
-  * [add](#add), [ask](#ask), [benchmark](#benchmark), [draw](#draw), [error](#error), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [let](#let), [loop](#loop), [put](#put), [remove](#remove), [set](#set), [status](#status), [switch](#switch), [trace](#trace), [try](#try), [using](#using), [warn](#warn), [write](#write), 
+  * [add](#add), [ask](#ask), [benchmark](#benchmark), [do](#do), [draw](#draw), [error](#error), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [let](#let), [loop](#loop), [put](#put), [remove](#remove), [set](#set), [status](#status), [switch](#switch), [trace](#trace), [try](#try), [using](#using), [warn](#warn), [write](#write), 
 * **Model**
   * [action](#action), [aspect](#aspect), [coping](#coping), [equation](#equation), [experiment](#experiment), [law](#law), [norm](#norm), [output](#output), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
 * **Output**
   * [ask](#ask), [if](#if), 
 * **Sequence of statements or action**
-  * [add](#add), [ask](#ask), [assert](#assert), [assert](#assert), [benchmark](#benchmark), [break](#break), [capture](#capture), [conscious_contagion](#conscious_contagion), [continue](#continue), [create](#create), [data](#data), [datalist](#datalist), [diffuse](#diffuse), [do](#do), [draw](#draw), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [generate](#generate), [highlight](#highlight), [if](#if), [inspect](#inspect), [let](#let), [loop](#loop), [migrate](#migrate), [put](#put), [release](#release), [remove](#remove), [return](#return), [save](#save), [set](#set), [socialize](#socialize), [solve](#solve), [status](#status), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [using](#using), [warn](#warn), [write](#write), 
+  * [add](#add), [ask](#ask), [assert](#assert), [assert](#assert), [benchmark](#benchmark), [break](#break), [capture](#capture), [conscious_contagion](#conscious_contagion), [continue](#continue), [create](#create), [data](#data), [datalist](#datalist), [diffuse](#diffuse), [do](#do), [draw](#draw), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [inspect](#inspect), [let](#let), [loop](#loop), [migrate](#migrate), [put](#put), [release](#release), [remove](#remove), [restore](#restore), [return](#return), [save](#save), [set](#set), [socialize](#socialize), [solve](#solve), [status](#status), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [using](#using), [warn](#warn), [write](#write), 
 * **Single statement**
   * [run](#run), [start_simulation](#start_simulation), 
 * **Species**
@@ -627,7 +627,7 @@ Displays in the console the duration in ms of the execution of the statements in
 * **`outputs`** (list): The list of output variables to analyse  
 * **`report`** (string): The path to the file where the Betad report will be written  
 * **`sampling`** (an identifier): The sampling method to build parameters sets that must be factorial based to some extends - available are saltelli and default uniform
-* `factorial` (list): The number of sample required.
+* `factorial` (list): The number of automated steps to swip over, when step facet is missing in parameter definition. Default is 9
 * `results` (string): The path to the file where the automatic batch report will be written
 * `sample` (int): The number of sample required. 
  	
@@ -1452,7 +1452,7 @@ do name_of_action_or_primitive {
 #### Embedments
 
 * The `do` statement is of type: **Single statement**
-* The `do` statement can be embedded into: chart, Behavior, Sequence of statements or action, 
+* The `do` statement can be embedded into: chart, Behavior, Sequence of statements or action, Layer, 
 * The `do` statement embeds statements: 
 
 ----
@@ -1745,7 +1745,7 @@ error 'This is an error raised by ' + self;
 ### event 
 #### Facets 
   
-* **`name`** (string), (omissible) : the type of event captured: basic events include #mouse_up, #mouse_down, #mouse_move, #mouse_exit, #mouse_enter, #mouse_menu, #arrow_down, #arrow_up, #arrow_left, #arrow_right, #escape, #tab, #enter, #page_up, #page_down or a character
+* **`name`** (string), (omissible) : the type of event captured: basic events include #mouse_up, #mouse_down, #mouse_move, #mouse_exit, #mouse_enter, #mouse_menu, #mouse_drag, #arrow_down, #arrow_up, #arrow_left, #arrow_right, #escape, #tab, #enter, #page_up, #page_down or a character
 * `action` (action): The identifier of the action to be executed in the context of the simulation. This action needs to be defined in 'global' or in the current experiment, without any arguments. The location of the mouse in the world can be retrieved in this action with the pseudo-constant #user_location
 * `type` (string): Type of device used to generate events. Defaults to 'default', which encompasses keyboard and mouse 
  	
@@ -1839,20 +1839,19 @@ state s_init initial: true {
   
 * **`name`** (a label), (omissible) : identifier of the experiment  
 * **`title`** (a label):   
-* **`type`** (a label): the type of the experiment (either 'gui' or 'batch'
-* `autorun` (boolean): whether this experiment should be run automatically when launched (false by default)
+* **`type`** (a label): The type of the experiment: `gui`, `batch`, `test`, etc.
+* `autorun` (boolean): Whether this experiment should be run automatically when launched (false by default)
 * `benchmark` (boolean): If true, make GAMA record the number of invocations and running time of the statements and operators of the simulations launched in this experiment. The results are automatically saved in a csv file in a folder called 'benchmarks' when the experiment is closed
-* `control` (an identifier): 
-* `frequency` (int): the execution frequence of the experiment (default value: 1). If frequency: 10, the experiment is executed only each 10 steps.
+* `control` (an identifier): the control architecture used for defining the behavior of the experiment
 * `keep_seed` (boolean): Allows to keep the same seed between simulations. Mainly useful for batch experiments
 * `keep_simulations` (boolean): In the case of a batch experiment, specifies whether or not the simulations should be kept in memory for further analysis or immediately discarded with only their fitness kept in memory
 * `parallel` (any type in [boolean, int]): When set to true, use multiple threads to run its simulations. Setting it to n will set the numbers of threads to use
 * `parent` (an identifier): the parent experiment (in case of inheritance between experiments)
+* `record` (boolean): Cannot be used in batch experiments. Whether the simulations run by this experiment are recorded so that they be run backward. Boolean expression expected, which will be evaluated by simulations at each cycle, so that the recording can occur based on specific conditions (for instance 'every(10#cycles)'). A value of 'true' will record each step.
 * `repeat` (int): In the case of a batch experiment, expresses hom many times the simulations must be repeated
-* `schedules` (container): A container of agents (a species, a dynamic list, or a combination of species and containers) , which represents which agents will be actually scheduled when the population is scheduled for execution. For instance, 'species a schedules: (10 among a)' will result in a population that schedules only 10 of its own agents every cycle. 'species b schedules: []' will prevent the agents of 'b' to be scheduled. Note that the scope of agents covered here can be larger than the population, which allows to build complex scheduling controls; for instance, defining 'global schedules: [] {...} species b schedules: []; species c schedules: b + world; ' allows to simulate a model where the agents of b are scheduled first, followed by the world, without even having to create an instance of c.
-* `skills` (list): 
+* `skills` (list): the skills attached to the experiment
 * `until` (boolean): In the case of a batch experiment, an expression that will be evaluated to know when a simulation should be terminated
-* `virtual` (boolean): whether the experiment is virtual (cannot be instantiated, but only used as a parent, false by default) 
+* `virtual` (boolean): Whether the experiment is virtual (cannot be instantiated, but only used as a parent, false by default) 
  	
 #### Definition
 
@@ -1881,7 +1880,7 @@ Declaration of a particular type of agent that can manage simulations. If the ex
 * `iterations` (int): The number of iteration for orthogonal sampling, 5 by default
 * `levels` (int): The number of levels for morris sampling, 4 by default
 * `sample` (int): The number of sample required, 132 by default
-* `sampling` (string): The name of the method (among saltelli/morris/latinhypercube/orthogonal/uniform/factorial)
+* `sampling` (string): The name of the sampling method (among saltelli/morris/latinhypercube/orthogonal/uniform/factorial)
 * `with` (list): the list of parameter sets to explore; a parameter set is defined by a map: key: name of the variable, value: expression for the value of the variable 
  	
 #### Definition
@@ -2002,51 +2001,6 @@ focus_on my_species(0);
 * The `focus_on` statement is of type: **Single statement**
 * The `focus_on` statement can be embedded into: Behavior, Sequence of statements or action, Layer, 
 * The `focus_on` statement embeds statements: 
-
-----
-
-
-
-
-### generate 
-#### Facets 
-  
-* **`attributes`** (map): To specify the explicit link between agent attributes and file based attributes  
-* **`from`** (any type): To specify the input data used to inform the generation process. Various data input can be used:
- * list of csv_file: can be aggregated or micro data
- * matrix: describe the joint distribution of two attributes
- * genstar generator: a dedicated gaml type to enclose various genstar options all in one
-* `species` (any type in [species, agent]), (omissible) : The species of the agents to be created.
-* `generator` (string): To specify the type of generator you want to use: as of now there is only DS (or DirectSampling) available
-* `number` (int): To specify the number of created agents interpreted as an int value.
-If facet is ommited or value is 0 or less, generator will treat data used in the 'from' facet as contingencies
-(i.e. a count of entities) and infer a number to generate (if distribution is used, then only one entity will be created 
- 	
-#### Definition
-
-Allows to create a synthetic population of agent from a set of given rules
-
-#### Usages
-
-* The synthax to create a minimal synthetic population from aggregated file is:
-
-``` 
-generate species:people number: 10000
-from:[csv_file("../includes/Age & Sexe-Tableau 1.csv",";")]
-attributes:["Age"::["Moins de 5 ans", "5 à 9 ans", "10 à 14 ans", "15 à 19 ans", "20 à 24 ans",
-"25 à 29 ans", "30 à 34 ans", "35 à 39 ans", "40 à 44 ans", "45 à 49 ans",
-"50 à 54 ans", "55 à 59 ans", "60 à 64 ans", "65 à 69 ans", "70 à 74 ans", "75 à 79 ans",
-"80 à 84 ans", "85 à 89 ans", "90 à 94 ans", "95 à 99 ans", "100 ans ou plus"],
-"Sexe"::["Hommes", "Femmes"]];
-```
-
-
-
-#### Embedments
-
-* The `generate` statement is of type: **Sequence of statements or action**
-* The `generate` statement can be embedded into: Behavior, Sequence of statements or action, 
-* The `generate` statement embeds statements: 
 
 ----
 
@@ -2453,7 +2407,7 @@ rule belief: new_predicate("test") when: flip(0.5) new_desire: new_predicate("te
 * `consoles` (boolean): Whether the consoles are visible or not (true by default)
 * `controls` (boolean): Whether the experiment should show its control toolbar on top or not
 * `editors` (boolean): Whether the editors should initially be visible or not
-* `navigator` (boolean): Whether the navigator view is visible or not (true by default)
+* `navigator` (boolean): Whether the navigator view is visible or not (false by default)
 * `parameters` (boolean): Whether the parameters view is visible or not (true by default)
 * `tabs` (boolean): Whether the displays should show their tab or not
 * `toolbars` (boolean): Whether the displays should show their toolbar or not
@@ -2558,16 +2512,16 @@ light 'point2' type: #point direction:{1,1,-1} color:255 draw:true dynamic: fals
 #### Facets 
 
 * `name` (a new identifier), (omissible) : a temporary variable name
-* `from` (int): an int expression
+* `from` (any type in [int, float]): an int or float expression that represents the lower bound of the loop
 * `over` (any type in [container, point]): a list, point, matrix or map expression
-* `step` (int): an int expression
+* `step` (any type in [int, float]): an int or float expression that represents the incrementation of the loop
 * `times` (int): an int expression
-* `to` (int): an int expression
+* `to` (any type in [int, float]): an int or float expression that represents the higher bound of the loop
 * `while` (boolean): a boolean expression 
  	
 #### Definition
 
-Allows the agent to perform the same set of statements either a fixed number of times, or while a condition is true, or by progressing in a collection of elements or along an interval of integers. Be aware that there are no prevention of infinite loops. As a consequence, open loops should be used with caution, as one agent may block the execution of the whole model.
+Allows the agent to perform the same set of statements either a fixed number of times, or while a condition is true, or by progressing in a collection of elements or along an interval of numbers. Be aware that there are no prevention of infinite loops. As a consequence, open loops should be used with caution, as one agent may block the execution of the whole model.
 
 #### Usages
 
@@ -2626,7 +2580,7 @@ loop i over: [10, 20, 30] {
 ```
 
 
-* The second (quite common) case of the loop syntax allows one to use an interval of integers. The from and to facets take an integer expression as arguments, with the first (resp. the last) specifying the beginning (resp. end) of the inclusive interval (i.e. [to, from]). If the step is not defined, it is assumed to be equal to 1 or -1, depending on the direction of the range. If it is defined, its sign will be respected, so that a positive step will never allow the loop to enter a loop from i to j where i is greater than j
+* The second (quite common) case of the loop syntax allows one to use an interval of integers or floats. The from and to facets take an int or float expression as arguments, with the first (resp. the last) specifying the beginning (resp. end) of the inclusive interval (i.e. [to, from]). If the step is not defined, it is assumed to be equal to 1 or -1, depending on the direction of the range. If it is defined, its sign will be respected, so that a positive step will never allow the loop to enter a loop from i to j where i is greater than j
 
 ``` 
 list the_list <-list (species_of (self)); 
@@ -3506,6 +3460,30 @@ species speciesRemove {
 
 
 
+### restore 
+#### Facets 
+  
+* **`target`** (agent), (omissible) : The agent to restore. Its attributes will be replaced by the ones stored in the file or string. No verification is done regarding the compatibility  
+* **`from`** (any type in [string, file]): The file or the string from which to restore the agent 
+ 	
+#### Definition
+
+Allows to restore any agent that has been previously serialised or saved to a file, e.g. `string s <- serialize(a, 'json'); ...  restore a from: s; ` or `save simulation to: 'sim.gsim' format: `binary`; ... restore simulation from: file('sim.gsim') `
+
+#### Usages
+
+
+#### Embedments
+
+* The `restore` statement is of type: **Single statement**
+* The `restore` statement can be embedded into: Behavior, Sequence of statements or action, 
+* The `restore` statement embeds statements: 
+
+----
+
+
+
+
 ### return 
 #### Facets 
 
@@ -3724,7 +3702,7 @@ declare the actions an agent execute when enforcing norms of others during a per
 * `data` (any type), (omissible) : the data that will be saved to the file or the file itself to save when data is used in its simplest form
 * `attributes` (any type in [map, list]): Allows to specify the attributes of a shape file or GeoJson file where agents are saved. Can be expressed as a list of string or as a literal map. When expressed as a list, each value should represent the name of an attribute of the shape or agent. The keys of the map are the names of the attributes that will be present in the file, the values are whatever expressions neeeded to define their value.
 * `crs` (any type): the name of the projection, e.g. crs:"EPSG:4326" or its EPSG id, e.g. crs:4326. Here a list of the CRS codes (and EPSG id): http://spatialreference.org
-* `format` (an identifier): a string representing the format of the output file (e.g. "shp", "asc", "geotiff", "png", "text", "csv"). If the file extension is non ambiguous in facet 'to:', this format does not need to be specified. However, in many cases, it can be useful to do it (for instance, when saving a string to a .pgw file, it is always better to clearly indicate that the expected format is 'text').
+* `format` (string): a string representing the format of the output file (e.g. "shp", "asc", "geotiff", "png", "text", "csv"). If the file extension is non ambiguous in facet 'to:', this format does not need to be specified. However, in many cases, it can be useful to do it (for instance, when saving a string to a .pgw file, it is always better to clearly indicate that the expected format is 'text').
 * `header` (boolean): an expression that evaluates to a boolean, specifying whether the save will write a header if the file does not exist
 * `rewrite` (boolean): a boolean expression specifying whether to erase the file if it exists or append data at the end of it. Only applicable to "text" or "csv" files. Default is true
 * `to` (string): an expression that evaluates to an string, the path to the file, or directly to a file 
@@ -4240,7 +4218,7 @@ This algorithm runs an exploration with a given sampling to compute a Stochastic
 * For example: 
 
 ``` 
-method stochanalyse sampling:'latinhypercube' outputs:['my_var'] replicat:10 results:'../path/to/report/file.txt'; 
+method stochanalyse sampling:'latinhypercube' outputs:['my_var'] replicat:10 report:'../path/to/report/file.txt'; 
 ```
 
 

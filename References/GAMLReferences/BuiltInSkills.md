@@ -51,7 +51,7 @@ if speed = 5 {
 
 ## Table of Contents
 
-[advanced_driving](#advanced_driving), [driving](#driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [pedestrian](#pedestrian), [pedestrian_road](#pedestrian_road), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), [thread](#thread), 
+[advanced_driving](#advanced_driving), [dynamic_body](#dynamic_body), [fipa](#fipa), [messaging](#messaging), [moving](#moving), [moving3D](#moving3d), [network](#network), [pedestrian](#pedestrian), [pedestrian_road](#pedestrian_road), [skill_road](#skill_road), [skill_road_node](#skill_road_node), [SQLSKILL](#sqlskill), [static_body](#static_body), [thread](#thread), 
     	
 ----
 
@@ -370,74 +370,6 @@ do test_next_road new_road: a_road;
 ##### Examples: 
 ``` 
 do unregister
-```
-
-    	
-----
-
-
-
-
-## `driving`
-
- 
-
-### Variables
-
-	   
-* **`lanes_attribute`** (`string`): the name of the attribut of the road agent that determine the number of road lanes   
-* **`living_space`** (`float`): the min distance between the agent and an obstacle (in meter)   
-* **`obstacle_species`** (`list`): the list of species that are considered as obstacles   
-* **`speed`** (`float`): the speed of the agent (in meter/second)   
-* **`tolerance`** (`float`): the tolerance distance used for the computation (in meter) 
- 	
-### Actions
-	  
-	 
-#### **`follow_driving`**
-
-**moves the agent along a given path passed in the arguments while considering the other agents in the network.**
-
-
-**Returned type:** `path`  : optional: the path followed by the agent.
-
-##### Additional facets: 
-  	 			
-* **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
-* **`path`** (path): a path to be followed. 			
-* **`return_path`** (boolean): if true, return the path followed (by default: false) 			
-* **`move_weights`** (map): Weigths used for the moving. 			
-* **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
-* **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
-* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
-
-##### Examples: 
-``` 
-do follow speed: speed * 2 path: road_path;
-```
-  
-	 
-#### **`goto_driving`**
-
-**moves the agent towards the target passed in the arguments while considering the other agents in the network (only for graph topology)**
-
-
-**Returned type:** `path`  : optional: the path followed by the agent.
-
-##### Additional facets: 
-  	 			
-* **`target`** (geometry): the location or entity towards which to move. 			
-* **`speed`** (float): the speed to use for this move (replaces the current value of speed) 			
-* **`on`** (any type): list, agent, graph, geometry that restrains this move (the agent moves inside this geometry) 			
-* **`return_path`** (boolean): if true, return the path followed (by default: false) 			
-* **`move_weights`** (map): Weigths used for the moving. 			
-* **`living_space`** (float): min distance between the agent and an obstacle (replaces the current value of living_space) 			
-* **`tolerance`** (float): tolerance distance used for the computation (replaces the current value of tolerance) 			
-* **`lanes_attribute`** (string): the name of the attribut of the road agent that determine the number of road lanes (replaces the current value of lanes_attribute)
-
-##### Examples: 
-``` 
-do gotoTraffic target: one_of (list (species (self))) speed: speed * 2 on: road_network living_space: 2.0;
 ```
 
     	
