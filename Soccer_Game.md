@@ -3,6 +3,6 @@
 Path: Library models/Toy Models/Soccer/models/Soccer.gaml
 
 ```gaml reference
-https://github.com/gama-platform/gama/blob/1.9.1/msi.gama.models/models/Toy%20Models/Soccer/models/Soccer.gaml
+https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/Toy%20Models/Soccer/models/Soccer.gaml
 ```
 

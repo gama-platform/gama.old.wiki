@@ -39,14 +39,14 @@ You also can display general help on every options with this command:
 ./gama-headless.sh -help
 ```
 
-Which, for release 1.9.0, will output:
+Which, for release 1.9.2, will output:
 ```
 ******************************************************************
-* GAMA version 1.9.0                                             *
+* GAMA version 1.9.2                                             *
 * http://gama-platform.org                                       *
-* (c) 2007-2022 UMI 209 UMMISCO IRD/SU & Partners                *
+* (c) 2007-2023 UMI 209 UMMISCO IRD/SU & Partners                *
 ******************************************************************
-Welcome to Gama-platform.org version GAMA 1.9.0
+Welcome to Gama-platform.org version GAMA 1.9.2
 
 sh ./gama-headless.sh [Options]
 

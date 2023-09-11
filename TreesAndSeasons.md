@@ -3,7 +3,7 @@
 Path: Library models/Toy Models/Art/L-Trees/models/Tree and Seasons.gaml
 
 ```gaml reference
-https://github.com/gama-platform/gama/blob/1.9.1/msi.gama.models/models/Toy%20Models/Art/L-Trees/models/Tree%20and%20Seasons.gaml
+https://github.com/gama-platform/gama/blob/GAMA_1.9.2/msi.gama.models/models/Toy%20Models/Art/L-Trees/models/Tree%20and%20Seasons.gaml
 ```
 
 
