@@ -72,6 +72,8 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ## Master theses using GAMA as support
 
+* [Zhang, Z. (2023). Multi-agent spatiotemporal simulation of autonomous vehicle fleet operation
+(Master's thesis, University of Calgary, Calgary, Canada)](https://prism.ucalgary.ca/server/api/core/bitstreams/a61be98c-6e2c-4de9-9549-63dc2bc1fdc3/content)
 * [Booms, C., "Overcrowded Dutch natural areas: an agent-based exploration of visitor conflicts", Master's thesis, Utrecht University, 2022.](https://studenttheses.uu.nl/handle/20.500.12932/367)
 * [Pellegrino, M., "Evaluation and comparison of calibration techniques for urban mobility behaviour ABM", Master's thesis, Utrecht University, 2022.](https://studenttheses.uu.nl/handle/20.500.12932/41471)
 * [Claerhoudt, X. "How opinion leaders can manipulate opinion dynamics in hierarchical social networks", Master's thesis, Ghent University, 2020.](https://libstore.ugent.be/fulltxt/RUG01/002/945/717/RUG01-002945717_2021_0001_AC.pdf)
