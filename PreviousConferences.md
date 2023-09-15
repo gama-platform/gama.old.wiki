@@ -1,6 +1,10 @@
 # Previous Conferences
 This page references videos of previous conferences involving GAMA
 
+## GAMA Days 2022
+
+You can find the proceedings of the conference on [HAL](https://hal.ird.fr/ird-04179579)
+
 ## GAMA Days 2021
 1. [GamaDays 2021](https://www.youtube.com/playlist?list=PLIf4h7zpeBeHrK7GY7HeWojXniBU_6nN-)
 2. [GamaDays 2021 - Keynote 1 - Alexis Drogoul: GAMA: 14 years and counting](https://www.youtube.com/watch?v=X4gCl23SvrQ)
