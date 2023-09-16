@@ -937,7 +937,7 @@ loop while:has_more_message(){
 	 
 #### **`join_group`**
 
-**Allow an agent to join a group of agents in order to broadcast messages to other membersor to receive messages sent by other members. Note that all members of the group called : "ALL".**
+**Allow an agent to join a group of agents in order to broadcast messages to other members or to receive messages sent by other members. Note that all members of the group called : "ALL".**
 
 
 **Returned type:** `bool`
