@@ -78,9 +78,7 @@ In macOS we have two ways of installing gama: either the regular and user friend
 
 #### Debian/Ubuntu based
 
-> Note: If you need to launch [GAMA Headless](RunningHeadless), GAMA is always installed under `/opt/gama-platform`
-
-You have two ways of installing GAMA on Debian an Ubuntu based systems: either by downloading a `.deb` installer or from the `ppa` repository.
+You have two ways of installing GAMA on Debian and Ubuntu based systems: either by downloading a `.deb` installer or from the `ppa` repository.
 
 ##### From the ppa to get the latest versions (Recommended)
 
@@ -110,7 +108,7 @@ echo "deb [trusted=yes] https://ppa.gama-platform.org ./" | tee -a /etc/apt/sour
 4. You could be asked for your password
 5. Done, you can start GAMA from your computer now 
 
-
+> Note: If you need to launch [GAMA Headless](RunningHeadless), GAMA is always installed under `/opt/gama-platform`
 
 #### Arch Linux based
 
