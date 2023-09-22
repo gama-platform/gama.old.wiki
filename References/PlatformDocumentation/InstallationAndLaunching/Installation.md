@@ -92,7 +92,7 @@ apt update
 apt install ca-certificates # This might be needed if you are on debian, install it just in case
 echo "deb [trusted=yes] https://ppa.gama-platform.org ./" | tee -a /etc/apt/sources.list
 ```
-3. You can now install GAMA with the command `apt install gama-platform` or `apt install gama-platform-jdk` for the JDK version. And you are good to go 🚀! If you want to see all available packages head over to the [ppa page](https://ppa.gama-platform.org/).
+3. You can now install GAMA with the command `apt install gama-platform` or `apt install gama-platform-jdk` for the JDK version. If you want to see all available packages head over to the [ppa page](https://ppa.gama-platform.org/).
 
 4. If you want to update GAMA, just run `apt update && apt upgrade` when a new release comes out.
 
