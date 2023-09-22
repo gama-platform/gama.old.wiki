@@ -78,16 +78,39 @@ In macOS we have two ways of installing gama: either the regular and user friend
 
 #### Debian/Ubuntu based
 
-1. [Download](https://gama-platform.org/download) the installer `.deb` for Ubuntu (and any Debian-based systems)
-1. Double-click on the downloaded `.deb` file
-1. Click on `install`
+> Note: If you need to launch [GAMA Headless](RunningHeadless), GAMA is always installed under `/opt/gama-platform`
+
+You have two ways of installing GAMA on Debian an Ubuntu based systems: either by downloading a `.deb` installer or from the `ppa` repository.
+
+##### From the ppa to get the latest versions (Recommended)
+
+1. Open a terminal.
+2. Run the following commands.
+```bash
+sudo -i # Type your password
+apt update
+apt install ca-certificates # This might be needed if you are on debian, install it just in case
+echo "deb [trusted=yes] https://ppa.gama-platform.org ./" | tee -a /etc/apt/sources.list
+```
+3. You can now install GAMA with the command `apt install gama-platform` or `apt install gama-platform-jdk` for the JDK version. And you are good to go 🚀! If you want to see all available packages head over to the [ppa page](https://ppa.gama-platform.org/).
+
+4. If you want to update GAMA, just run `apt update && apt upgrade` when a new release comes out.
+
+##### From a `.deb` installer to get a specific version
+
+1. You can download a `.deb` file from 3 different sources:
+    - From the project [downloads](https://gama-platform.org/download) page under the Linux section.
+    - From the [ppa page](https://ppa.gama-platform.org/) under the "All Packages" section.
+    - From the [github release page](https://github.com/gama-platform/gama/releases)
+2. Double-click on the downloaded `.deb` file
+3. Click on `install`
 
 ![install in app store](resources/images/Installation/ubuntuinstall.png)
 
 4. You could be asked for your password
-4. Done, you can start GAMA from your computer now 
+5. Done, you can start GAMA from your computer now 
 
-> NB: If you need to launch [GAMA Headless](RunningHeadless), GAMA is installed under `/opt/gama-platform`
+
 
 #### Arch Linux based
 
