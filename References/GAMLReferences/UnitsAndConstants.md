@@ -173,7 +173,8 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 * **`#top_center`**, value= No Default Value, Comment: Represents an anchor situated at the center of the top side of the text to draw
 * **`#top_left`**, value= No Default Value, Comment: Represents an anchor situated at the top left corner of the text to draw
 * **`#top_right`**, value= No Default Value, Comment: Represents an anchor situated at the top right corner of the text to draw
-* **`#user_location`**, value= No Default Value, Comment: This unit contains in permanence the location of the mouse on the display in which it is situated. The latest location is provided when it is out of a display
+* **`#user_location`** (#user_location_in_world), value= No Default Value, Comment: This unit permanently holds the mouse's location in the world's coordinates. If it is outside a display window, its last position is used.
+* **`#user_location_in_display`**, value= No Default Value, Comment: This unit permanently holds the mouse's location in the display's coordinates. If it is outside a display window, its last position is used.
 * **`#vertical`**, value= 4, Comment: This constant represents a layout where all display views are aligned vertically
 * **`#zoom`**, value= 1.0, Comment: This unit, only available when running aspects or declaring displays, returns the current zoom level of the display as a positive float, where 1.0 represent the neutral zoom (100%)
 		
