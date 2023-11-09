@@ -370,8 +370,8 @@ Their initial intensity is computed according to the following equation with A t
 
 Emotions about other agents with a negative liking value are close to the previous definitions, however, they are related to the emotions of other agents which are in the social relation base with a negative liking value. These emotions are resentment and gloating and have the following definition:
 
-* **Resentment<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]<0 \& Joy<sub>j</sub>(P)
-* **Gloating<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]<0 \& Sadness<sub>j</sub>(P)
+* **Resentment<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]\<0 \& Joy<sub>j</sub>(P)
+* **Gloating<sub>i</sub>(P,j)** = L[R<sub>i,j</sub>]\<0 \& Sadness<sub>j</sub>(P)
 
 Their initial intensity is computed according to the following equation. This equation can be seen as the inverse of Equation \eqref{eqIntensEmo4}, and means that the intensity of resentment or gloating is greater if the agent has a low level of agreeableness contrary to the intensity of "happy for" and "sorry for".
 
@@ -380,9 +380,9 @@ Their initial intensity is computed according to the following equation. This eq
 Emotions about ideals are related to the agent's ideal base which contains, at the start of the simulation, all the actions about which the agent has a praiseworthiness value to give. These ideals can be praiseworthy (their praiseworthiness value is positive) or blameworthy (their praiseworthiness value is negative). The emotions coming from these ideals are pride, shame, admiration and reproach and have the following definition:
 
 * **Pride<sub>i</sub>(P<sub>i</sub>,i)** = Belief<sub>i</sub>(P<sub>i</sub>) \& Ideal<sub>i</sub>(P<sub>i</sub>) \& V[Ideal<sub>i</sub>(P<sub>i</sub>)]>0
-* **Shame<sub>i</sub>(P<sub>i</sub>,i)** = Belief<sub>i</sub>(P<sub>i</sub>) \& Ideal<sub>i</sub>(P<sub>i</sub>) \& V[Ideal<sub>i</sub>(P<sub>i</sub>)]<0
+* **Shame<sub>i</sub>(P<sub>i</sub>,i)** = Belief<sub>i</sub>(P<sub>i</sub>) \& Ideal<sub>i</sub>(P<sub>i</sub>) \& V[Ideal<sub>i</sub>(P<sub>i</sub>)]\<0
 * **Admiration<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Ideal<sub>i</sub>(P<sub>j</sub>) \& V[Ideal<sub>i</sub>(P<sub>j</sub>)]>0
-* **Reproach<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Ideal<sub>i</sub>(P<sub>j</sub>) \& V[Ideal<sub>i</sub>(P<sub>j</sub>)]<0
+* **Reproach<sub>i</sub>(P<sub>j</sub>,j)** = Belief<sub>i</sub>(P<sub>j</sub>) \& Ideal<sub>i</sub>(P<sub>j</sub>) \& V[Ideal<sub>i</sub>(P<sub>j</sub>)]\<0
 
 Their initial intensity is computed according to the following equation with O the openness value from the OCEAN model:
 
