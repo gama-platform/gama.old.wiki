@@ -84,6 +84,8 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ### 2023 
 
+* [Fotsing, E., Kakeu, S. V. T., Kameni, E. D., & Nkenlifack, M. J. A. (2023). An Actor-Oriented and Architecture-Driven Approach for Spatially Explicit Agent-Based Modeling. Complex Systems Informatics & Modeling Quarterly, (36).](https://web.s.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=22559922&AN=173381058&h=u3l4TnoIo4SRRVQtLC1ph7q%2fRITgM8bSyVsuQRvztXuXhizDvG9H8RmzSkKugEkOFEnRU%2f68roRTSE0HVY47jQ%3d%3d&crl=c&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d22559922%26AN%3d173381058)
+* [Dardonville, M., Catarino, R., & Therond, O. (2023). Sustainability and resilience against climate change provided by a territorial crop-livestock system. Journal of Cleaner Production, 139646.](https://doi.org/10.1016/j.jclepro.2023.139646)
 * [Khelifa, A., & El Saadi, N. (2024). The impact of aquatic habitats on the malaria parasite transmission: A view from an agent-based model. Ecological Modelling, 487, 110547.](https://doi.org/10.1016/j.ecolmodel.2023.110547)
 * [Chenaoui, C., Marilleau, N., & Miled, S. B. (2023). Towards a Generic Agent Based Vector-Host Model.](https://assets.researchsquare.com/files/rs-3490083/v1_covered_d86c55f3-b272-444f-a1a8-097c107c46c8.pdf?c=1698866278)
 * [Chambers, F., Cruz, C., & Serugendo, G. D. M. (2023). Agent-based modelling of commuting patterns in Geneva, Switzerland, towards portraying urban expansion and land cover changes.](https://assets.researchsquare.com/files/rs-3452421/v1_covered_808cb816-29e8-4067-88c5-bf5362ab5c29.pdf?c=1697696044)
