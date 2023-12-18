@@ -64,8 +64,6 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 ----
 
 ## Constants
-* **`#AdamsBashforth`**, value= AdamsBashforth, Comment: AdamsBashforth solver
-* **`#AdamsMoulton`**, value= AdamsMoulton, Comment: AdamsMoulton solver
 * **`#AStar`**, value= AStar, Comment: AStar shortest path computation algorithm
 * **`#BellmannFord`**, value= BellmannFord, Comment: BellmannFord shortest path computation algorithm
 * **`#Bhandari`**, value= Bhandari, Comment: Bhandari K shortest paths computation algorithm
@@ -74,70 +72,19 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 * **`#current_error`**, value= , Comment: The text of the last error thrown during the current execution
 * **`#DeltaStepping`**, value= DeltaStepping, Comment: DeltaStepping shortest path computation algorithm
 * **`#Dijkstra`**, value= Dijkstra, Comment: Dijkstra shortest path computation algorithm
-* **`#DormandPrince54`**, value= DormandPrince54, Comment: DormandPrince54 solver
-* **`#dp853`**, value= dp853, Comment: dp853 solver
 * **`#e`**, value= 2.718281828459045, Comment: The e constant
 * **`#Eppstein`**, value= Eppstein, Comment: Eppstein K shortest paths computation algorithm
-* **`#Euler`**, value= Euler, Comment: Euler solver
 * **`#FloydWarshall`**, value= FloydWarshall, Comment: FloydWarshall shortest path computation algorithm
-* **`#Gill`**, value= Gill, Comment: Gill solver
-* **`#GraggBulirschStoer`**, value= GraggBulirschStoer, Comment: GraggBulirschStoer solver
-* **`#HighamHall54`**, value= HighamHall54, Comment: HighamHall54 solver
 * **`#infinity`**, value= Infinity, Comment: A constant holding the positive infinity of type float (Java Double.POSITIVE_INFINITY)
-* **`#Luther`**, value= Luther, Comment: Luther solver
 * **`#max_float`**, value= 1.7976931348623157E308, Comment: A constant holding the largest positive finite value of type float (Java Double.MAX_VALUE)
 * **`#max_int`**, value= 2147483647, Comment: A constant holding the maximum value an int can have (Java Integer.MAX_VALUE)
-* **`#Midpoint`**, value= Midpoint, Comment: Midpoint solver
 * **`#min_float`**, value= 4.9E-324, Comment: A constant holding the smallest positive nonzero value of type float (Java Double.MIN_VALUE)
 * **`#min_int`**, value= -2147483648, Comment: A constant holding the minimum value an int can have (Java Integer.MIN_VALUE)
 * **`#nan`**, value= NaN, Comment: A constant holding a Not-a-Number (NaN) value of type float (Java Double.POSITIVE_INFINITY)
 * **`#NBAStar`**, value= NBAStar, Comment: NBAStar shortest path computation algorithm
 * **`#NBAStarApprox`**, value= NBAStarApprox, Comment: NBAStarApprox shortest path computation algorithm
 * **`#pi`**, value= 3.141592653589793, Comment: The PI constant
-* **`#rk4`**, value= rk4, Comment: rk4 solver
 * **`#Suurballe`**, value= Suurballe, Comment: Suurballe K shortest paths computation algorithm
-* **`#ThreeEighthes`**, value= ThreeEighthes, Comment: ThreeEighthes solver
-* **`#to_deg`**, value= 57.29577951308232, Comment: A constant holding the value to convert radians into degrees
-* **`#to_rad`**, value= 0.017453292519943295, Comment: A constant holding the value to convert degrees into radians
-* **`#TransitNodeRouting`**, value= TransitNodeRouting, Comment: TransitNodeRouting shortest path computation algorithm
-* **`#Yen`**, value= Yen, Comment: Yen K shortest paths computation algorithm
-		
-----
-
-## Constants
-* **`#AdamsBashforth`**, value= AdamsBashforth, Comment: AdamsBashforth solver
-* **`#AdamsMoulton`**, value= AdamsMoulton, Comment: AdamsMoulton solver
-* **`#AStar`**, value= AStar, Comment: AStar shortest path computation algorithm
-* **`#BellmannFord`**, value= BellmannFord, Comment: BellmannFord shortest path computation algorithm
-* **`#Bhandari`**, value= Bhandari, Comment: Bhandari K shortest paths computation algorithm
-* **`#BidirectionalDijkstra`**, value= BidirectionalDijkstra, Comment: BidirectionalDijkstra shortest path computation algorithm
-* **`#CHBidirectionalDijkstra`**, value= CHBidirectionalDijkstra, Comment: CHBidirectionalDijkstra shortest path computation algorithm
-* **`#current_error`**, value= , Comment: The text of the last error thrown during the current execution
-* **`#DeltaStepping`**, value= DeltaStepping, Comment: DeltaStepping shortest path computation algorithm
-* **`#Dijkstra`**, value= Dijkstra, Comment: Dijkstra shortest path computation algorithm
-* **`#DormandPrince54`**, value= DormandPrince54, Comment: DormandPrince54 solver
-* **`#dp853`**, value= dp853, Comment: dp853 solver
-* **`#e`**, value= 2.718281828459045, Comment: The e constant
-* **`#Eppstein`**, value= Eppstein, Comment: Eppstein K shortest paths computation algorithm
-* **`#Euler`**, value= Euler, Comment: Euler solver
-* **`#FloydWarshall`**, value= FloydWarshall, Comment: FloydWarshall shortest path computation algorithm
-* **`#Gill`**, value= Gill, Comment: Gill solver
-* **`#GraggBulirschStoer`**, value= GraggBulirschStoer, Comment: GraggBulirschStoer solver
-* **`#HighamHall54`**, value= HighamHall54, Comment: HighamHall54 solver
-* **`#infinity`**, value= Infinity, Comment: A constant holding the positive infinity of type float (Java Double.POSITIVE_INFINITY)
-* **`#Luther`**, value= Luther, Comment: Luther solver
-* **`#max_float`**, value= 1.7976931348623157E308, Comment: A constant holding the largest positive finite value of type float (Java Double.MAX_VALUE)
-* **`#max_int`**, value= 2147483647, Comment: A constant holding the maximum value an int can have (Java Integer.MAX_VALUE)
-* **`#Midpoint`**, value= Midpoint, Comment: Midpoint solver
-* **`#min_float`**, value= 4.9E-324, Comment: A constant holding the smallest positive nonzero value of type float (Java Double.MIN_VALUE)
-* **`#min_int`**, value= -2147483648, Comment: A constant holding the minimum value an int can have (Java Integer.MIN_VALUE)
-* **`#nan`**, value= NaN, Comment: A constant holding a Not-a-Number (NaN) value of type float (Java Double.POSITIVE_INFINITY)
-* **`#NBAStar`**, value= NBAStar, Comment: NBAStar shortest path computation algorithm
-* **`#NBAStarApprox`**, value= NBAStarApprox, Comment: NBAStarApprox shortest path computation algorithm
-* **`#pi`**, value= 3.141592653589793, Comment: The PI constant
-* **`#rk4`**, value= rk4, Comment: rk4 solver
-* **`#Suurballe`**, value= Suurballe, Comment: Suurballe K shortest paths computation algorithm
-* **`#ThreeEighthes`**, value= ThreeEighthes, Comment: ThreeEighthes solver
 * **`#to_deg`**, value= 57.29577951308232, Comment: A constant holding the value to convert radians into degrees
 * **`#to_rad`**, value= 0.017453292519943295, Comment: A constant holding the value to convert degrees into radians
 * **`#TransitNodeRouting`**, value= TransitNodeRouting, Comment: TransitNodeRouting shortest path computation algorithm
@@ -192,6 +139,22 @@ float one_cubic_inch <- 1 °sqin * 1 °inch;
 * **`#mm`** (#milimeter,#milimeters), value= 0.001, Comment: millimeter unit
 * **`#nm`** (#nanometer,#nanometers), value= 9.999999999999999E-10, Comment: nanometer unit
 * **`#yard`** (#yards), value= 0.9144, Comment: yard unit
+		
+----
+
+## Math constants
+* **`#AdamsBashforth`**, value= AdamsBashforth, Comment: AdamsBashforth solver
+* **`#AdamsMoulton`**, value= AdamsMoulton, Comment: AdamsMoulton solver
+* **`#DormandPrince54`**, value= DormandPrince54, Comment: DormandPrince54 solver
+* **`#dp853`**, value= dp853, Comment: dp853 solver
+* **`#Euler`**, value= Euler, Comment: Euler solver
+* **`#Gill`**, value= Gill, Comment: Gill solver
+* **`#GraggBulirschStoer`**, value= GraggBulirschStoer, Comment: GraggBulirschStoer solver
+* **`#HighamHall54`**, value= HighamHall54, Comment: HighamHall54 solver
+* **`#Luther`**, value= Luther, Comment: Luther solver
+* **`#Midpoint`**, value= Midpoint, Comment: Midpoint solver
+* **`#rk4`**, value= rk4, Comment: rk4 solver
+* **`#ThreeEighthes`**, value= ThreeEighthes, Comment: ThreeEighthes solver
 		
 ----
 
