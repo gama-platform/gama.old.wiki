@@ -40,6 +40,7 @@ create cluster_builder returns: clusterer;
 
 	   
 * **`host`** (`agent`): Returns the agent that hosts the population of the receiver agent   
+* **`index`** (`int`): Returns the unique index of this agent in its population. Read-only attribute   
 * **`location`** (`point`): Returns the location of the agent   
 * **`name`** (`string`): Returns the name of the agent (not necessarily unique in its population)   
 * **`peers`** (`list`): Returns the population of agents of the same species, in the same host, minus the receiver agent   

@@ -3304,7 +3304,7 @@ reflex my_reflex when: flip (0.5){ 		//Only executed when flip returns true
 ### release 
 #### Facets 
   
-* **`target`** (any type in [agent, list, attributes]), (omissible) : an expression that is evaluated as an agent/a list of the agents to be released or an agent saved as a map
+* **`target`** (any type in [agent, list]), (omissible) : an expression that is evaluated as an agent/a list of the agents to be released
 * `as` (species): an expression that is evaluated as a species in which the micro-agent will be released
 * `in` (agent): an expression that is evaluated as an agent that will be the macro-agent in which micro-agent will be released, i.e. their new host
 * `returns` (a new identifier): a new variable containing a list of the newly released agent(s) 
