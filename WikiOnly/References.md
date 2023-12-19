@@ -82,6 +82,9 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ## Research papers using GAMA as support
 
+### 2024
+* [Zare, P., Leao, S., Gudes, O., & Pettit, C. (2024). A simple agent-based model for planning for bicycling: Simulation of bicyclists' movements in urban environments. Computers, Environment and Urban Systems, 108, 102059.](https://doi.org/10.1016/j.compenvurbsys.2023.102059)
+
 ### 2023 
 
 * [Truong, Q. C., Nguyen, T. H., Pham, V. T., & Nguyen, T. H. (2023). Land-Use Optimization and Allocation for Saltwater Intrusion Regions: A Case Study in Soc Trang Province, Vietnam.](https://www.preprints.org/manuscript/202311.1914/v1)
