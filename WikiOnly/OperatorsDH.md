@@ -708,8 +708,8 @@ Discretize a list of values into n bins (computes the bins from a numerical vari
 #### Examples: 
 ``` 
 map var0 <- distribution_of([1,1,2,12.5]); // var0 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
-map var1 <- distribution_of([1,1,2,12.5]); // var1 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
-map var2 <- distribution_of([1,1,2,12.5],10); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
+map var1 <- distribution_of([1,1,2,12.5],10); // var1 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
+map var2 <- distribution_of([1,1,2,12.5]); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
 ```
       
 
@@ -736,8 +736,8 @@ Discretize two lists of values into n bins (computes the bins from a numerical v
 #### Examples: 
 ``` 
 map var0 <- distribution2d_of([1,1,2,12.5],10); // var0 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
-map var1 <- distribution2d_of([1,1,2,12.5],10); // var1 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
-map var2 <- distribution2d_of([1,1,2,12.5]); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
+map var1 <- distribution2d_of([1,1,2,12.5]); // var1 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]]) 
+map var2 <- distribution2d_of([1,1,2,12.5],10); // var2 equals map(['values'::[2,1,0,0,0,0,1,0,0,0],'legend'::['[0.0:2.0]','[2.0:4.0]','[4.0:6.0]','[6.0:8.0]','[8.0:10.0]','[10.0:12.0]','[12.0:14.0]','[14.0:16.0]','[16.0:18.0]','[18.0:20.0]'],'parlist'::[1,0]])
 ```
       
 
@@ -755,10 +755,10 @@ map var2 <- distribution2d_of([1,1,2,12.5]); // var2 equals map(['values'::[2,1,
 #### Possible uses: 
   * `float` **`div`** `int` --->  `int`
   * **`div`** (`float` , `int`) --->  `int`
-  * `int` **`div`** `float` --->  `int`
-  * **`div`** (`int` , `float`) --->  `int`
   * `int` **`div`** `int` --->  `int`
   * **`div`** (`int` , `int`) --->  `int`
+  * `int` **`div`** `float` --->  `int`
+  * **`div`** (`int` , `float`) --->  `int`
   * `float` **`div`** `float` --->  `int`
   * **`div`** (`float` , `float`) --->  `int` 
 
@@ -771,8 +771,8 @@ Returns the truncation of the division of the left-hand operand by the right-han
 #### Examples: 
 ``` 
 int var0 <- 40.5 div 3; // var0 equals 13 
-int var1 <- 40 div 4.1; // var1 equals 9 
-int var2 <- 40 div 3; // var2 equals 13 
+int var1 <- 40 div 3; // var1 equals 13 
+int var2 <- 40 div 4.1; // var2 equals 9 
 int var3 <- 40.1 div 4.5; // var3 equals 8
 ```
       
@@ -877,23 +877,23 @@ file f <- dxf_file("file.dxf",#m);
 ### `edge`
 
 #### Possible uses: 
-  * **`edge`** (`pair`) --->  `unknown`
   * **`edge`** (`unknown`) --->  `unknown`
-  * `unknown` **`edge`** `int` --->  `unknown`
-  * **`edge`** (`unknown` , `int`) --->  `unknown`
-  * `unknown` **`edge`** `unknown` --->  `unknown`
-  * **`edge`** (`unknown` , `unknown`) --->  `unknown`
-  * `pair` **`edge`** `int` --->  `unknown`
-  * **`edge`** (`pair` , `int`) --->  `unknown`
+  * **`edge`** (`pair`) --->  `unknown`
   * `unknown` **`edge`** `float` --->  `unknown`
   * **`edge`** (`unknown` , `float`) --->  `unknown`
   * `pair` **`edge`** `float` --->  `unknown`
   * **`edge`** (`pair` , `float`) --->  `unknown`
-  * **`edge`** (`pair`, `unknown`, `int`) --->  `unknown`
-  * **`edge`** (`pair`, `unknown`, `float`) --->  `unknown`
+  * `unknown` **`edge`** `unknown` --->  `unknown`
+  * **`edge`** (`unknown` , `unknown`) --->  `unknown`
+  * `unknown` **`edge`** `int` --->  `unknown`
+  * **`edge`** (`unknown` , `int`) --->  `unknown`
+  * `pair` **`edge`** `int` --->  `unknown`
+  * **`edge`** (`pair` , `int`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `unknown`) --->  `unknown`
-  * **`edge`** (`unknown`, `unknown`, `float`) --->  `unknown`
+  * **`edge`** (`pair`, `unknown`, `float`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `int`) --->  `unknown`
+  * **`edge`** (`pair`, `unknown`, `int`) --->  `unknown`
+  * **`edge`** (`unknown`, `unknown`, `float`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `unknown`, `float`) --->  `unknown`
   * **`edge`** (`unknown`, `unknown`, `unknown`, `int`) --->  `unknown` 
 
@@ -1084,8 +1084,8 @@ casts the operand in a emotion object.
 ### `empty`
 
 #### Possible uses: 
-  * **`empty`** (`container<KeyType,ValueType>`) --->  `bool`
-  * **`empty`** (`string`) --->  `bool` 
+  * **`empty`** (`string`) --->  `bool`
+  * **`empty`** (`container<KeyType,ValueType>`) --->  `bool` 
 
 #### Result: 
 true if the operand is empty, false otherwise.  
@@ -1100,17 +1100,17 @@ the empty operator behavior depends on the nature of the operand
   * if it is a graph, empty returns true if it contains no vertex and no edge, and false otherwise    
   * if it is a matrix of int, float or object, it will return true if all elements are respectively 0, 0.0 or null, and false otherwise    
   * if it is a matrix of geometry, it will return true if the matrix contains no cell, and false otherwise    
-  * if it is a list, empty returns true if there is no element in the list, and false otherwise 
-  
-``` 
-bool var0 <- empty([]); // var0 equals true
-``` 
-
-    
   * if it is a string, empty returns true if the string does not contain any character, and false otherwise 
   
 ``` 
-bool var1 <- empty ('abced'); // var1 equals false
+bool var0 <- empty ('abced'); // var0 equals false
+``` 
+
+    
+  * if it is a list, empty returns true if there is no element in the list, and false otherwise 
+  
+``` 
+bool var1 <- empty([]); // var1 equals true
 ``` 
 
 
@@ -1133,23 +1133,23 @@ bool var1 <- empty ('abced'); // var1 equals false
 ### `enter`
 
 #### Possible uses: 
-  * `string` **`enter`** `unknown` --->  `unknown`
-  * **`enter`** (`string` , `unknown`) --->  `unknown`
   * `string` **`enter`** `any GAML type` --->  `unknown`
   * **`enter`** (`string` , `any GAML type`) --->  `unknown`
-  * `string` **`enter`** `float` --->  `unknown`
-  * **`enter`** (`string` , `float`) --->  `unknown`
-  * `string` **`enter`** `string` --->  `unknown`
-  * **`enter`** (`string` , `string`) --->  `unknown`
-  * `string` **`enter`** `bool` --->  `unknown`
-  * **`enter`** (`string` , `bool`) --->  `unknown`
   * `string` **`enter`** `int` --->  `unknown`
   * **`enter`** (`string` , `int`) --->  `unknown`
+  * `string` **`enter`** `string` --->  `unknown`
+  * **`enter`** (`string` , `string`) --->  `unknown`
+  * `string` **`enter`** `float` --->  `unknown`
+  * **`enter`** (`string` , `float`) --->  `unknown`
+  * `string` **`enter`** `bool` --->  `unknown`
+  * **`enter`** (`string` , `bool`) --->  `unknown`
+  * `string` **`enter`** `unknown` --->  `unknown`
+  * **`enter`** (`string` , `unknown`) --->  `unknown`
   * **`enter`** (`string`, `any GAML type`, `unknown`) --->  `unknown`
-  * **`enter`** (`string`, `int`, `int`, `int`) --->  `unknown`
   * **`enter`** (`string`, `float`, `float`, `float`) --->  `unknown`
-  * **`enter`** (`string`, `float`, `float`, `float`, `float`) --->  `unknown`
-  * **`enter`** (`string`, `int`, `int`, `int`, `int`) --->  `unknown` 
+  * **`enter`** (`string`, `int`, `int`, `int`) --->  `unknown`
+  * **`enter`** (`string`, `int`, `int`, `int`, `int`) --->  `unknown`
+  * **`enter`** (`string`, `float`, `float`, `float`, `float`) --->  `unknown` 
 
 #### Result: 
 Allows the user to enter a string by specifying a title and an initial value
@@ -1283,47 +1283,47 @@ bool var1 <- even(-12); // var1 equals true
 #### Possible uses: 
   * **`every`** (`any expression`) --->  `bool`
   * **`every`** (`int`) --->  `bool`
-  * `unknown` **`every`** `int` --->  `unknown`
-  * **`every`** (`unknown` , `int`) --->  `unknown`
+  * `float` **`every`** `int` --->  `float`
+  * **`every`** (`float` , `int`) --->  `float`
   * `list` **`every`** `int` --->  `list`
   * **`every`** (`list` , `int`) --->  `list`
   * `int` **`every`** `int` --->  `int`
   * **`every`** (`int` , `int`) --->  `int`
+  * `unknown` **`every`** `int` --->  `unknown`
+  * **`every`** (`unknown` , `int`) --->  `unknown`
   * `bool` **`every`** `int` --->  `bool`
   * **`every`** (`bool` , `int`) --->  `bool`
-  * `float` **`every`** `int` --->  `float`
-  * **`every`** (`float` , `int`) --->  `float`
   * `list` **`every`** `any expression` --->  `list<date>`
   * **`every`** (`list` , `any expression`) --->  `list<date>` 
 
 #### Result: 
-returns the first operand every 2nd operand * cycle, nil otherwise
+expects a frequency (expressed in seconds of simulated time) as argument. Will return true every time the current_date matches with this frequency
+true every operand * cycle, false otherwise
+returns the first float operand every 2nd operand * cycle, 0.0 otherwise
 Retrieves elements from the first argument every `step` (second argument) elements. Raises an error if the step is negative or equal to zero
 returns the first integer operand every 2nd operand * cycle, 0 otherwise
+returns the first operand every 2nd operand * cycle, nil otherwise
 returns the first bool operand every 2nd operand * cycle, false otherwise
-returns the first float operand every 2nd operand * cycle, 0.0 otherwise
-expects a frequency (expressed in seconds of simulated time) as argument. Will return true every time the current_date matches with this frequency
-applies a step to an interval of dates defined by 'date1 to date2'. Beware that using every with #month or #year will produce odd results,as these pseudo-constants are not constant; only the first value will be used to compute the intervals, so, for instance, if current_date is set to February#month will only represent 28 or 29 days. 
-true every operand * cycle, false otherwise  
+applies a step to an interval of dates defined by 'date1 to date2'. Beware that using every with #month or #year will produce odd results,as these pseudo-constants are not constant; only the first value will be used to compute the intervals, so, for instance, if current_date is set to February#month will only represent 28 or 29 days.  
 
 #### Comment: 
-the value of the every operator depends on the cycle. It can be used to return a value every x cycle. `object every(10#cycle)` is strictly equivalent to `every(10#cycle) ? object : nil`the value of the every operator depends on the cycle. It can be used to return a value every x cycle. `1000 every(10#cycle)` is strictly equivalent to `every(10#cycle) ? 1000 : 0`the value of the every operator depends on the cycle. It can be used to return a value every x cycle. `object every(10#cycle)` is strictly equivalent to `every(10#cycle) ? object : false`the value of the every operator depends on the cycle. It can be used to return a value every x cycle. `1000.0 every(10#cycle)` is strictly equivalent to `every(10#cycle) ? 1000.0 : 0.0`Used to do something at regular intervals of time. Can be used in conjunction with 'since', 'after', 'before', 'until' or 'between', so that this computation only takes place in the temporal segment defined by these operators. In all cases, the starting_date of the model is used as a reference starting pointthe value of the every operator depends on the cycle. It can be used to do something every x cycle.
+Used to do something at regular intervals of time. Can be used in conjunction with 'since', 'after', 'before', 'until' or 'between', so that this computation only takes place in the temporal segment defined by these operators. In all cases, the starting_date of the model is used as a reference starting pointthe value of the every operator depends on the cycle. It can be used to do something every x cycle.the value of the every operator depends on the cycle. It can be used to return a value every x cycle. `1000.0 every(10#cycle)` is strictly equivalent to `every(10#cycle) ? 1000.0 : 0.0`the value of the every operator depends on the cycle. It can be used to return a value every x cycle. `1000 every(10#cycle)` is strictly equivalent to `every(10#cycle) ? 1000 : 0`the value of the every operator depends on the cycle. It can be used to return a value every x cycle. `object every(10#cycle)` is strictly equivalent to `every(10#cycle) ? object : nil`the value of the every operator depends on the cycle. It can be used to return a value every x cycle. `object every(10#cycle)` is strictly equivalent to `every(10#cycle) ? object : false`
 
 #### Examples: 
 ``` 
-if ({2000,2000} every(2#cycle) != nil) {write "this is a point";} 
-	     else {write "this is nil";} 
-if (1000 every(2#cycle) != 0) {write "this is a value";} 
-	     else {write "this is 0";} 
-if (true every(2#cycle) != false) {write "this is true";} 
-	     else {write "this is false";} 
-if (1000.0 every(2#cycle) != 0) {write "this is a value";} 
-	     else {write "this is 0.0";} 
 reflex when: every(2#days) since date('2000-01-01') { .. } 
 state a { transition to: b when: every(2#mn);} state b { transition to: a when: every(30#s);} // This oscillatory behavior will use the starting_date of the model as its starting point in time 
-(date('2000-01-01') to date('2010-01-01')) every (#day) // builds an interval between these two dates which contains all the days starting from the beginning of the interval 
 if every(2#cycle) {write "the cycle number is even";} 
-	     else {write "the cycle number is odd";}
+	     else {write "the cycle number is odd";} 
+if (1000.0 every(2#cycle) != 0) {write "this is a value";} 
+	     else {write "this is 0.0";} 
+if (1000 every(2#cycle) != 0) {write "this is a value";} 
+	     else {write "this is 0";} 
+if ({2000,2000} every(2#cycle) != nil) {write "this is a point";} 
+	     else {write "this is nil";} 
+if (true every(2#cycle) != false) {write "this is true";} 
+	     else {write "this is false";} 
+(date('2000-01-01') to date('2010-01-01')) every (#day) // builds an interval between these two dates which contains all the days starting from the beginning of the interval
 ```
       
 
@@ -1378,8 +1378,8 @@ int var1 <- evidence_theory_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], [["name"::"uti
 ### `exp`
 
 #### Possible uses: 
-  * **`exp`** (`float`) --->  `float`
-  * **`exp`** (`int`) --->  `float` 
+  * **`exp`** (`int`) --->  `float`
+  * **`exp`** (`float`) --->  `float` 
 
 #### Result: 
 Returns Euler's number e raised to the power of the operand.
@@ -1802,20 +1802,13 @@ file dirT <- folder("../includes/");
 ### `folder_exists`
 
 #### Possible uses: 
-  * **`folder_exists`** (`string`) --->  `bool`
-  * `string` **`folder_exists`** `list<string>` --->  `bool`
-  * **`folder_exists`** (`string` , `list<string>`) --->  `bool` 
+  * **`folder_exists`** (`string`) --->  `bool` 
 
 #### Result: 
-Test whether the parameter is the path to an existing folder. False if it doesnt exist or if it is a file
 Test whether the parameter is the path to an existing folder. False if it doesnt exist or if it is a file
 
 #### Examples: 
 ``` 
-string file_name <-"../includes/"; 
-if folder_exists(file_name){ 
-	write "Folder exists in the computer"; 
-} 
 string file_name <-"../includes/"; 
 if folder_exists(file_name){ 
 	write "Folder exists in the computer"; 
@@ -1960,13 +1953,13 @@ int var0 <- fuzzy_choquet_DM([[1.0, 7.0],[4.0,2.0],[3.0, 3.0]], ["utility", "pri
   * **`fuzzy_kappa`** (`list<agent>`, `list<unknown>`, `list<unknown>`, `list<float>`, `list<unknown>`, `matrix<float>`, `float`, `list<unknown>`) --->  `float` 
 
 #### Result: 
-fuzzy kappa indicator for 2 map comparisons: fuzzy_kappa(agents_list,list_vals1,list_vals2, output_similarity_per_agents,categories,fuzzy_categories_matrix, fuzzy_distance, weights). Reference: Visser, H., and T. de Nijs, 2006. The map comparison kit, Environmental Modelling & Software, 21
 fuzzy kappa indicator for 2 map comparisons: fuzzy_kappa(agents_list,list_vals1,list_vals2, output_similarity_per_agents,categories,fuzzy_categories_matrix, fuzzy_distance). Reference: Visser, H., and T. de Nijs, 2006. The map comparison kit, Environmental Modelling & Software, 21
+fuzzy kappa indicator for 2 map comparisons: fuzzy_kappa(agents_list,list_vals1,list_vals2, output_similarity_per_agents,categories,fuzzy_categories_matrix, fuzzy_distance, weights). Reference: Visser, H., and T. de Nijs, 2006. The map comparison kit, Environmental Modelling & Software, 21
 
 #### Examples: 
 ``` 
-fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0],[0,1,0],[0,0,1]], 2, [1.0,3.0,2.0,2.0,4.0]) 
-fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0],[0,1,0],[0,0,1]], 2)
+fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0],[0,1,0],[0,0,1]], 2) 
+fuzzy_kappa([ag1, ag2, ag3, ag4, ag5],[cat1,cat1,cat2,cat3,cat2],[cat2,cat1,cat2,cat1,cat2], similarity_per_agents,[cat1,cat2,cat3],[[1,0,0],[0,1,0],[0,0,1]], 2, [1.0,3.0,2.0,2.0,4.0])
 ```
   
     	
@@ -2184,24 +2177,24 @@ float var0 <- gamma_rnd(9,0.5); // var0 equals 0.731
 ### `gamma_trunc_rnd`
 
 #### Possible uses: 
-  * **`gamma_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float`
-  * **`gamma_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float` 
+  * **`gamma_trunc_rnd`** (`float`, `float`, `float`, `bool`) --->  `float`
+  * **`gamma_trunc_rnd`** (`float`, `float`, `float`, `float`) --->  `float` 
 
 #### Result: 
 returns a random value from a truncated gamma distribution (in a range or given only one boundary) with specified values of the shape and scale parameters.
 
 #### Special cases:     
-  * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
-  
-``` 
-gamma_trunc_rnd(2,3,0,5)
-``` 
-
-    
   * when 1 float and a boolean (isMax) operands are specified, the float value represents the single boundary (max if the boolean is true, min otherwise), 
   
 ``` 
 gamma_trunc_rnd(2,3,5,true)
+``` 
+
+    
+  * when 2 float operands are specified, they are taken as mininimum and maximum values for the result 
+  
+``` 
+gamma_trunc_rnd(2,3,0,5)
 ``` 
 
     
@@ -2223,17 +2216,17 @@ gamma_trunc_rnd(2,3,5,true)
   * **`gauss`** (`float` , `float`) --->  `float` 
 
 #### Result: 
-A value from a normally distributed random variable with expected value (mean as first operand) and variance (standardDeviation as second operand). The probability density function of such a variable is a Gaussian.
 The operator can be used with an operand of type point {meand,standardDeviation}.
+A value from a normally distributed random variable with expected value (mean as first operand) and variance (standardDeviation as second operand). The probability density function of such a variable is a Gaussian.
 
 #### Special cases:     
-  * when standardDeviation value is 0.0, it always returns the mean value    
-  * when the operand is a point, it is read as {mean, standardDeviation}
+  * when the operand is a point, it is read as {mean, standardDeviation}    
+  * when standardDeviation value is 0.0, it always returns the mean value
 
 #### Examples: 
 ``` 
-float var0 <- gauss(0,0.3); // var0 equals 0.22354 
-float var1 <- gauss({0,0.3}); // var1 equals 0.22354
+float var0 <- gauss({0,0.3}); // var0 equals 0.22354 
+float var1 <- gauss(0,0.3); // var1 equals 0.22354
 ```
       
 
@@ -2258,8 +2251,8 @@ float var1 <- gauss({0,0.3}); // var1 equals 0.22354
 ### `generate_barabasi_albert`
 
 #### Possible uses: 
-  * **`generate_barabasi_albert`** (`container`, `int`, `int`, `bool`) --->  `graph`
   * **`generate_barabasi_albert`** (`int`, `int`, `int`, `bool`) --->  `graph`
+  * **`generate_barabasi_albert`** (`container`, `int`, `int`, `bool`) --->  `graph`
   * **`generate_barabasi_albert`** (`int`, `int`, `int`, `bool`, `species`) --->  `graph`
   * **`generate_barabasi_albert`** (`int`, `int`, `int`, `bool`, `species`, `species`) --->  `graph` 
 
@@ -2270,26 +2263,6 @@ returns a random scale-free network (following Barabasi-Albert (BA) model).
 The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:The Barabasi-Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. A scale-free network is a network whose degree distribution follows a power law, at least asymptotically.Such networks are widely observed in natural and human-made systems, including the Internet, the world wide web, citation networks, and some social networks. [From Wikipedia article]The map operand should includes following elements:
 
 #### Special cases:     
-  * "nbInitNodes": number of initial nodes; "nodes": list of existing nodes to connect (agents or geometries); "nbEdgesAdded": number of edges of each new node added during the network growth; "directed": is the graph directed or not;  
-  
-``` 
-graph myGraph <- generate_watts_strogatz(people, 10,1,false);
-``` 
-
-    
-  * "nbInitNodes": number of initial nodes; "nbEdgesAdded": number of edges of each new node added during the network growth; "nbNodes": final number of nodes; "directed": is the graph directed or not; "node_species": the species of vertices; "edges_species": the species of edges 
-  
-``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
-			60, 
-			1, 
-			100, 
-		true, 
-			myVertexSpecies, 
-			myEdgeSpecies);
-``` 
-
-    
   * "nbInitNodes": number of initial nodes; "nbEdgesAdded": number of edges of each new node added during the network growth; "nbNodes": final number of nodes; "directed": is the graph directed or not;  
   
 ``` 
@@ -2309,7 +2282,27 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz(
 			1, 
 			100, 
 		true, 
+			myVertexSpecies, 
+			myEdgeSpecies);
+``` 
+
+    
+  * "nbInitNodes": number of initial nodes; "nbEdgesAdded": number of edges of each new node added during the network growth; "nbNodes": final number of nodes; "directed": is the graph directed or not; "node_species": the species of vertices; "edges_species": the species of edges 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			60, 
+			1, 
+			100, 
+		true, 
 			myVertexSpecies);
+``` 
+
+    
+  * "nbInitNodes": number of initial nodes; "nodes": list of existing nodes to connect (agents or geometries); "nbEdgesAdded": number of edges of each new node added during the network growth; "directed": is the graph directed or not;  
+  
+``` 
+graph myGraph <- generate_watts_strogatz(people, 10,1,false);
 ``` 
 
     
@@ -2326,18 +2319,27 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz(
 ### `generate_complete_graph`
 
 #### Possible uses: 
-  * `int` **`generate_complete_graph`** `bool` --->  `graph`
-  * **`generate_complete_graph`** (`int` , `bool`) --->  `graph`
   * `bool` **`generate_complete_graph`** `list` --->  `graph`
   * **`generate_complete_graph`** (`bool` , `list`) --->  `graph`
-  * **`generate_complete_graph`** (`int`, `bool`, `species`) --->  `graph`
+  * `int` **`generate_complete_graph`** `bool` --->  `graph`
+  * **`generate_complete_graph`** (`int` , `bool`) --->  `graph`
   * **`generate_complete_graph`** (`bool`, `list`, `species`) --->  `graph`
+  * **`generate_complete_graph`** (`int`, `bool`, `species`) --->  `graph`
   * **`generate_complete_graph`** (`int`, `bool`, `species`, `species`) --->  `graph` 
 
 #### Result: 
 returns a fully connected graph.
 
 #### Special cases:     
+  * "directed": is the graph has to be directed or not;"nodes": the list of existing nodes 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
+			true, 
+			nodes);
+``` 
+
+    
   * `nbNodes`: number of nodes to create;`directed`: is the graph directed or not;`node_species`: the species of nodes; `edges_species`: the species of edges  
   
 ``` 
@@ -2346,25 +2348,6 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph(
 true, 
 node_species, 
 edge_species);
-``` 
-
-    
-  * `nbNodes`: number of nodes to create;`directed`: is the graph directed or not;`node_species`: the species of nodes 
-  
-``` 
-graph myGraph <- generate_complete_graph( 
-			100, 
-			true, 
-			node_species);
-``` 
-
-    
-  * `nbNodes`: number of nodes to create;`directed`: is the graph directed or not 
-  
-``` 
-graph myGraph <- generate_complete_graph( 
-			100, 
-			true);
 ``` 
 
     
@@ -2378,12 +2361,22 @@ edge_species);
 ``` 
 
     
-  * "directed": is the graph has to be directed or not;"nodes": the list of existing nodes 
+  * `nbNodes`: number of nodes to create;`directed`: is the graph directed or not 
   
 ``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph( 
+graph myGraph <- generate_complete_graph( 
+			100, 
+			true);
+``` 
+
+    
+  * `nbNodes`: number of nodes to create;`directed`: is the graph directed or not;`node_species`: the species of nodes 
+  
+``` 
+graph myGraph <- generate_complete_graph( 
+			100, 
 			true, 
-			nodes);
+			node_species);
 ``` 
 
     
@@ -2401,24 +2394,24 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_complete_graph(
 
 #### Possible uses: 
   * **`generate_pedestrian_network`** (`list<container<unknown,geometry>>`, `container<unknown,geometry>`, `bool`, `bool`, `float`, `float`, `bool`, `float`, `float`, `float`, `float`) --->  `list<geometry>`
-  * **`generate_pedestrian_network`** (`list<container<unknown,geometry>>`, `container<unknown,geometry>`, `bool`, `bool`, `float`, `float`, `bool`, `float`, `float`, `float`, `float`, `float`) --->  `list<geometry>`
   * **`generate_pedestrian_network`** (`list<container<unknown,geometry>>`, `container<unknown,geometry>`, `container<unknown,geometry>`, `bool`, `bool`, `float`, `float`, `bool`, `float`, `float`, `float`, `float`) --->  `list<geometry>`
+  * **`generate_pedestrian_network`** (`list<container<unknown,geometry>>`, `container<unknown,geometry>`, `bool`, `bool`, `float`, `float`, `bool`, `float`, `float`, `float`, `float`, `float`) --->  `list<geometry>`
   * **`generate_pedestrian_network`** (`list<container<unknown,geometry>>`, `container<unknown,geometry>`, `container<unknown,geometry>`, `bool`, `bool`, `float`, `float`, `bool`, `float`, `float`, `float`, `float`, `float`) --->  `list<geometry>` 
 
 #### Result: 
 The method allows to build a network of corridors to be used by pedestrian while traveling around a space made of obstacles and other users. It makes it possible to avoide collision with other agents (e.g. buildings) including other pedestrians and in the same time managing a path to a destination in a complex environment (e.g. a city). The method  is highly customizable, with many parameters listed as below: <p> <ol>   <li> obstacles : a list containing the lists of geometries or agents that are obstacles for pedestrians (e.g. walls, cars). </li>   <li> bounds : a list of geometries that represent the spatial boundary of the network (i.e. the enclosing space of the network). </li>   <li> open : a boolean expression that will add nodes in the network within open areas. More precisely, new invisible points are added to improve triangulation in areas with very few obstacles.</li>   <li> randomDist : a boolean expression, related to the previous 'open' parameter, that allows to switch between a random (true) spatial distribution or a distribution (false) that build upon a equidistant repartition of points all around the area. </li>  <li> open area : a float in meters representing the minimum distance for an area to be considered as an open area (i.e. euclidian distance between centroid and farest obstacle) </li>  <li> density point : a float representing the density of points per meter within open areas.</li>  <li> clean network : a boolean expression that allows to enhance the network (true) or living as it is generated (false). Enhancement includes filling very small gaps between edges and nodes. </li>  <li> cliping : tolerance for the cliping in triangulation (float; distance) - see skeletonize operator </li>  <li> tolerance : tolerance for the triangulation (float) </li>  <li> min dist obstacle : minimal distance to obstacles to keep a path (float; if 0.0, no filtering) </li>  <li> simplification : simplification distance for the final geometries</li>  <li> square size : size of squares for decomposition (optimization) </li> </ol> </p>
 
 #### Special cases:     
-  * The method allows to build a network of corridors to be used by pedestrian while traveling around a space made of obstacles and other users. It makes it possible to avoide collision with other agents (e.g. buildings) including other pedestrians and in the same time managing a path to a destination in a complex environment (e.g. a city). The method  is highly customizable, with many parameters listed as below: <p> <ol>   <li> obstacles : a list containing the lists of geometries or agents that are obstacles for pedestrians (e.g. walls, cars). </li>   <li> bounds : a list of geometries that represent the spatial boundary of the network (i.e. the enclosing space of the network). </li>   <li> open : a boolean expression that will add nodes in the network within open areas. More precisely, new invisible points are added to improve triangulation in areas with very few obstacles.</li>   <li> randomDist : a boolean expression, related to the previous 'open' parameter, that allows to switch between a random (true) spatial distribution or a distribution (false) that build upon a equidistant repartition of points all around the area. </li>  <li> open area : a float in meters representing the minimum distance for an area to be considered as an open area (i.e. euclidian distance between centroid and farest obstacle) </li>  <li> density point : a float representing the density of points per meter within open areas.</li>  <li> clean network : a boolean expression that allows to enhance the network (true) or living as it is generated (false). Enhancement includes filling very small gaps between edges and nodes. </li>  <li> cliping : tolerance for the cliping in triangulation (float; distance) - see skeletonize operator </li>  <li> tolerance : tolerance for the triangulation (float) </li>  <li> min dist obstacle : minimal distance to obstacles to keep a path (float; if 0.0, no filtering) </li>  <li> simplification : simplification distance for the final geometries</li> </ol> </p>    
+  * The method allows to build a network of corridors to be used by pedestrian while traveling around a space made of obstacles and other users. It makes it possible to avoide collision with other agents (e.g. buildings) including other pedestrians and in the same time managing a path to a destination in a complex environment (e.g. a city). The method  is highly customizable, with many parameters listed as below: <p> <ol>   <li> obstacles : a list containing the lists of geometries or agents that are obstacles for pedestrians (e.g. walls, cars). </li>   <li> bounds : a list of geometries that represent the spatial boundary of the network (i.e. the enclosing space of the network). </li>   <li> regular network : allows to combine the generated network with a simplified car user oriented network. More specifically, the network generated will combine enhance pedestrian oriented generated network with the given network: The property of the latter does not allows pedestrian to avoid collision (1D) when using its edges (while moving in 2D space and avoiding collision in the former).</li>  <li> open : a boolean expression that will add nodes in the network within open areas. More precisely, new invisible points are added to improve triangulation in areas with very few obstacles.</li>   <li> randomDist : a boolean expression, related to the previous 'open' parameter, that allows to switch between a random (true) spatial distribution or a distribution (false) that build upon a equidistant repartition of points all around the area. </li>  <li> open area : a float in meters representing the minimum distance for an area to be considered as an open area (i.e. euclidian distance between centroid and farest obstacle) </li>  <li> density point : a float representing the density of points per meter within open areas.</li>  <li> clean network : a boolean expression that allows to enhance the network (true) or living as it is generated (false). Enhancement includes filling very small gaps between edges and nodes. </li>  <li> cliping : tolerance for the cliping in triangulation (float; distance) - see skeletonize operator </li>  <li> tolerance : tolerance for the triangulation (float) </li>  <li> min dist obstacle : minimal distance to obstacles to keep a path (float; if 0.0, no filtering) </li>  <li> simplification : simplification distance for the final geometries</li> </ol> </p>    
   * The method allows to build a network of corridors to be used by pedestrian while traveling around a space made of obstacles and other users. It makes it possible to avoide collision with other agents (e.g. buildings) including other pedestrians and in the same time managing a path to a destination in a complex environment (e.g. a city). The method  is highly customizable, with many parameters listed as below: <p> <ol>   <li> obstacles : a list containing the lists of geometries or agents that are obstacles for pedestrians (e.g. walls, cars). </li>   <li> bounds : a list of geometries that represent the spatial boundary of the network (i.e. the enclosing space of the network). </li>   <li> regular network : allows to combine the generated network with a simplified car user oriented network. More specifically, the network generated will combine enhance pedestrian oriented generated network with the given network: The property of the latter does not allows pedestrian to avoid collision (1D) when using its edges (while moving in 2D space and avoiding collision in the former).</li>  <li> open : a boolean expression that will add nodes in the network within open areas. More precisely, new invisible points are added to improve triangulation in areas with very few obstacles.</li>   <li> randomDist : a boolean expression, related to the previous 'open' parameter, that allows to switch between a random (true) spatial distribution or a distribution (false) that build upon a equidistant repartition of points all around the area. </li>  <li> open area : a float in meters representing the minimum distance for an area to be considered as an open area (i.e. euclidian distance between centroid and farest obstacle) </li>  <li> density point : a float representing the density of points per meter within open areas.</li>  <li> clean network : a boolean expression that allows to enhance the network (true) or living as it is generated (false). Enhancement includes filling very small gaps between edges and nodes. </li>  <li> cliping : tolerance for the cliping in triangulation (float; distance) - see skeletonize operator </li>  <li> tolerance : tolerance for the triangulation (float) </li>  <li> min dist obstacle : minimal distance to obstacles to keep a path (float; if 0.0, no filtering) </li> </ol> </p>    
-  * The method allows to build a network of corridors to be used by pedestrian while traveling around a space made of obstacles and other users. It makes it possible to avoide collision with other agents (e.g. buildings) including other pedestrians and in the same time managing a path to a destination in a complex environment (e.g. a city). The method  is highly customizable, with many parameters listed as below: <p> <ol>   <li> obstacles : a list containing the lists of geometries or agents that are obstacles for pedestrians (e.g. walls, cars). </li>   <li> bounds : a list of geometries that represent the spatial boundary of the network (i.e. the enclosing space of the network). </li>   <li> regular network : allows to combine the generated network with a simplified car user oriented network. More specifically, the network generated will combine enhance pedestrian oriented generated network with the given network: The property of the latter does not allows pedestrian to avoid collision (1D) when using its edges (while moving in 2D space and avoiding collision in the former).</li>  <li> open : a boolean expression that will add nodes in the network within open areas. More precisely, new invisible points are added to improve triangulation in areas with very few obstacles.</li>   <li> randomDist : a boolean expression, related to the previous 'open' parameter, that allows to switch between a random (true) spatial distribution or a distribution (false) that build upon a equidistant repartition of points all around the area. </li>  <li> open area : a float in meters representing the minimum distance for an area to be considered as an open area (i.e. euclidian distance between centroid and farest obstacle) </li>  <li> density point : a float representing the density of points per meter within open areas.</li>  <li> clean network : a boolean expression that allows to enhance the network (true) or living as it is generated (false). Enhancement includes filling very small gaps between edges and nodes. </li>  <li> cliping : tolerance for the cliping in triangulation (float; distance) - see skeletonize operator </li>  <li> tolerance : tolerance for the triangulation (float) </li>  <li> min dist obstacle : minimal distance to obstacles to keep a path (float; if 0.0, no filtering) </li>  <li> simplification : simplification distance for the final geometries</li> </ol> </p>
+  * The method allows to build a network of corridors to be used by pedestrian while traveling around a space made of obstacles and other users. It makes it possible to avoide collision with other agents (e.g. buildings) including other pedestrians and in the same time managing a path to a destination in a complex environment (e.g. a city). The method  is highly customizable, with many parameters listed as below: <p> <ol>   <li> obstacles : a list containing the lists of geometries or agents that are obstacles for pedestrians (e.g. walls, cars). </li>   <li> bounds : a list of geometries that represent the spatial boundary of the network (i.e. the enclosing space of the network). </li>   <li> open : a boolean expression that will add nodes in the network within open areas. More precisely, new invisible points are added to improve triangulation in areas with very few obstacles.</li>   <li> randomDist : a boolean expression, related to the previous 'open' parameter, that allows to switch between a random (true) spatial distribution or a distribution (false) that build upon a equidistant repartition of points all around the area. </li>  <li> open area : a float in meters representing the minimum distance for an area to be considered as an open area (i.e. euclidian distance between centroid and farest obstacle) </li>  <li> density point : a float representing the density of points per meter within open areas.</li>  <li> clean network : a boolean expression that allows to enhance the network (true) or living as it is generated (false). Enhancement includes filling very small gaps between edges and nodes. </li>  <li> cliping : tolerance for the cliping in triangulation (float; distance) - see skeletonize operator </li>  <li> tolerance : tolerance for the triangulation (float) </li>  <li> min dist obstacle : minimal distance to obstacles to keep a path (float; if 0.0, no filtering) </li>  <li> simplification : simplification distance for the final geometries</li> </ol> </p>
 
 #### Examples: 
 ``` 
-list<geometry> var0 <- generate_pedestrian_network([wall], [world],true,false,3.0,0.1, true,0.1,0.0,0.0,0.0,50.0); // var0 equals a list of polylines corresponding to the pedestrian paths 
-list<geometry> var1 <- generate_pedestrian_network([wall], [world],true,false,3.0,0.1, true,0.1,0.0,0.0,0.0,0.0); // var1 equals a list of polylines corresponding to the pedestrian paths 
-list<geometry> var2 <- generate_pedestrian_network([wall], [world], [road], true,false,3.0,0.1, true,0.1,0.0,0.0,0.0); // var2 equals a list of polylines corresponding to the pedestrian paths 
-list<geometry> var3 <- generate_pedestrian_network([wall], [world], [road], true,false,3.0,0.1, true,0.1,0.0,0.0,0.0,50.0); // var3 equals a list of polylines corresponding to the pedestrian paths
+list<geometry> var0 <- generate_pedestrian_network([wall], [world], [road], true,false,3.0,0.1, true,0.1,0.0,0.0,0.0,50.0); // var0 equals a list of polylines corresponding to the pedestrian paths 
+list<geometry> var1 <- generate_pedestrian_network([wall], [world], [road], true,false,3.0,0.1, true,0.1,0.0,0.0,0.0); // var1 equals a list of polylines corresponding to the pedestrian paths 
+list<geometry> var2 <- generate_pedestrian_network([wall], [world],true,false,3.0,0.1, true,0.1,0.0,0.0,0.0,0.0); // var2 equals a list of polylines corresponding to the pedestrian paths 
+list<geometry> var3 <- generate_pedestrian_network([wall], [world],true,false,3.0,0.1, true,0.1,0.0,0.0,0.0,50.0); // var3 equals a list of polylines corresponding to the pedestrian paths
 ```
   
     	
@@ -2439,18 +2432,6 @@ list<geometry> var3 <- generate_pedestrian_network([wall], [world], [road], true
 returns a random graph.
 
 #### Special cases:     
-  * `nbNodes`: number of nodes to be created; `nbEdges`: number of edges to be created; `directed`: is the graph has to be directed or not;`node_species`: the species of nodes; `edges_species`: the species of edges  
-  
-``` 
-graph<node_species,edge_species> myGraph <- generate_random_graph( 
-50, 
-100, 
-true, 
-node_species, 
-edge_species);
-``` 
-
-    
   * `nbNodes`: number of nodes to create;`nbEdges`: number of edges to create;`directed`: is the graph directed or not;`node_species`: the species of nodes 
   
 ``` 
@@ -2469,6 +2450,18 @@ graph myGraph <- generate_random_graph(
 50, 
 100, 
 true);
+``` 
+
+    
+  * `nbNodes`: number of nodes to be created; `nbEdges`: number of edges to be created; `directed`: is the graph has to be directed or not;`node_species`: the species of nodes; `edges_species`: the species of edges  
+  
+``` 
+graph<node_species,edge_species> myGraph <- generate_random_graph( 
+50, 
+100, 
+true, 
+node_species, 
+edge_species);
 ``` 
 
     
@@ -2499,8 +2492,8 @@ This operator allows to generate a pseudo-terrain using a simplex noise generato
 ### `generate_watts_strogatz`
 
 #### Possible uses: 
-  * **`generate_watts_strogatz`** (`int`, `float`, `int`, `bool`) --->  `graph`
   * **`generate_watts_strogatz`** (`container`, `float`, `int`, `bool`) --->  `graph`
+  * **`generate_watts_strogatz`** (`int`, `float`, `int`, `bool`) --->  `graph`
   * **`generate_watts_strogatz`** (`int`, `float`, `int`, `bool`, `species`) --->  `graph`
   * **`generate_watts_strogatz`** (`int`, `float`, `int`, `bool`, `species`, `species`) --->  `graph` 
 
@@ -2511,6 +2504,17 @@ returns a random small-world network (following Watts-Strogatz model).
 The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:The Watts-Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering.A small-world network is a type of graph in which most nodes are not neighbors of one another, but most nodes can be reached from every other by a small number of hops or steps. [From Wikipedia article]The map operand should includes following elements:
 
 #### Special cases:     
+  * "nodes": the list of nodes to connect; "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "directed": is the graph directed or not 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			people, 
+			0.3, 
+			5, 
+		true);
+``` 
+
+    
   * "nbNodes": the graph will contain (size + 1) nodes (size must be greater than k); "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "directed": is the graph directed or not; "node_species": the species of vertices 
   
 ``` 
@@ -2520,28 +2524,6 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz(
 			5, 
 		true, 
 			myVertexSpecies);
-``` 
-
-    
-  * "nbNodes": the graph will contain (size + 1) nodes (size must be greater than k); "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "directed": is the graph directed or not 
-  
-``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
-			100, 
-			0.3, 
-			5, 
-		true);
-``` 
-
-    
-  * "nodes": the list of nodes to connect; "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "directed": is the graph directed or not 
-  
-``` 
-graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
-			people, 
-			0.3, 
-			5, 
-		true);
 ``` 
 
     
@@ -2555,6 +2537,17 @@ graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz(
 		true, 
 			myVertexSpecies, 
 			myEdgeSpecies);
+``` 
+
+    
+  * "nbNodes": the graph will contain (size + 1) nodes (size must be greater than k); "p": probability to "rewire" an edge (so it must be between 0 and 1, the parameter is often called beta in the literature); "k": the base degree of each node (k must be greater than 2 and even); "directed": is the graph directed or not 
+  
+``` 
+graph<myVertexSpecy,myEdgeSpecy> myGraph <- generate_watts_strogatz( 
+			100, 
+			0.3, 
+			5, 
+		true);
 ``` 
 
     
@@ -2707,26 +2700,26 @@ geometry var0 <- geometry_collection([{0,0}, {0,10}, {10,10}, {10,0}]); // var0 
 ### `get`
 
 #### Possible uses: 
-  * `agent` **`get`** `string` --->  `unknown`
-  * **`get`** (`agent` , `string`) --->  `unknown`
   * `geometry` **`get`** `string` --->  `unknown`
-  * **`get`** (`geometry` , `string`) --->  `unknown` 
+  * **`get`** (`geometry` , `string`) --->  `unknown`
+  * `agent` **`get`** `string` --->  `unknown`
+  * **`get`** (`agent` , `string`) --->  `unknown` 
 
 #### Result: 
 Reads an attribute of the specified agent (or geometry) (left operand). The attribute name is specified by the right operand.
 
 #### Special cases:     
-  * Reading the attribute of another agent 
-  
-``` 
-string agent_name <- an_agent get('name');     // reads then 'name' attribute of an_agent then assigns the returned value to the agent_name variable
-``` 
-
-    
   * Reading the attribute of a geometry 
   
 ``` 
 string geom_area <- a_geometry get('area');     // reads then 'area' attribute of 'a_geometry' variable then assigns the returned value to the geom_area variable
+``` 
+
+    
+  * Reading the attribute of another agent 
+  
+``` 
+string agent_name <- an_agent get('name');     // reads then 'name' attribute of an_agent then assigns the returned value to the agent_name variable
 ``` 
 
 
@@ -3766,17 +3759,17 @@ file f <- gml_file("file.gml", "EPSG:32648",true);
 ### `gradient`
 
 #### Possible uses: 
-  * **`gradient`** (`map<rgb,float>`) --->  `map<rgb,float>`
   * **`gradient`** (`list<rgb>`) --->  `map<rgb,float>`
+  * **`gradient`** (`map<rgb,float>`) --->  `map<rgb,float>`
   * `rgb` **`gradient`** `rgb` --->  `map<rgb,float>`
   * **`gradient`** (`rgb` , `rgb`) --->  `map<rgb,float>`
   * **`gradient`** (`rgb`, `rgb`, `float`) --->  `map<rgb,float>` 
 
 #### Result: 
-returns the definition of a linear gradient between n colors provided with their positions on a scale between 0 and 1. A similar color map is returned, in the same color order, with all the positions normalized (so that they are shifted and scaled to fit between 0 and 1). Throws an error if the number of colors is less than 2 or if the positions are not strictly ordered
 returns the definition of a linear gradient between two colors, with a ratio (between 0 and 1, otherwise clamped) represented internally as a color map [start::0.0,(start*r+stop*(1-r))::r, stop::1.0]
 returns the definition of a linear gradient between n colors, represented internally as a color map [c1::0,c2::1/n-1, ... cn::n-1/n-1]
 returns the definition of a linear gradient between two colors, represented internally as a color map [start::0.0,stop::1.0]
+returns the definition of a linear gradient between n colors provided with their positions on a scale between 0 and 1. A similar color map is returned, in the same color order, with all the positions normalized (so that they are shifted and scaled to fit between 0 and 1). Throws an error if the number of colors is less than 2 or if the positions are not strictly ordered
     	
 ----
 
@@ -4460,8 +4453,8 @@ the center of the hexagon is by default the location of the current agent in whi
 #### Examples: 
 ``` 
 geometry var0 <- hexagon(10); // var0 equals a geometry as a hexagon of width of 10 and height of 10. 
-geometry var1 <- hexagon({10,5}); // var1 equals a geometry as a hexagon of width of 10 and height of 5. 
-geometry var2 <- hexagon(10,5); // var2 equals a geometry as a hexagon of width of 10 and height of 5.
+geometry var1 <- hexagon(10,5); // var1 equals a geometry as a hexagon of width of 10 and height of 5. 
+geometry var2 <- hexagon({10,5}); // var2 equals a geometry as a hexagon of width of 10 and height of 5.
 ```
       
 
@@ -4533,8 +4526,8 @@ Returns an image flipped horizontally by reflecting the original image around th
 
 #### Possible uses: 
   * **`hsb`** (`float`, `float`, `float`) --->  `rgb`
-  * **`hsb`** (`float`, `float`, `float`, `float`) --->  `rgb`
-  * **`hsb`** (`float`, `float`, `float`, `int`) --->  `rgb` 
+  * **`hsb`** (`float`, `float`, `float`, `int`) --->  `rgb`
+  * **`hsb`** (`float`, `float`, `float`, `float`) --->  `rgb` 
 
 #### Result: 
 Converts hsb (h=hue, s=saturation, b=brightness) value to Gama color  
@@ -4544,8 +4537,8 @@ h,s and b components should be floating-point values between 0.0 and 1.0 and whe
 
 #### Examples: 
 ``` 
-rgb var0 <- hsb (0.5,1.0,1.0,0.0); // var0 equals rgb("cyan",0) 
-rgb var1 <- hsb (0.0,1.0,1.0); // var1 equals rgb("red")
+rgb var0 <- hsb (0.0,1.0,1.0); // var0 equals rgb("red") 
+rgb var1 <- hsb (0.5,1.0,1.0,0.0); // var1 equals rgb("cyan",0)
 ```
       
 
