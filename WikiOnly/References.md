@@ -87,6 +87,7 @@ As stated in [the home page](Home), if you need to cite GAMA in a paper, we kind
 
 ### 2023 
 
+* [Taillandier, F., Moatty, A., Brueder, P., Beullac, B., Di Maiolo, P., & Curt, C. (2023). Réfléchir à la gestion du risque inondation par un jeu de rôle informatisé basé sur la simulation multi-agent. Academic Journal of Civil Engineering, 41(3), 156-166.](https://journal.augc.asso.fr/index.php/ajce/article/view/4343/3093)
 * [Truong, Q. C., Nguyen, T. H., Pham, V. T., & Nguyen, T. H. (2023). Land-Use Optimization and Allocation for Saltwater Intrusion Regions: A Case Study in Soc Trang Province, Vietnam.](https://www.preprints.org/manuscript/202311.1914/v1)
 * [Saint-Bois, A., Boix, M., Montastruc, L., & Therond, O. (2023). Simulating Renewable Energy Production Scenarios Under Water and Food Constraints. Chemical Engineering Transactions, 105, 457-462.](https://www.cetjournal.it/cet/23/105/077.pdf)
 * [Fotsing, E., Kakeu, S. V. T., Kameni, E. D., & Nkenlifack, M. J. A. (2023). An Actor-Oriented and Architecture-Driven Approach for Spatially Explicit Agent-Based Modeling. Complex Systems Informatics & Modeling Quarterly, (36).](https://web.s.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=22559922&AN=173381058&h=u3l4TnoIo4SRRVQtLC1ph7q%2fRITgM8bSyVsuQRvztXuXhizDvG9H8RmzSkKugEkOFEnRU%2f68roRTSE0HVY47jQ%3d%3d&crl=c&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d22559922%26AN%3d173381058)
