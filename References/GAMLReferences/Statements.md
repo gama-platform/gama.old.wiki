@@ -841,14 +841,14 @@ Allows to define a category of parameters that will serve to group parameters in
 * `x_log_scale` (boolean): use Log Scale for X axis
 * `x_range` (any type in [float, int, point, list]): range of the x-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis).
 * `x_serie` (any type in [list, float, int]): for series charts, change the default common x serie (simulation cycle) for an other value (list or numerical).
-* `x_serie_labels` (any type in [list, float, int, a label]): change the default common x series labels (replace x value or categories) for an other value (string or numerical).
+* `x_serie_labels` (any type in [list, float, int, string]): change the default common x series labels (replace x value or categories) for an other value (string or numerical).
 * `x_tick_line_visible` (boolean): X tick line visible
 * `x_tick_unit` (float): the tick unit for the y-axis (distance between horizontal lines and values on the left of the axis).
 * `x_tick_values_visible` (boolean): X tick values visible
 * `y_label` (string): the title for the Y axis
 * `y_log_scale` (boolean): use Log Scale for Y axis
 * `y_range` (any type in [float, int, point, list]): range of the y-axis. Can be a number (which will set the axis total range) or a point (which will set the min and max of the axis).
-* `y_serie_labels` (any type in [list, float, int, a label]): for heatmaps/3d charts, change the default y serie for an other value (string or numerical in a list or cumulative).
+* `y_serie_labels` (any type in [list, float, int, string]): for heatmaps/3d charts, change the default y serie for an other value (string or numerical in a list or cumulative).
 * `y_tick_line_visible` (boolean): Y tick line visible
 * `y_tick_unit` (float): the tick unit for the x-axis (distance between vertical lines and values bellow the axis).
 * `y_tick_values_visible` (boolean): Y tick values visible
@@ -1838,7 +1838,7 @@ state s_init initial: true {
 #### Facets 
   
 * **`name`** (a label), (omissible) : identifier of the experiment  
-* **`title`** (a label):   
+* **`title`** (string):   
 * **`type`** (a label): The type of the experiment: `gui`, `batch`, `test`, etc.
 * `autorun` (boolean): Whether this experiment should be run automatically when launched (false by default)
 * `benchmark` (boolean): If true, make GAMA record the number of invocations and running time of the statements and operators of the simulations launched in this experiment. The results are automatically saved in a csv file in a folder called 'benchmarks' when the experiment is closed
@@ -1856,7 +1856,7 @@ state s_init initial: true {
  	
 #### Definition
 
-Declaration of a particular type of agent that can manage simulations. If the experiment directly imports a model using the 'model:' facet, this facet *must* be the first one after the name of the experiment
+Declaration of a particular type of agent that can manage simulations. If the experiment directly imports a model using the 'model:' facet, this facet *must* be the first one after the name of the experiment. Any experiment attached to a model is a species (introduced by the keyword 'experiment' which directly or indirectly inherits from an abstract species called 'experiment' itself. This abstract species (sub-species of 'agent') defines several attributes and actions that can then be used in any experiment. Experiments also define several attributes, which, in addition to the attributes inherited from agent, form the minimal set of knowledge any experiment will have access to.
 
 #### Usages
 
@@ -2442,15 +2442,15 @@ layout horizontal([vertical([0::5000,1::5000])::5000,vertical([2::5000,3::5000])
 ### let 
 #### Facets 
   
-* **`name`** (a new identifier), (omissible) : The name of the variable declared
+* **`name`** (a new identifier), (omissible) : The name of the temporary variable
 * `index` (a datatype identifier): The type of the index if this declaration concerns a container
 * `of` (a datatype identifier): The type of the contents if this declaration concerns a container
-* `type` (a datatype identifier): The type of the variable
-* `value` (any type): The value assigned to this variable 
+* `type` (a datatype identifier): The type of the temporary variable
+* `value` (any type): The value assigned to the temporary variable 
  	
 #### Definition
 
-Allows to declare a temporary variable of the specified type and to initialize it with a value
+Declaration and initialization of a temporary variable.
 
 #### Usages
 
@@ -2955,7 +2955,7 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 * **`var`** (an identifier): the name of the variable (that should be declared in global)
 * `name` (a label), (omissible) : The message displayed in the interface
 * `among` (list): the list of possible values that this parameter can take
-* `category` (a label): a category label, used to group parameters in the interface
+* `category` (string): a category label, used to group parameters in the interface
 * `colors` (list): The colors of the control in the UI. An empty list has no effects. Only used for sliders and switches so far. For sliders, 3 colors will allow to specify the color of the left section, the thumb and the right section (in this order); 2 colors will define the left and right sections only (thumb will be dark green); 1 color will define the left section and the thumb. For switches, 2 colors will define the background for respectively the left 'true' and right 'false' sections. 1 color will define both backgrounds
 * `disables` (list): a list of global variables whose parameter editors will be disabled when this parameter value is set to true or to a value that casts to true (they are otherwise enabled)
 * `enables` (list): a list of global variables whose parameter editors will be enabled when this parameter value is set to true or to a value that casts to true (they are otherwise disabled)
@@ -2970,7 +2970,7 @@ overlay "Cycle: " + (cycle) center: "Duration: " + total_duration + "ms" right: 
 * `slider` (boolean): Whether or not to display a slider for entering an int or float value. Default is true when max and min values are defined, false otherwise. If no max or min value is defined, setting this facet to true will have no effect
 * `step` (float): the increment step (mainly used in batch mode to express the variation step between simulation)
 * `type` (a datatype identifier): the variable type
-* `unit` (a label): the variable unit
+* `unit` (string): the variable unit
 * `updates` (list): a list of global variables whose parameter editors will be updated when this parameter value is changed (their min, max, step and among values will be updated accordingly if they depend on this parameter. Note that it might lead to some inconsistencies, for instance a parameter value which becomes out of range, or which does not belong anymore to a list of possible values. In these cases, the value of the affected parameter will not change) 
  	
 #### Definition
@@ -4562,7 +4562,7 @@ unconscious_contagion emotion:fearConfirmed charisma: 0.5 receptivity: 0.5;
   
 * **`name`** (a label), (omissible) : the identifier of the user_command
 * `action` (action): the identifier of the action to be executed. This action should be accessible in the context in which the user_command is defined (an experiment, the global section or a species). A special case is allowed to maintain the compatibility with older versions of GAMA, when the user_command is declared in an experiment and the action is declared in 'global'. In that case, all the simulations managed by the experiment will run the action in response to the user executing the command
-* `category` (a label): a category label, used to group parameters in the interface
+* `category` (string): a category label, used to group parameters in the interface
 * `color` (rgb): The color of the button to display
 * `continue` (boolean): Whether or not the button, when clicked, should dismiss the user panel it is defined in. Has no effect in other contexts (menu, parameters, inspectors)
 * `when` (boolean): the condition that should be fulfilled (in addition to the user clicking it) in order to execute this action
@@ -4738,14 +4738,14 @@ using topology(grid_ant) {
 * **`name`** (a new identifier), (omissible) : The name of the attribute
 * `<-` (any type): The initial value of the attribute. Same as init:
 * `->` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to 'function:'. This facet is incompatible with both 'init:' and 'update:' and 'on_change:' (or the equivalent final block)
-* `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `category` (string): Soon to be deprecated. Declare the parameter in an experiment instead
 * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
 * `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to '->'. This facet is incompatible with both 'init:', 'update:' and 'on_change:' (or the equivalent final block)
 * `index` (a datatype identifier): The type of the key used to retrieve the contents of this attribute
 * `init` (any type): The initial value of the attribute. Same as <-
 * `of` (a datatype identifier): The type of the contents of this container attribute
 * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
-* `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `parameter` (any type in [string, boolean]): Soon to be deprecated. Declare the parameter in an experiment instead
 * `type` (a datatype identifier): The type of the attribute
 * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
  	
@@ -4774,14 +4774,14 @@ Declaration of an attribute of a species or an experiment
 * `<-` (any type in [int, float, point, date]): The initial value of the attribute. Same as 'init:'
 * `->` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to 'function:'. This facet is incompatible with both 'init:' and 'update:' and 'on_change:' (or the equivalent final block)
 * `among` (list): A list of constant values among which the attribute can take its value
-* `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `category` (string): Soon to be deprecated. Declare the parameter in an experiment instead
 * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
 * `function` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to '->'. This facet is incompatible with both 'init:' and 'update:'
 * `init` (any type in [int, float, point, date]): The initial value of the attribute. Same as '<-'
 * `max` (any type in [int, float, point, date]): The maximum value this attribute can take. The value will be automatically clampled if it is higher.
 * `min` (any type in [int, float, point, date]): The minimum value this attribute can take. The value will be automatically clamped if it is lower.
 * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
-* `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `parameter` (any type in [string, boolean]): Soon to be deprecated. Declare the parameter in an experiment instead
 * `step` (any type in [int, float, point, date]): A discrete step (used in conjunction with min and max) that constrains the values this variable can take
 * `type` (a datatype identifier): The type of the attribute, either 'int', 'float', 'point' or 'date'
 * `update` (any type in [int, float, point, date]): An expression that will be evaluated each cycle to compute a new value for the attribute 
@@ -4811,14 +4811,14 @@ Declaration of an attribute of a species or an experiment; this type of attribut
 * `<-` (any type): The initial value of the attribute. Same as init:
 * `->` (any type in [int, float, point, date]): Used to specify an expression that will be evaluated each time the attribute is accessed. Equivalent to 'function:'. This facet is incompatible with both 'init:' and 'update:' and 'on_change:' (or the equivalent final block)
 * `among` (list): A list of constant values among which the attribute can take its value
-* `category` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `category` (string): Soon to be deprecated. Declare the parameter in an experiment instead
 * `const` (boolean): Indicates whether this attribute can be subsequently modified or not
 * `function` (any type): Used to specify an expression that will be evaluated each time the attribute is accessed. This facet is incompatible with both 'init:', 'update:' and 'on_change:' (or the equivalent final block)
 * `index` (a datatype identifier): The type of the index used to retrieve elements if the type of the attribute is a container type
 * `init` (any type): The initial value of the attribute. Same as <-
 * `of` (a datatype identifier): The type of the elements contained in the type of this attribute if it is a container type
 * `on_change` (any type): Provides a block of statements that will be executed whenever the value of the attribute changes
-* `parameter` (a label): Soon to be deprecated. Declare the parameter in an experiment instead
+* `parameter` (any type in [string, boolean]): Soon to be deprecated. Declare the parameter in an experiment instead
 * `type` (a datatype identifier): The type of this attribute. Can be combined with facets 'of' and 'index' to describe container types
 * `update` (any type): An expression that will be evaluated each cycle to compute a new value for the attribute 
  	
