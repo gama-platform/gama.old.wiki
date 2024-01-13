@@ -7,7 +7,7 @@
 ----
 
 ## Table of Contents
-[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [category](#category), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [do](#do), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exit](#exit), [experiment](#experiment), [exploration](#exploration), [focus](#focus), [focus_on](#focus_on), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image_layer](#image_layer), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [restore](#restore), [return](#return), [rotation](#rotation), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [species_layer](#species_layer), [start_simulation](#start_simulation), [state](#state), [status](#status), [stochanalyse](#stochanalyse), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
+[=](#=), [abort](#reflex), [action](#action), [add](#add), [agents](#agents), [annealing](#annealing), [ask](#ask), [aspect](#aspect), [assert](#assert), [benchmark](#benchmark), [betad](#betad), [break](#break), [browse](#inspect), [camera](#camera), [capture](#capture), [catch](#catch), [category](#category), [chart](#chart), [conscious_contagion](#conscious_contagion), [continue](#continue), [coping](#coping), [create](#create), [data](#data), [datalist](#datalist), [default](#default), [diffuse](#diffuse), [diffusion](#diffuse), [display](#display), [display_grid](#display_grid), [do](#do), [do_rule](#do_rule), [draw](#draw), [else](#else), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [enter](#enter), [equation](#equation), [error](#error), [event](#event), [exit](#exit), [experiment](#experiment), [exploration](#exploration), [focus](#focus), [focus_on](#focus_on), [genetic](#genetic), [global](#species), [graphics](#graphics), [grid](#species), [highlight](#highlight), [hill_climbing](#hill_climbing), [if](#if), [image_layer](#image_layer), [init](#reflex), [inspect](#inspect), [invoke](#do), [law](#law), [layout](#layout), [let](#let), [light](#light), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [mesh](#mesh), [migrate](#migrate), [monitor](#monitor), [morris](#morris), [norm](#norm), [output](#output), [output_file](#output_file), [overlay](#overlay), [parameter](#parameter), [perceive](#perceive), [permanent](#permanent), [plan](#plan), [pso](#pso), [put](#put), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [release](#release), [remove](#remove), [restore](#restore), [return](#return), [rotation](#rotation), [rule](#rule), [run](#run), [sanction](#sanction), [save](#save), [set](#set), [setup](#setup), [sobol](#sobol), [socialize](#socialize), [solve](#solve), [species](#species), [species_layer](#species_layer), [start_simulation](#start_simulation), [state](#state), [status](#status), [stochanalyse](#stochanalyse), [switch](#switch), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [trace](#trace), [transition](#transition), [try](#try), [unconscious_contagion](#unconscious_contagion), [user_command](#user_command), [user_init](#user_init), [user_input](#user_input), [user_panel](#user_panel), [using](#using), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), [warn](#warn), [write](#write), 
 
 
 ## Statements by kinds
@@ -15,7 +15,7 @@
 * **Batch method**
   * [annealing](#annealing), [betad](#betad), [exploration](#exploration), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [pso](#pso), [reactive_tabu](#reactive_tabu), [sobol](#sobol), [stochanalyse](#stochanalyse), [tabu](#tabu), 
 * **Behavior**
-  * [abort](#reflex), [aspect](#aspect), [coping](#coping), [init](#reflex), [norm](#norm), [plan](#plan), [reflex](#reflex), [rule](#rule), [sanction](#sanction), [state](#state), [task](#task), [test](#test), [user_init](#user_init), [user_panel](#user_panel), 
+  * [abort](#reflex), [aspect](#aspect), [coping](#coping), [do_rule](#do_rule), [init](#reflex), [norm](#norm), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [sanction](#sanction), [state](#state), [task](#task), [test](#test), [user_init](#user_init), [user_panel](#user_panel), 
 * **Experiment**
   * [experiment](#experiment), 
 * **Layer**
@@ -25,7 +25,7 @@
 * **Parameter**
   * [parameter](#parameter), 
 * **Sequence of statements or action**
-  * [action](#action), [ask](#ask), [benchmark](#benchmark), [capture](#capture), [catch](#catch), [create](#create), [default](#default), [else](#else), [enter](#enter), [equation](#equation), [exit](#exit), [if](#if), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [migrate](#migrate), [perceive](#perceive), [release](#release), [run](#run), [setup](#setup), [start_simulation](#start_simulation), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [user_command](#user_command), [using](#using), 
+  * [action](#action), [ask](#ask), [benchmark](#benchmark), [capture](#capture), [catch](#catch), [create](#create), [default](#default), [else](#else), [enter](#enter), [equation](#equation), [exit](#exit), [if](#if), [loop](#loop), [match](#match), [match_between](#match), [match_one](#match), [match_regex](#match), [migrate](#migrate), [release](#release), [run](#run), [setup](#setup), [start_simulation](#start_simulation), [switch](#switch), [trace](#trace), [transition](#transition), [try](#try), [user_command](#user_command), [using](#using), 
 * **Single statement**
   * [=](#=), [add](#add), [assert](#assert), [break](#break), [category](#category), [conscious_contagion](#conscious_contagion), [continue](#continue), [data](#data), [datalist](#datalist), [diffuse](#diffuse), [diffusion](#diffuse), [do](#do), [draw](#draw), [emotional_contagion](#emotional_contagion), [enforcement](#enforcement), [error](#error), [focus](#focus), [focus_on](#focus_on), [highlight](#highlight), [invoke](#do), [law](#law), [let](#let), [put](#put), [remove](#remove), [restore](#restore), [return](#return), [rule](#rule), [save](#save), [set](#set), [socialize](#socialize), [solve](#solve), [status](#status), [text](#text), [unconscious_contagion](#unconscious_contagion), [user_input](#user_input), [warn](#warn), [write](#write), 
 * **Species**
@@ -45,11 +45,11 @@
 * **Environment**
   * [species](#species), 
 * **Experiment**
-  * [action](#action), [annealing](#annealing), [betad](#betad), [category](#category), [exploration](#exploration), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [output](#output), [parameter](#parameter), [permanent](#permanent), [pso](#pso), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [rule](#rule), [setup](#setup), [sobol](#sobol), [state](#state), [stochanalyse](#stochanalyse), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
+  * [action](#action), [annealing](#annealing), [betad](#betad), [category](#category), [do_rule](#do_rule), [exploration](#exploration), [genetic](#genetic), [hill_climbing](#hill_climbing), [morris](#morris), [output](#output), [parameter](#parameter), [permanent](#permanent), [pso](#pso), [reactive_tabu](#reactive_tabu), [reflex](#reflex), [setup](#setup), [sobol](#sobol), [state](#state), [stochanalyse](#stochanalyse), [tabu](#tabu), [task](#task), [test](#test), [text](#text), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
 * **Layer**
   * [add](#add), [ask](#ask), [benchmark](#benchmark), [do](#do), [draw](#draw), [error](#error), [focus_on](#focus_on), [highlight](#highlight), [if](#if), [let](#let), [loop](#loop), [put](#put), [remove](#remove), [set](#set), [status](#status), [switch](#switch), [trace](#trace), [try](#try), [using](#using), [warn](#warn), [write](#write), 
 * **Model**
-  * [action](#action), [aspect](#aspect), [coping](#coping), [equation](#equation), [experiment](#experiment), [law](#law), [norm](#norm), [output](#output), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
+  * [action](#action), [aspect](#aspect), [coping](#coping), [do_rule](#do_rule), [equation](#equation), [experiment](#experiment), [law](#law), [norm](#norm), [output](#output), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
 * **Output**
   * [ask](#ask), [if](#if), 
 * **Sequence of statements or action**
@@ -57,7 +57,7 @@
 * **Single statement**
   * [run](#run), [start_simulation](#start_simulation), 
 * **Species**
-  * [action](#action), [aspect](#aspect), [coping](#coping), [equation](#equation), [law](#law), [norm](#norm), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
+  * [action](#action), [aspect](#aspect), [coping](#coping), [do_rule](#do_rule), [equation](#equation), [law](#law), [norm](#norm), [perceive](#perceive), [plan](#plan), [reflex](#reflex), [rule](#rule), [run](#run), [sanction](#sanction), [setup](#setup), [species](#species), [start_simulation](#start_simulation), [state](#state), [task](#task), [test](#test), [user_command](#user_command), [user_init](#user_init), [user_panel](#user_panel), [Variable_container](#variable_container), [Variable_number](#variable_number), [Variable_regular](#variable_regular), 
 * **action**
   * [assert](#assert), [return](#return), 
 * **aspect**
@@ -81,7 +81,7 @@
 * **probabilistic_tasks**
   * [task](#task), 
 * **rules**
-  * [rule](#rule), 
+  * [do_rule](#do_rule), 
 * **simple_bdi**
   * [coping](#coping), [rule](#rule), 
 * **sorted_tasks**
@@ -1454,6 +1454,31 @@ do name_of_action_or_primitive {
 * The `do` statement is of type: **Single statement**
 * The `do` statement can be embedded into: chart, Behavior, Sequence of statements or action, Layer, 
 * The `do` statement embeds statements: 
+
+----
+
+
+
+
+### do_rule 
+#### Facets 
+  
+* **`name`** (an identifier), (omissible) : the identifier of the rule  
+* **`when`** (boolean): The condition to fulfill in order to execute the statements embedded in the rule. when: true makes the rule always activable
+* `priority` (float): An optional priority for the rule, which is used to sort activable rules and run them in that order 
+ 	
+#### Definition
+
+A simple definition of a rule (set of statements which execution depend on a condition and a priority).
+
+#### Usages
+
+
+#### Embedments
+
+* The `do_rule` statement is of type: **Behavior**
+* The `do_rule` statement can be embedded into: rules, Species, Experiment, Model, 
+* The `do_rule` statement embeds statements: 
 
 ----
 
@@ -3037,7 +3062,7 @@ perceive name_of_perception target: the_agents_you_want_to_perceive in: distance
 
 #### Embedments
 
-* The `perceive` statement is of type: **Sequence of statements or action**
+* The `perceive` statement is of type: **Behavior**
 * The `perceive` statement can be embedded into: Species, Model, 
 * The `perceive` statement embeds statements: 
 
@@ -3557,31 +3582,6 @@ reflex writing {
 * The `rotation` statement is of type: **Layer**
 * The `rotation` statement can be embedded into: display, 
 * The `rotation` statement embeds statements: 
-
-----
-
-
-
-
-### rule 
-#### Facets 
-  
-* **`name`** (an identifier), (omissible) : the identifier of the rule  
-* **`when`** (boolean): The condition to fulfill in order to execute the statements embedded in the rule. when: true makes the rule always activable
-* `priority` (float): An optional priority for the rule, which is used to sort activable rules and run them in that order 
- 	
-#### Definition
-
-A simple definition of a rule (set of statements which execution depend on a condition and a priority).
-
-#### Usages
-
-
-#### Embedments
-
-* The `rule` statement is of type: **Behavior**
-* The `rule` statement can be embedded into: rules, Species, Experiment, Model, 
-* The `rule` statement embeds statements: 
 
 ----
 

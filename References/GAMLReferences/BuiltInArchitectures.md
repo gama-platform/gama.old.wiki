@@ -82,7 +82,7 @@ Represents the default behavioral architecture attached to species of agents if 
 
 
 ## rules
-A control architecture based on the concept of rules 
+A control architecture based on the concept of rules. Allows to declare simple rules with the keyword `do_rule` and to execute them given with respect to their conditions and priority 
 
 ### Variables
 
