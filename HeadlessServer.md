@@ -77,7 +77,7 @@ The available commands are:
 
 This command is used to kill gama-server. 
 It is triggered by sending a json object formatted as follows to the server
-```json
+```yaml
 {
   "type": "exit"
 }
