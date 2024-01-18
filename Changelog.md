@@ -1,9 +1,89 @@
 # Changelog
+
+## Major changes from 1.9.2 to 1.9.3
+This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and improving stability and performances. The most important changes brought by this version are a dramatic improvement in compilation time and memory usage, especially useful for large models, and a rework of gama-server which is now also available in GUI mode and with added features for both GUI and headless use.  
+
+### Detailed changes
+ 
+<details>
+ <summary>This release of GAMA contains new features and fixes, including:</summary>
+* The use of java 17 is now forced for every part of gama (some modules were still requiring older versions)
+* Switch the 3d rendering library from Jzy3d 2.4-rc to JOGL 2.5.0 
+* Improvement of the script gama-headless that previously wouldn't set gama correctly to handle recorded experiment
+* Restore the `schedule` facet that was wrongly removed
+* The headless script now loads the parameters from GAMA.ini if it's available
+* Some icons rendering have been improved
+* A new parameter to the [`darker`](https://gama-platform.org/wiki/next/OperatorsDH#darker) operator has been added to set the percentage of darkness instead of the default 10% darker
+* The "insert template" menu options that were incomplete and not always working have been fixed
+* It is now possible to call variables defined in the experiment in the interactive console
+* The handling of error messages in the interactive console have been improved
+* In the editor information messages and warnings can now be displayed directly above the line instead of having to hover the icon. It can be turned on/off with a parameter in the settings
+* A new warning has been introduced when two displays have the same name in one experiment (can cause a lot of problems)
+* The use of gis files in a comodeling context used to raise exceptions and has been fixed
+* Some operators working with geometries now do a better job at converting their input arguments
+* Some fixes have been brought to the use of variables of type `type` and the `type_of` operator
+* A new built-in variable has been introduce: `#user_location_in_display` it represents the location of the mouse in the coordinates of the display, contrary to `#user_location` that is expressed in the world's coordinate system.
+* It is now possible to get the latest alpha version of GAMA through winget with the name `GamaPlatform.GamaAlpha`
+* GAMA is now based on eclipse 2023-09
+* A small gap has been added between layers in 3d to fight some rendering problems
+* The rendering of opengl displays has been improved and is now faster
+* The library Bullet, used for the physics skills has been updated to version 18.4.0
+* The use of the `ask` statement over the list `simulations` used to produce weird behaviours but has now been fixed
+* We can now use textures in 2D displays
+* The text output of the sobol analysis can now be exported to easy to handle csv
+* It is now possible to use box2D as a physics engine to efficiently emulate 2d worlds' physics
+* Operators `antialiased`, `blurred` and `sharpened` have a new parameter to define how many times they are going to be applied to the image
+* The displays are now automatically updated when toggling the antialiasing option
+* All agents have a new property `index` that represents their index in the the species 
+
+
+
+</details>
+
+
+
+***
+
+### Changes that can impact models
+
+#### 🔴 Errors 🔴: concepts that need to be written differently
+
+<details>
+ <summary>View detailed changes</summary>
+
+* Now that all agents have an `index` property, it can conflict with models that used to have a property called `index` defined in their agent or just some variables called `index` in the code
+
+</details>
+
+
+
+### Preferences
+
+
+
+
+### Bug fixes
+You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A2023-04-13..2023-09-07+is%3Aclosed). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
+
+
+
+### Added models
+The library of models has undergone some changes. Besides making sure all the models compile and run fine under the new version of GAMA, it also brings some new models, which are listed below:
+
+<details>
+ <summary>View all new models list</summary>
+
+</details>
+
+
+---
+---
+
 ## Major changes from 1.9.1 to 1.9.2
 
-**The GAMA development team is pleased to announce the release of GAMA 1.9.2**. This is a maintenance release, aiming at fixing bugs observed in 1.9.1 and clarifying some of its concepts. No new features have been added, except the possibility to define `#mouse_drag` `event`s. 
+**The GAMA development team is pleased to announce the release of GAMA 1.9.2**. This is a maintenance release, aiming at fixing bugs observed in 1.9.1 and clarifying some of its concepts. No new major feature has been added, except the possibility to define `#mouse_drag` events. 
 
-### Detailed changes.
+### Detailed changes
 
 <details>
  <summary>This release of GAMA contains new features and fixes, including:</summary>
