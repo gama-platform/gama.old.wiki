@@ -44,6 +44,11 @@ This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and impro
 * The loading of models in gama-server has been optimized
 * The settings of gama-server (port, enabled/disabled, ping_interval) have been added to the settings window of gama
 * No more error raising when closing a physical simulation
+* Chart displays have been optimized and can now run forever without slowing down or increasing memory consumption
+* When using the `accumulate_value` facet for the data of a chart the x value is now updated instead of always using the first x value
+* The serialization engine XStream has completely been removed and replaced by FST, support for xml has been dropped in favor of json and binary
+* The operator `to_json` that transforms a map into a json formatted string has been introduced to replace `as_json_string` which is now deprecated
+* Gama-server sends a new kind of data: the simulation status when it's updated (loaded, paused etc.)
 * 
 
 
@@ -62,6 +67,7 @@ This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and impro
  <summary>View detailed changes</summary>
 
 * Now that all agents have an `index` property, it can conflict with models that used to have a property called `index` defined in their agent or just some variables called `index` in the code
+* Saving a simulation is now done in binary or json and not in xml as it was the case before. It is thus not possible to save a simulation or agents in an older version of GAMA and open it in 1.9.3 and conversely.
 
 </details>
 
