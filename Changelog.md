@@ -7,6 +7,7 @@ This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and impro
  
 <details>
  <summary>This release of GAMA contains new features and fixes, including:</summary>
+
 * The use of java 17 is now forced for every part of gama (some modules were still requiring older versions)
 * Switch the 3d rendering library from Jzy3d 2.4-rc to JOGL 2.5.0 
 * Improvement of the script gama-headless that previously wouldn't set gama correctly to handle recorded experiment
@@ -32,9 +33,18 @@ This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and impro
 * We can now use textures in 2D displays
 * The text output of the sobol analysis can now be exported to easy to handle csv
 * It is now possible to use box2D as a physics engine to efficiently emulate 2d worlds' physics
-* Operators `antialiased`, `blurred` and `sharpened` have a new parameter to define how many times they are going to be applied to the image
+* Operators `antialiased`, `blurred` and `sharpened` have a new parameter to define how many times they are going to be applied to the image and have been optimized
 * The displays are now automatically updated when toggling the antialiasing option
 * All agents have a new property `index` that represents their index in the the species 
+* Some format issues in the `save` statement have been fixed
+* The display of wireframe circles in 3d has been fixed
+* Arc of circles were rendered with only half of the asked radius and it has been fixed
+* The depth parameter of the `line` operator is now taken into account and creates rectangles
+* Gama server now also runs in GUI mode and can be used to control the interface
+* The loading of models in gama-server has been optimized
+* The settings of gama-server (port, enabled/disabled, ping_interval) have been added to the settings window of gama
+* No more error raising when closing a physical simulation
+* 
 
 
 
