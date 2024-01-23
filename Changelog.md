@@ -28,7 +28,7 @@ This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and impro
 * GAMA is now based on eclipse 2023-09
 * A small gap has been added between layers in 3d to fight some rendering problems
 * The rendering of opengl displays has been improved and is now faster
-* The library Bullet, used for the physics skills has been updated to version 18.4.0
+* The library Bullet, used for the physics skills has been updated to version 18.6.0
 * The use of the `ask` statement over the list `simulations` used to produce weird behaviours but has now been fixed
 * We can now use textures in 2D displays
 * The text output of the sobol analysis can now be exported to easy to handle csv
@@ -48,9 +48,25 @@ This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and impro
 * When using the `accumulate_value` facet for the data of a chart the x value is now updated instead of always using the first x value
 * The serialization engine XStream has completely been removed and replaced by FST, support for xml has been dropped in favor of json and binary
 * The operator `to_json` that transforms a map into a json formatted string has been introduced to replace `as_json_string` which is now deprecated
-* Gama-server sends a new kind of data: the simulation status when it's updated (loaded, paused etc.)
-* 
-
+* Gama-server sends a new kind of data: the simulation status when it's updated (loaded, paused etc.), mostly useful for interacting with GUI currently
+* The compilation of gaml models has been drastically improved and is now sped up and takes way less memory
+* An issue in the `neighbors_at` operator where it would not always pick the right geometry as a source in certain conditions has been fixed
+* The output of the stochastic analysis for the batch has been reworked
+* Some display problems in heatmap have been fixed
+* The operators to test types (`is_shape`, `is_csv` etc.) that were missing are back
+* It is now possible to have conditions in the displays
+* MQTT requests can now also benefit from the `raw` statement like other network protocols
+* Some bug have been fixed gama-server making it more resilient to client disconnection
+* Drawing speed has been improved
+* The position of scaled mesh layer was wrong and has been fixed
+* When deserializing a json containing an integer too big, it is now transformed into a float instead of raising an exception
+* The highlight functionality is back into the inspect panel
+* The use of keystone in displays with mesh was broken and is now fixed
+* The responsiveness of the code editor has been improved
+* The code coloration has been improved for some cases
+* The JGraphT library has been bumped to 1.5.2
+* A new command for gama-server is available: `validate` which can be used to check that a gaml expression is valid, either just syntactically or also semantically
+ 
 
 
 </details>
@@ -68,6 +84,7 @@ This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and impro
 
 * Now that all agents have an `index` property, it can conflict with models that used to have a property called `index` defined in their agent or just some variables called `index` in the code
 * Saving a simulation is now done in binary or json and not in xml as it was the case before. It is thus not possible to save a simulation or agents in an older version of GAMA and open it in 1.9.3 and conversely.
+* graphs cannot be drawn unless they are spatial graphs, an error is now raised if a model tries to do so
 
 </details>
 
@@ -75,19 +92,25 @@ This is a maintenance release, aiming at fixing bugs observed in 1.9.2 and impro
 
 ### Preferences
 
-
-
-
-### Bug fixes
-You can also check the complete list of the closed issues on the [github repository](https://github.com/gama-platform/gama/issues?q=created%3A2023-04-13..2023-09-07+is%3Aclosed). Keep in mind that this list is incomplete as a lot of problems where solved without being linked to any issue on github (via the mailing list or internally for example).
-
+Three new parameters have been introduced;
+* The `enable server` parameter can be used to activate or deactive the gama-server mode in GUI
+* The `server port` parameter will on which port will gama-server listen when running in GUI
+* The `server ping` will set the interval between two pings sent by gama-server to keep alive connections with its client
 
 
 ### Added models
 The library of models has undergone some changes. Besides making sure all the models compile and run fine under the new version of GAMA, it also brings some new models, which are listed below:
 
+
 <details>
  <summary>View all new models list</summary>
+
+
+* The model [Box2D Library.gaml](https://github.com/gama-platform/gama/blob/d821c20e7552f582e26ab0ee1f168302a1a05e18/simtools.gaml.extensions.physics/models/Physics%20Engine/models/Box2D%20Library.gaml) to demonstrate the use of box2d as a physics engine
+* The model [Serialization to Json.gaml](https://github.com/gama-platform/gama/blob/608733139a13c13d4516e5925c86a42471544f8f/ummisco.gama.serialize/models/Serialization/models/Serialization%20to%20Json.gaml) to showcase how to serialize objects into json in gama as well as deserialize json formatted strings into gama objects
+* The model [2 External GAMA controller.gaml](https://github.com/gama-platform/gama/commit/b64fbd5bc39bfa8f05b2a332ce2157f62e0a0ff9) can be used to understand how to use an external program (in this case html) to control gama through gama-server
+* A few classic video games like [Flappy bird.gaml](https://github.com/gama-platform/gama/commit/fc4bc538b0d02e7702bbbf951eb34d93f7d4499c), [pacman](https://github.com/gama-platform/gama/blob/2c2931185beba5f5fbb6365df9965cc2f776ebe2/msi.gama.models/models/Toy%20Models/Games/pacman/models/pacman.gaml) and [tetris](https://github.com/gama-platform/gama/blob/2c2931185beba5f5fbb6365df9965cc2f776ebe2/msi.gama.models/models/Toy%20Models/Games/tetris/tetris.gaml)
+* The model [Conditional aspect selection.gaml](https://github.com/gama-platform/gama/blob/e35225fe130eff4a69ac9b372eecb796ef204e64/msi.gama.models/models/Visualization%20and%20User%20Interaction/Visualization/Conditional%20aspect%20selection.gaml) to showcase how to select different aspects in displays according to some external condition
 
 </details>
 
