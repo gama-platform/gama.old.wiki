@@ -4,9 +4,16 @@
 
 GAMA exists since 2007 and has undergone a number of changes since its first release, materialized by different versions of the platform. Although we do not maintain these versions anymore, some are still used in lectures or specific projects. This page provides a list of these versions and, for each of them, a summary of its features and a link to its documentation in PDF format.
 
+
+## GAMA 1.9.3 (January 2024)
+
+GAMA 1.9.3  is the current recommended version. This version mainly focuses on improving performances and stability, it is also the first version to include the gama-server engine in the normal interface, so it can be completely controlled by an outside client. You can find the list of issues solved for this release in the dedicated [github project](https://github.com/orgs/gama-platform/projects/8) as well as a changelog since 1.9.1 in the beginning of [this page](https://gama-platform.org/wiki/Changelog).
+
+![images/splash_1_9_3.png](resources/images/splashscreens/splash_1_9_3.png)
+
 ## GAMA 1.9.2 (September 2023)
 
-GAMA 1.9.2  is the current recommended version. This release focuses on bug fixes and internal software improvement. You can find the list of issues solved for this release in the dedicated [github project](https://github.com/orgs/gama-platform/projects/5) as well as a changelog since 1.9.1 in the beginning of [this page](https://gama-platform.org/wiki/Changelog).
+This release focuses on bug fixes and internal software improvement. You can find the list of issues solved for this release in the dedicated [github project](https://github.com/orgs/gama-platform/projects/5) as well as a changelog since 1.9.1 in [this page](https://gama-platform.org/wiki/Changelog).
 
 ![images/splash_1_9_2.png](resources/images/splashscreens/splash_1_9_2.png)
 
