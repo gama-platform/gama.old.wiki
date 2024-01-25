@@ -268,6 +268,7 @@ It is triggered by sending a json object formatted as follows to the server:
   "exp_id": "<experiment_id>", // only required in headless
   "socket_id": "<socket_id>", // only required in headless
   "action": "<expression to evaluate>",
+  "args": "<the arguments of the action>",
   "agent": "<the agent to apply the action to>",
   "escaped": "<the expression is escaped or not>", //optional
 }
