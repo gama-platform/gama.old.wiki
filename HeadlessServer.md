@@ -258,6 +258,26 @@ For example if you want to know the number of agents of species `people` current
 If the command is executed successfully by gama-server the `content` field of the response json will directly contain the result of the evaluated expression as a string.
 
 
+### The `ask` command
+
+This command is used to execute an action defined in an agent inside of an experiment.  
+It is triggered by sending a json object formatted as follows to the server:
+```yaml
+{
+  "type": "ask",
+  "exp_id": "<experiment_id>", // only required in headless
+  "socket_id": "<socket_id>", // only required in headless
+  "action": "<expression to evaluate>",
+  "agent": "<the agent to apply the action to>",
+  "escaped": "<the expression is escaped or not>", //optional
+}
+```
+
+
+#### Answer from gama-server
+If the action has been executed without any problem, gama-server will return a `CommandExecutedSuccessfully` message, else if errors occur it will be a `UnableToExecuteRequest` type of message.
+
+
 ### The `validate` command
 
 This command is used to ask the server to validate (compile and check for errors) a set of `gaml` expressions.  
@@ -271,8 +291,11 @@ It is triggered by sending a json object formatted as follows to the server
 }
 ```
 
+The `syntax` parameter is a boolean and can be used to ask for a syntactical check only (`true`) or syntactical + semantic check (`false`) if not provided it will be considered `false`. 
+
 #### Answer from gama-server
 If no error has been found, the server will return a `CommandExecutedSuccessfully` message, else it will be a `UnableToExecuteRequest` where the content will be the list of errors.
+
 
 ### The `download` command
 
