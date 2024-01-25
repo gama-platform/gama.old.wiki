@@ -257,6 +257,23 @@ For example if you want to know the number of agents of species `people` current
 #### Answer from gama-server
 If the command is executed successfully by gama-server the `content` field of the response json will directly contain the result of the evaluated expression as a string.
 
+
+### The `validate` command
+
+This command is used to ask the server to validate (compile and check for errors) a set of `gaml` expressions.  
+It is triggered by sending a json object formatted as follows to the server
+```yaml
+{
+  "type": "validate",
+  "expr": "<expressions to validate>",
+  "syntax": "<check the syntax only>", // optional
+  "escaped": "<the expressions are escaped or not>", //optional
+}
+```
+
+#### Answer from gama-server
+If no error has been found, the server will return a `CommandExecutedSuccessfully` message, else it will be a `UnableToExecuteRequest` where the content will be the list of errors.
+
 ### The `download` command
 
 This command is used to download a file from the gama-server file system. 
