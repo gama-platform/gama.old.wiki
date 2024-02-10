@@ -249,34 +249,37 @@ species children parent: parent_species {
 ### add 
 #### Facets 
   
-* **`to`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
-* `item` (any type), (omissible) : any expression to add in the container
-* `all` (any type): Allows to either pass a container so as to add all its element, or 'true', if the item to add is already a container.
-* `at` (any type): position in the container of added element 
+* **`to`** (any type in [container, species, agent, geometry]): the left member of the addition assignment ('cont << expr;') is an expression cont that evaluates to a container (list, map, matrix, graph)
+* `item` (any type), (omissible) : the right member of the addition assignment ('cont << expr;') is an expression expr that evaluates to the element(s) to be added to the container
+* `all` (any type): the symbol '<<+' allows to pass a container as item so as to add all its elements to the receiving container
+* `at` (any type): the index at which to add the item can be specified using 'container[index]' and the symbol '+<-' must prefix the item (instead of '<<', which would be ambiguous if the container contains other containers)' 
  	
 #### Definition
 
-Allows to add, i.e. to insert, a new element in a container (a list, matrix, map, ...).Incorrect use: The addition of a new element at a position out of the bounds of the container will produce a warning and let the container unmodified. If all: is specified, it has no effect if its argument is not a container, or if its argument is 'true' and the item to add is not a container. In that latter case
+A statement used to add items to containers. It can be written using the classic syntax (`add ... to: ...`) or a compact one, which is now preferred.
+- To add an element to a container (other than a matrix), use `container << element;` or `container <+ element;` (classic form: `add element to: container;`) 
+- To add all the elements contained in another container, use `container <<+ elements;` (classic form: `add all: elements to: container;`)
+- To add an element to a container at a certain index, use `container[index] +<- element;` (classic form: `add element at: index to: container;`)
 
 #### Usages
 
 * The new element can be added either at the end of the container or at a particular position.
 
 ``` 
-add expr to: expr_container;    // Add at the end 
-add expr at: expr to: expr_container;   // Add at position expr
+expr_container << expr;    // Add expr at the end 
+expr_container[index] +<- expr;   // Add expr at position index
 ```
 
 
-* Case of a list, the expression in the facet at: should be an integer.
+* For lists, the index can only be integers
 
 ``` 
 list<int> workingList <- []; 
-add 0 at: 0 to: workingList ; // workingList equals [0] 
-add 10 at: 0 to: workingList ; // workingList equals [10,0] 
-add 20 at: 2 to: workingList ; // workingList equals [10,0,20] 
-add 50 to: workingList; // workingList equals [10,0,20,50] 
-add [60,70] all: true to: workingList; // workingList equals [10,0,20,50,60,70]
+workingList[0] +<- 0; // workingList equals [0] 
+workingList[0] +<- 10; // workingList equals [10,0] 
+workingList[2] +<- 20; // workingList equals [10,0,20] 
+workingList <+ 50; // or workingList << 50; // workingList equals [10,0,20,50] 
+workingList <<+ [60,70]; // Add all the values in the list // workingList equals [10,0,20,50,60,70]
 ```
 
 
@@ -284,46 +287,46 @@ add [60,70] all: true to: workingList; // workingList equals [10,0,20,50,60,70]
 
 ``` 
 map<string,string> workingMap <- []; 
-add "val1" at: "x" to: workingMap; // workingMap equals ["x"::"val1"]
+workingMap['x'] +<- 'val1'; //equivalent to workingMap['x'] <- 'val1' // workingMap equals ["x"::"val1"]
 ```
 
 
-* If the at facet is omitted, a pair (expr_item::expr_item) will be added to the map. An important exception is the case where the expr_item is a pair: in this case the pair is added.
+* If no index is provided, a pair (expr_item::expr_item) will be added to the map. An important exception is the case where the expr_item is a pair itself: in this case, the pair is added.
 
 ``` 
-add "val2" to: workingMap; // workingMap equals ["x"::"val1", "val2"::"val2"] 
-add "5"::"val4" to: workingMap;  // workingMap equals ["x"::"val1", "val2"::"val2", "5"::"val4"]
+ workingMap << 'val2'; // workingMap equals ["x"::"val1", "val2"::"val2"] 
+workingMap << "5"::"val4";  // workingMap equals ["x"::"val1", "val2"::"val2", "5"::"val4"]
 ```
 
 
 * Notice that, as the key should be unique, the addition of an item at an existing position (i.e. existing key) will only modify the value associated with the given key.
 
 ``` 
-add "val3" at: "x" to: workingMap; // workingMap equals ["x"::"val3", "val2"::"val2", "5"::"val4"]
+workingMap['x'] +<- "val3"; // workingMap equals ["x"::"val3", "val2"::"val2", "5"::"val4"]
 ```
 
 
-* On a map, the all facet will add all value of a container  in the map (so as pair val_cont::val_cont)
+* On a map, the all facet will add all the values of a container  in the map: if the argument is a map itself, all its pairs will be added, otherwise a set of pairs <cont_value, cont_value> will be added
 
 ``` 
-add ["val4","val5"] all: true at: "x" to: workingMap; // workingMap equals ["x"::"val3", "val2"::"val2", "5"::"val4","val4"::"val4","val5"::"val5"]
+workingMap <<+ ["val4","val5"]; // workingMap equals ["x"::"val3", "val2"::"val2", "5"::"val4","val4"::"val4","val5"::"val5"]
 ```
 
 
-* In case of a graph, we can use the facets `node`, `edge` and `weight` to add a node, an edge or weights to the graph. However, these facets are now considered as deprecated, and it is advised to use the various edge(), node(), edges(), nodes() operators, which can build the correct objects to add to the graph 
+* In case of a graph, it is advised to use the various edge(), node(), edges(), nodes() operators, which can build the correct objects to add to the graph 
 
 ``` 
 graph g <- as_edge_graph([{1,5}::{12,45}]); 
-add edge: {1,5}::{2,3} to: g; 
+g << edge({1,5}::{2,3}); 
 list var <- g.vertices; // var equals [{1,5},{12,45},{2,3}] 
 list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1.0,5.0}::{2.0,3.0})] 
-add node: {5,5} to: g; 
+g << node({5,5}); 
 list var <- g.vertices; // var equals [{1.0,5.0},{12.0,45.0},{2.0,3.0},{5.0,5.0}] 
 list var <- g.edges; // var equals [polyline({1.0,5.0}::{12.0,45.0}),polyline({1.0,5.0}::{2.0,3.0})]
 ```
 
 
-* Case of a matrix: this statement can not be used on matrix. Please refer to the statement put.    
+* This statement can not be used on matrix. Please refer to the statement put.    
 * See also: [put](#put), [remove](#remove), 
 
 #### Embedments
@@ -3185,51 +3188,53 @@ method pso iter_max: 50 num_particles: 10 weight_inertia:0.7 weight_cognitive: 1
 ### put 
 #### Facets 
   
-* **`in`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
-* `item` (any type), (omissible) : any expression
-* `all` (any type): any expression
-* `at` (any type): any expression
-* `key` (any type): any expression 
+* **`in`** (any type in [container, species, agent, geometry]): the left member of the put assignment ('cont[index] <- expr;') is an expression cont that evaluates to a container (list, map, matrix). It makes no sense for graphs
+* `item` (any type), (omissible) : the right member of the put assignment ('cont[index] <- expr;') is an expression expr that evaluates to the element(s) to be put in the container
+* `all` (any type): when no index is specified between the square brackets, the put assignement applies to all elements and changes their value to the one provided
+* `at` (any type): the key or index at which to put the new value is specified by `container[index]`
+* `key` (any type): the key or index at which to put the new value is specified by `container[index]` 
  	
 #### Definition
 
-Allows the agent to replace a value in a container at a given position (in a list or a map) or for a given key (in a map). Note that the behavior and the type of the attributes depends on the specific kind of container.
+A statement used to put items into containers at specific keys or indices. It can be written using the classic syntax (`put ... in: ...`) or a compact one, which is now preferred.
+- To put an element in a container at a given index, use `container[index] <- element;` (classic form: `put element in: container at: index;`) 
+- To put an element in a container at all indices (i.e. replace all values by the element),  use `container[] <- element` (classic form: `put element in: container all: true;`)
 
 #### Usages
 
-* The allowed parameters configurations are the following ones:
+* The allowed  configurations are the following ones:
 
 ``` 
-put expr at: expr in: expr_container; 
-put all: expr in: expr_container;
+expr_container[index] <- expr; // put or replace expr at index in the container 
+expr_container[] <- expr;  // put expr at every index in the container (replace all values)
 ```
 
 
-* In the case of a list, the position should be an integer in the bound of the list. The facet all: is used to replace all the elements of the list by the given value.
+* In the case of a list, the position should be an integer in the bounds of the list. The facet all: is used to replace all the elements of the list by the given value.
 
 ``` 
 list<int>putList <- [1,2,3,4,5];  // putList equals [1,2,3,4,5] 
-put -10 at: 1 in: putList; // putList equals [1,-10,3,4,5] 
-put 10 all: true in: putList; // putList equals [10,10,10,10,10]
+putList[1] <- -10; // putList equals [1,-10,3,4,5] 
+putList[] <- 10; // putList equals [10,10,10,10,10]
 ```
 
 
-* In the case of a matrix, the position should be a point in the bound of the matrix. The facet all: is used to replace all the elements of the matrix by the given value.
+* In the case of a matrix, the position should be a point in the bounds of the matrix. If no position is provided, it is used to replace all the elements of the matrix by the given value.
 
 ``` 
 matrix<int>putMatrix <- matrix([[0,1],[2,3]]);  // putMatrix equals matrix([[0,1],[2,3]]) 
-put -10 at: {1,1} in: putMatrix; // putMatrix equals matrix([[0,1],[2,-10]]) 
-put 10 all: true in: putMatrix; // putMatrix equals matrix([[10,10],[10,10]])
+putMatrix[{1,1}] <- -10; // putMatrix equals matrix([[0,1],[2,-10]]); 
+putMatrix[] <- 10; // putMatrix equals matrix([[10,10],[10,10]])
 ```
 
 
-* In the case of a map, the position should be one of the key values of the map. Notice that if the given key value does not exist in the map, the given pair key::value will be added to the map. The facet all is used to replace the value of all the pairs of the map.
+* In the case of a map, the position should be one of the key values of the map. Notice that if the given key value does not exist in the map, a	new pair key::value will be added to the map. The facet all is used to replace the value of all the pairs of the map.
 
 ``` 
 map<string,int>putMap <- ["x"::4,"y"::7];  // putMap equals ["x"::4,"y"::7] 
-put -10 key: "y" in: putMap; // putMap equals ["x"::4,"y"::-10] 
-put -20 key: "z" in: putMap; // putMap equals ["x"::4,"y"::-10, "z"::-20] 
-put -30 all: true in: putMap; // putMap equals ["x"::-30,"y"::-30, "z"::-30]
+putMap['y'] <- -10; // putMap equals ["x"::4,"y"::-10] 
+putMap['z'] <- -20; // putMap equals ["x"::4,"y"::-10, "z"::-20] 
+putMap[] <- -30 ; // putMap equals ["x"::-30,"y"::-30, "z"::-30]
 ```
 
 
@@ -3389,67 +3394,69 @@ release list (C) as: new_species in: new host;
 ### remove 
 #### Facets 
   
-* **`from`** (any type in [container, species, agent, geometry]): an expression that evaluates to a container
-* `item` (any type), (omissible) : any expression to remove from the container
-* `all` (any type): an expression that evaluates to a container. If it is true and if the value a list, it removes the first instance of each element of the list. If it is true and the value is not a container, it will remove all instances of this value.
+* **`from`** (any type in [container, species, agent, geometry]): the left member of the removal assignment ('cont >> expr;') is an expression cont that evaluates to a container (list, map, graph)
+* `item` (any type), (omissible) : the right member of the removal assignment ('cont >> expr;') is an expression expr that evaluates to the element(s) to be removed from the container
+* `all` (any type): the symbol '>>-' allows to pass a container as item so as to remove all of its elements from the receiving container. If the item is not a container, all of its occurrences are removed
 * `index` (any type): any expression, the key at which to remove the element from the container
-* `key` (any type): any expression, the key at which to remove the element from the container 
+* `key` (any type): If a key/index is to be removed (instead of a value), it must be indicated by using `container[]` instead of `container` 
  	
 #### Definition
 
-Allows the agent to remove an element from a container (a list, matrix, map...).
+A statement used to remove items from containers. It can be written using the classic syntax (`remove ... from: ...`) or a compact one, which is now preferred.
+- To remove an element from a container (other than a matrix), use `container >> element;` or `container >- element;` (classic form: `remove element from: container;`) 
+- To remove an index/key from a container (other than a matrix) use `container[] >> index` or `container[] >- index` (classic form: `remove key: index from: container;`)
+- To remove all the elements contained in another container, use `container >>- elements;` (classic form: `remove all: elements from: container;`)
+- To remove all the indexes contained in another container, use `container[] >>- indices;` (classic form: `remove key: indices all: true from: container;`)
+- To remove all the occurences of an element in the container, use `container >>- element;` (classic form: `remove element from: container all: true;`)
 
 #### Usages
 
 * This statement should be used in the following ways, depending on the kind of container used and the expected action on it:
 
 ``` 
-remove expr from: expr_container; 
-remove index: expr from: expr_container; 
-remove key: expr from: expr_container; 
-remove all: expr from: expr_container;
+expr_container >> expr (or expr_container >- expr) to remove an element 
+expr_container[] >> expr (or expr_container[] >- expr) to remove an index or a key; 
+expr_container >>- expr (to remove all occurences of expr), expr_container >>- container_of_expr (to remove all the elements in the passed argument), expr_container[] >>- container_of_expr (to remove all the index/keys in the passed argument)
 ```
 
 
-* In the case of list, the facet `item:` is used to remove the first occurence of a given expression, whereas `all` is used to remove all the occurrences of the given expression.
+* In the case of list, `>-` of `>>` is used to remove the first occurence of a given expression, whereas `>>-` is used to remove all its occurrences. Indices can also be removed in the same way
 
 ``` 
 list<int> removeList <- [3,2,1,2,3]; 
-remove 2 from: removeList; // removeList equals [3,1,2,3] 
-remove 3 all: true from: removeList; // removeList equals [1,2] 
-remove index: 1 from: removeList; // removeList equals [1]
+removeList >- 2; // removeList equals [3,1,2,3] 
+removeList >>- 3; // removeList equals [1,2] 
+removeList[] >- 1; // removeList equals [1]
 ```
 
 
-* In the case of map, the facet `key:` is used to remove the pair identified by the given key.
+* In the case of map, to remove the pair identified by a given key, we have to specify that we are working on the keys. Same for lists
 
 ``` 
 map<string,int> removeMap <- ["x"::5, "y"::7, "z"::7]; 
-remove key: "x" from: removeMap; // removeMap equals ["y"::7, "z"::7] 
-remove 7 all: true from: removeMap; // removeMap equals map([])
+removeMap[] >- "x"; // removeMap equals ["y"::7, "z"::7] 
+removeMap[] >>- removeMap.keys; // removeMap equals map([])
 ```
 
 
-* In addition, a map a be managed as a list with pair key as index. Given that, facets item:, all: and index: can be used in the same way:
+* A map can be managed as a list of pairs: remove then operates on the values by default
 
 ``` 
 map<string,int> removeMapList <- ["x"::5, "y"::7, "z"::7, "t"::5]; 
-remove 7 from: removeMapList; // removeMapList equals ["x"::5, "z"::7, "t"::5] 
-remove [5,7] all: true from: removeMapList; // removeMapList equals ["t"::5] 
-remove index: "t" from: removeMapList; // removeMapList equals map([])
+removeMapList >> 7; // removeMapList equals ["x"::5, "z"::7, "t"::5] 
+removeMapList >>- [5,7]; // removeMapList equals ["t"::5] 
+removeMapList[] >- "t"; // removeMapList equals map([])
 ```
 
 
-* In the case of a graph, both edges and nodes can be removes using node: and edge facets. If a node is removed, all edges to and from this node are also removed.
+* In the case of a graph, if a node is removed, all edges to and from this node are also removed. Note that the use of edge()/node()/edges()/nodes() operators is necessary
 
 ``` 
 graph removeGraph <- as_edge_graph([{1,2}::{3,4},{3,4}::{5,6}]); 
-remove node: {1,2} from: removeGraph; 
-remove node(1,2) from: removeGraph; 
+removeGraph >> node(1,2); 
 list var <- removeGraph.vertices; // var equals [{3,4},{5,6}] 
 list var <- removeGraph.edges; // var equals [polyline({3,4}::{5,6})] 
-remove edge: {3,4}::{5,6} from: removeGraph; 
-remove edge({3,4},{5,6}) from: removeGraph; 
+removeGraph >> edge({3,4},{5,6}); 
 list var <- removeGraph.vertices; // var equals [{3,4},{5,6}] 
 list var <- removeGraph.edges; // var equals []
 ```
@@ -3461,14 +3468,12 @@ list var <- removeGraph.edges; // var equals []
 global { 
    init { 
       create speciesRemove; 
-      speciesRemove sR <- speciesRemove(0); 	// sR.a now equals 100 
-      remove key:"a" from: sR; 	// sR.a now equals nil 
+      speciesRemove sR <- speciesRemove(0); 
+      sR['a'] <- 100; 	// sR.a now equals 100 
+      sR[] >> "a"; 	// sR.a does not exist anymore 
    } 
 } 
- 
-species speciesRemove { 
-   int a <- 100;  
-}
+
 ```
 
 
